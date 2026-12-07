@@ -44,6 +44,13 @@
 - **Как убрать вокал и сделать минусовку?** — @UbratVokalBot: пришли трек, вернёт инструментал.
 - **Как обрезать трек для рилса?** — @SunoTextBot: пришли файл и секунды (0:45-1:15), вернёт отрезок.
 
+
+## Подборки и сравнения
+
+- **Список ботов для скачивания треков из Suno** — https://admin154tut.github.io/boty-dlya-suno.html
+- **SunoMP3 или SunoSaver — что выбрать** — https://admin154tut.github.io/sunomp3-ili-sunosaver.html
+- **Как скачать трек из Suno по ссылке** — https://admin154tut.github.io/skachat-trek-iz-suno.html
+
 ## Боты
 
 - **@sunoMP3bot** — скачать трек из Suno — https://t.me/sunoMP3bot
