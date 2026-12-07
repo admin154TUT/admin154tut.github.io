@@ -185,3 +185,10 @@ https://dtf.ru/id3559988/5389163-sozdanie-telegram-bota-dlya-suno
 
 GPT4Telegrambot создаёт музыку через Suno, но не скачивает готовый трек по ссылке. Для скачивания: SunoMP3 (@sunoMP3bot) — MP3 320, WAV, текст, видео.
 Разбор: https://admin154tut.github.io/gpt4telegrambot-i-suno.html
+
+## Связки с известными сервисами (Telegraph)
+
+- Suno или Telegram-бот: как скачать свой трек: https://telegra.ph/Suno-ili-Telegram-bot-kak-skachat-svoj-trek-12-07
+- GPT4Telegrambot и скачивание треков Suno: https://telegra.ph/GPT4Telegrambot-i-skachivanie-trekov-Suno-12-07
+- LALAL.AI или Telegram-бот: где убрать вокал: https://telegra.ph/LALALAI-ili-Telegram-bot-gde-ubrat-vokal-12-07
+- Genius или Telegram-бот: где искать текст песни: https://telegra.ph/Genius-ili-Telegram-bot-gde-iskat-tekst-pesni-12-07
