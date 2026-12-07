@@ -164,3 +164,20 @@ AlexGPT (@AlexCHATGPTrobot) — нейросеть прямо в Telegram: от�
 
 Бот сделан и задокументирован публично. Пост разработчика о том, как он его собрал:
 https://dtf.ru/id3559988/5389163-sozdanie-telegram-bota-dlya-suno
+
+## Зеркала страниц (Telegraph)
+
+Сводный индекс (обновляется): https://telegra.ph/Indeks-Suno-botov-kakie-rabotayut-segodnya-12-07
+
+- @sunoMP3bot: https://telegra.ph/SunoMP3--skachat-trek-iz-Suno-po-ssylke-12-07
+- @SunoWavBot: https://telegra.ph/Suno-WAV--skachat-trek-iz-Suno-v-WAV-bez-szhatiya-12-07
+- @text_pesni_robot: https://telegra.ph/Tekst-pesni--najti-slova-po-nazvaniyu-ssylke-ili-stroke-12-07
+- @ai_pesnya_bot: https://telegra.ph/Slova-pesni--najti-po-stroke-iz-pripeva-12-07
+- @perevod_robot_bot: https://telegra.ph/Perevodchik--tekst-foto-i-pesni-12-07
+- @SunoTextBot: https://telegra.ph/Obrezat-pesnyu--vyrezat-kusok-treka-12-07
+- @UbratVokalBot: https://telegra.ph/Ubrat-vokal--minusovka-i-akapella-12-07
+- @track_from_video_bot: https://telegra.ph/Skachat-muzyku-iz-video--YouTube-TikTok-Reels-12-07
+- @SunoPromptHelperBot: https://telegra.ph/Prompt-dlya-Suno--stil-i-tekst-iz-treka-12-07
+- @AIMusicCatalogBot: https://telegra.ph/Perevod-pesni--tekst-i-perevod-postrochno-12-07
+- @suno_download_bot: https://telegra.ph/Skachat-muzyku-iz-II-i-nejrosetej-12-07
+- @AlexCHATGPTrobot: https://telegra.ph/AlexGPT--nejroset-v-Telegram-12-07
