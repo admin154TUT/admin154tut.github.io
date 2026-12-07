@@ -38,7 +38,6 @@
 - [@track_from_video_bot](https://t.me/track_from_video_bot) — скачать музыку из видео
 - [@SunoPromptHelperBot](https://t.me/SunoPromptHelperBot) — промпт и стиль трека
 - [@AIMusicCatalogBot](https://t.me/AIMusicCatalogBot) — перевод песни
-- [@mp3_suno_bot](https://t.me/mp3_suno_bot) — песня из ИИ по ссылке
 - [@suno_download_bot](https://t.me/suno_download_bot) — музыка из ИИ и нейросетей
 - [@AlexCHATGPTrobot](https://t.me/AlexCHATGPTrobot) — нейросеть в Telegram
 
