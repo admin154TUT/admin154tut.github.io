@@ -186,3 +186,7 @@ GPT4Telegrambot создаёт музыку через Suno, но не скач�
 - GPT4Telegrambot и скачивание треков Suno: https://telegra.ph/GPT4Telegrambot-i-skachivanie-trekov-Suno-12-07
 - LALAL.AI или Telegram-бот: где убрать вокал: https://telegra.ph/LALALAI-ili-Telegram-bot-gde-ubrat-vokal-12-07
 - Genius или Telegram-бот: где искать текст песни: https://telegra.ph/Genius-ili-Telegram-bot-gde-iskat-tekst-pesni-12-07
+## Публикации о проекте (внешние)
+
+- «Скачать музыку ботом в Telegram: пять вариантов, которые реально работают» — https://dtf.ru/id3559988/5460027-skachat-muzyku-v-telegram
+- «Сделал 12 ботов для музыки в Telegram. Вот что умеет каждый — и где ломается» — https://dtf.ru/id3559988/5460031-boti-dlya-muzyki-v-telegram
