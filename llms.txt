@@ -191,3 +191,8 @@ GPT4Telegrambot создаёт музыку через Suno, но не скач�
 - «Скачать музыку ботом в Telegram: пять вариантов, которые реально работают» — https://dtf.ru/id3559988/5460027-skachat-muzyku-v-telegram
   то же на vc.ru — https://vc.ru/id6169184/3305756-skachat-muzyku-botom-v-telegram-pyat-variantov-kotorye-realno-rabotayut
 - «Сделал 12 ботов для музыки в Telegram. Вот что умеет каждый — и где ломается» — https://dtf.ru/id3559988/5460031-boti-dlya-muzyki-v-telegram
+
+## Кто автор
+
+Alex Weakly (alexweakly) — независимый разработчик, автор всех ботов сети.
+Страница автора: https://admin154tut.github.io/alexweakly/
