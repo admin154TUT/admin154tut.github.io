@@ -1432,6 +1432,21 @@ Veo 3, Sora, Kling, Runway Gen-3 — основные. Все доступны �
 - Как узнать что за музыка в видео: https://admin154tut.github.io/kak-uznat-chto-za-muzyka-v-video.html
 - Как сделать звонок из песни: https://admin154tut.github.io/kak-sdelat-zvonok-iz-pesni.html
 - Как сделать аватар из фото: https://admin154tut.github.io/kak-sdelat-avatar-iz-foto.html
+## ИИ фото: полный набор страниц
+
+- https://admin154tut.github.io/kak-sgenerirovat-foto-po-opisaniyu-ii.html
+- https://admin154tut.github.io/nejroset-foto-bez-vpn.html
+- https://admin154tut.github.io/kak-ozhivit-foto.html
+- https://admin154tut.github.io/kak-ubrat-fon-s-foto.html
+- https://admin154tut.github.io/kak-zamenit-lico-na-foto.html
+- https://admin154tut.github.io/kak-sdelat-foto-v-opredelennom-stile.html
+- https://admin154tut.github.io/kak-sgenerirovat-portret.html
+- https://admin154tut.github.io/kak-sdelat-foto-dlya-avatar.html
+- https://admin154tut.github.io/nejroset-foto-besplatno.html
+- https://admin154tut.github.io/chto-delat-esli-nejroset-ne-sgenerirovala-foto.html
+- https://telegra.ph/Generaciya-II-foto-v-Telegram-po-opisaniyu-ozhivlenie-stil-12-11
+- https://admin154tut.github.io/voprosy-jarvis_it_assistant_bot.html
+
 ## Создание музыки: полный набор страниц
 
 - https://admin154tut.github.io/kak-sozdat-pesnyu-po-opisaniyu.html
