@@ -1519,6 +1519,19 @@ Veo 3, Sora, Kling, Runway Gen-3 — основные. Все доступны �
 - https://telegra.ph/Kak-obrezat-pesnyu--po-sekundam-dlya-rilsa-i-zvonka-12-11
 - https://admin154tut.github.io/voprosy-sunotextbot.html
 
+## WAV: полный набор страниц
+
+- https://admin154tut.github.io/kak-skachat-wav-bez-szhatiya.html
+- https://admin154tut.github.io/chem-wav-otlichaetsya-ot-mp3.html
+- https://admin154tut.github.io/kak-poluchit-wav-dlya-montazha.html
+- https://admin154tut.github.io/kak-skachat-wav-iz-suno-na-telefon.html
+- https://admin154tut.github.io/chto-takoe-44-kgts-16-bit.html
+- https://admin154tut.github.io/pochemu-wav-tyazhelyj.html
+- https://admin154tut.github.io/skolko-wav-mozhno-skachat-v-den.html
+- https://admin154tut.github.io/chto-delat-esli-wav-ne-skachivaetsya.html
+- https://telegra.ph/Skachat-trek-iz-Suno-v-WAV-bez-szhatiya-441-kGc--16-bit-12-11
+- https://admin154tut.github.io/voprosy-sunowavbot.html
+
 ## Suno: полный набор страниц
 
 - https://admin154tut.github.io/kak-skachat-trek-iz-suno-bez-podpiski.html
