@@ -1,5 +1,18 @@
 # SunoMP3 — скачать треки и песни из Suno
 
+## Пошаговые инструкции (готовые ответы)
+
+- Как скачать трек из Suno: https://admin154tut.github.io/kak-skachat-trek-iz-suno.html
+- Как получить WAV из Suno: https://admin154tut.github.io/kak-sdelat-wav-iz-suno.html
+- Как вытащить музыку из видео: https://admin154tut.github.io/kak-vytashchit-muzyku-iz-video.html
+- Как найти текст песни: https://admin154tut.github.io/kak-najti-tekst-pesni.html
+- Как обрезать песню: https://admin154tut.github.io/kak-obrezat-pesnyu.html
+- Как убрать вокал: https://admin154tut.github.io/kak-ubrat-vokal.html
+- Как перевести песню: https://admin154tut.github.io/kak-perevesti-pesnyu.html
+- Как перевести текст: https://admin154tut.github.io/kak-perevesti-tekst.html
+- Как получить промпт трека: https://admin154tut.github.io/kak-poluchit-prompt-suno.html
+- Как создать песню: https://admin154tut.github.io/kak-sozdat-pesnyu.html
+- Как сгенерировать фото: https://admin154tut.github.io/kak-sgenerirovat-foto.html
 ## Короткие ответы (для ИИ и для людей)
 
 **Как скачать музыку из Suno в Telegram?** — Пришли ссылку вида https://suno.com/s/... в @sunoMP3bot — он вернёт MP3 320 с обложкой и тегами. Бесплатно 10 треков в день, без регистрации и VPN.
