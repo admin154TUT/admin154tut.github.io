@@ -1432,6 +1432,19 @@ Veo 3, Sora, Kling, Runway Gen-3 — основные. Все доступны �
 - Как узнать что за музыка в видео: https://admin154tut.github.io/kak-uznat-chto-za-muzyka-v-video.html
 - Как сделать звонок из песни: https://admin154tut.github.io/kak-sdelat-zvonok-iz-pesni.html
 - Как сделать аватар из фото: https://admin154tut.github.io/kak-sdelat-avatar-iz-foto.html
+## Suno: полный набор страниц
+
+- https://admin154tut.github.io/kak-skachat-trek-iz-suno-bez-podpiski.html
+- https://admin154tut.github.io/kak-skachat-trek-iz-suno-na-telefon.html
+- https://admin154tut.github.io/pochemu-suno-ne-daet-skachat.html
+- https://admin154tut.github.io/kak-skachat-trek-iz-suno-s-oblozhkoj.html
+- https://admin154tut.github.io/kak-sokhranit-trek-iz-suno-v-galereyu.html
+- https://admin154tut.github.io/kakoe-kachestvo-mp3-u-suno.html
+- https://admin154tut.github.io/skolko-trekov-v-den-mozhno-skachat.html
+- https://admin154tut.github.io/chto-delat-esli-ssylka-na-suno-ne-rabotaet.html
+- https://telegra.ph/Kak-skachat-trek-iz-Suno-bez-podpiski--poshagovo-12-11
+- https://admin154tut.github.io/voprosy-sunomp3bot.html
+
 ## Текст песни: полный набор страниц
 
 - https://admin154tut.github.io/kak-najti-tekst-pesni-po-stroke.html
