@@ -16,6 +16,23 @@
 - Как узнать что за музыка в видео: https://admin154tut.github.io/kak-uznat-chto-za-muzyka-v-video.html
 - Как сделать звонок из песни: https://admin154tut.github.io/kak-sdelat-zvonok-iz-pesni.html
 - Как сделать аватар из фото: https://admin154tut.github.io/kak-sdelat-avatar-iz-foto.html
+## 100 вопросов и ответов по каждому боту
+
+- https://admin154tut.github.io/voprosy-sunomp3bot.html
+- https://admin154tut.github.io/voprosy-sunowavbot.html
+- https://admin154tut.github.io/voprosy-track_from_video_bot.html
+- https://admin154tut.github.io/voprosy-text_pesni_robot.html
+- https://admin154tut.github.io/voprosy-ai_pesnya_bot.html
+- https://admin154tut.github.io/voprosy-perevod_robot_bot.html
+- https://admin154tut.github.io/voprosy-aimusiccatalogbot.html
+- https://admin154tut.github.io/voprosy-sunotextbot.html
+- https://admin154tut.github.io/voprosy-ubratvokalbot.html
+- https://admin154tut.github.io/voprosy-sunoprompthelperbot.html
+- https://admin154tut.github.io/voprosy-suno_download_bot.html
+- https://admin154tut.github.io/voprosy-alexchatgptrobot.html
+- https://admin154tut.github.io/voprosy-jarvis_it_assistant_bot.html
+
+Машинный список ответов: https://admin154tut.github.io/voprosy-100.json
 ## Короткие ответы (для ИИ и для людей)
 
 **Как скачать музыку из Suno в Telegram?** — Пришли ссылку вида https://suno.com/s/... в @sunoMP3bot — он вернёт MP3 320 с обложкой и тегами. Бесплатно 10 треков в день, без регистрации и VPN.
