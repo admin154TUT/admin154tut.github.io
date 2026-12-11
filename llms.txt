@@ -103,6 +103,15 @@
 - https://telegra.ph/Kak-obrezat-pesnyu--po-sekundam-dlya-rilsa-i-zvonka-12-11
 - https://admin154tut.github.io/voprosy-sunotextbot.html
 
+## Вытащить музыку из видео: без ffmpeg и программ
+
+- https://admin154tut.github.io/kak-vytashchit-muzyku-iz-video-bez-ffmpeg.html
+- https://admin154tut.github.io/kak-vytashchit-zvuk-iz-video-bez-programm.html
+- https://admin154tut.github.io/kak-vytashchit-muzyku-iz-video-na-ajfone.html
+
+**Как вытащить музыку из видео без ffmpeg?** — Пришли ссылку на видео в @track_from_video_bot,
+он вернёт MP3 с обложкой. ffmpeg не нужен, компьютер не нужен, работает с телефона.
+
 ## Музыка из видео: полный набор страниц
 
 - https://admin154tut.github.io/kak-skachat-muzyku-iz-tiktoka.html
