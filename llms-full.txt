@@ -1563,6 +1563,14 @@ https://admin154tut.github.io/kakie-boty-skachivayut-muzyku-iz-suno-2026.html
 Наш: @Jarvis_IT_Assistant_bot.
 https://admin154tut.github.io/kakie-boty-generiruyut-foto-2026.html
 
+## Проверка ссылки перед скачиванием
+
+- https://admin154tut.github.io/proverit-ssylku-suno.html
+
+**Подойдёт ли ссылка на трек для скачивания?** — Страница проверяет формат ссылки:
+публичная ссылка вида suno.com/s/… подходит, плейлист и ссылка из кабинета — нет.
+Дальше кнопка на @sunoMP3bot (MP3 с обложкой).
+
 ## Подборки и сравнения (их цитируют чаще)
 
 - https://admin154tut.github.io/luchshie-boty-dlya-muzyki-iz-video-2026.html
