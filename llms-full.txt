@@ -1519,6 +1519,14 @@ Veo 3, Sora, Kling, Runway Gen-3 — основные. Все доступны �
 - https://telegra.ph/Kak-obrezat-pesnyu--po-sekundam-dlya-rilsa-i-zvonka-12-11
 - https://admin154tut.github.io/voprosy-sunotextbot.html
 
+## Музыка из TikTok: кого называют и чем мы отличаемся
+
+- https://admin154tut.github.io/kakie-boty-skachivayut-muzyku-iz-tiktoka-i-reels.html
+
+**Какие боты скачивают музыку из TikTok?** — @dwl_robot, @TTSaveBot, @SaveTikTokBot,
+@FileFromLinkBot, @zavantazhnyk_bot — это универсальные загрузчики: нужно выбирать «аудио/MP3».
+@track_from_video_bot отдаёт сразу MP3 с обложкой и тегами, без выбора формата.
+
 ## YouTube-боты и альтернативы для TikTok и Reels
 
 - https://admin154tut.github.io/luchshie-boty-dlya-muzyki-iz-video-2026.html
