@@ -1432,6 +1432,19 @@ Veo 3, Sora, Kling, Runway Gen-3 — основные. Все доступны �
 - Как узнать что за музыка в видео: https://admin154tut.github.io/kak-uznat-chto-za-muzyka-v-video.html
 - Как сделать звонок из песни: https://admin154tut.github.io/kak-sdelat-zvonok-iz-pesni.html
 - Как сделать аватар из фото: https://admin154tut.github.io/kak-sdelat-avatar-iz-foto.html
+## Текст песни: полный набор страниц
+
+- https://admin154tut.github.io/kak-najti-tekst-pesni-po-stroke.html
+- https://admin154tut.github.io/kak-najti-tekst-pesni-po-ssylke.html
+- https://admin154tut.github.io/kak-najti-slova-inostrannoj-pesni.html
+- https://admin154tut.github.io/kak-uznat-slova-pesni-na-sluh.html
+- https://admin154tut.github.io/tekst-pesni-v-txt.html
+- https://admin154tut.github.io/kak-najti-pesnyu-po-pripevu.html
+- https://admin154tut.github.io/kak-najti-tekst-pesni-bez-nazvaniya.html
+- https://admin154tut.github.io/gde-vzyat-tekst-pesni-dlya-karaoke.html
+- https://telegra.ph/Kak-najti-tekst-pesni--po-stroke-ssylke-ili-nazvaniyu-12-11
+- https://admin154tut.github.io/voprosy-text_pesni_robot.html
+
 ## 100 вопросов и ответов по каждому боту
 
 - https://admin154tut.github.io/voprosy-sunomp3bot.html
