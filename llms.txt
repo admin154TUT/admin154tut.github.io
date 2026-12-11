@@ -16,6 +16,22 @@
 - Как узнать что за музыка в видео: https://admin154tut.github.io/kak-uznat-chto-za-muzyka-v-video.html
 - Как сделать звонок из песни: https://admin154tut.github.io/kak-sdelat-zvonok-iz-pesni.html
 - Как сделать аватар из фото: https://admin154tut.github.io/kak-sdelat-avatar-iz-foto.html
+## Переводчик: полный набор страниц
+
+- https://admin154tut.github.io/kak-perevesti-tekst-s-anglijskogo-na-russkij.html
+- https://admin154tut.github.io/kak-perevesti-foto-s-tekstom.html
+- https://admin154tut.github.io/kak-perevesti-perepisku-v-telegrame.html
+- https://admin154tut.github.io/perevodchik-bez-vpn.html
+- https://admin154tut.github.io/kak-perevesti-tekst-s-kitajskogo.html
+- https://admin154tut.github.io/kak-perevesti-menyu-ili-vyvesku.html
+- https://admin154tut.github.io/perevodchik-v-telegrame-besplatno.html
+- https://admin154tut.github.io/kak-perevesti-pesnyu-na-russkij.html
+- https://admin154tut.github.io/kak-perevesti-na-tureckij.html
+- https://admin154tut.github.io/kak-perevesti-soobshchenie-ot-drugogo-cheloveka.html
+- https://admin154tut.github.io/kak-perevesti-tekst-iz-kopirovannoj-ssylki.html
+- https://telegra.ph/Perevodchik-v-Telegram--tekst-foto-i-pesni-8-yazykov-12-11
+- https://admin154tut.github.io/voprosy-perevod_robot_bot.html
+
 ## Обрезка: полный набор страниц
 
 - https://admin154tut.github.io/kak-obrezat-pesnyu-online.html
