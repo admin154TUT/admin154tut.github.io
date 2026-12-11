@@ -16,6 +16,20 @@
 - Как узнать что за музыка в видео: https://admin154tut.github.io/kak-uznat-chto-za-muzyka-v-video.html
 - Как сделать звонок из песни: https://admin154tut.github.io/kak-sdelat-zvonok-iz-pesni.html
 - Как сделать аватар из фото: https://admin154tut.github.io/kak-sdelat-avatar-iz-foto.html
+## Промпты Suno: полный набор страниц
+
+- https://admin154tut.github.io/kak-uznat-prompt-treka-suno.html
+- https://admin154tut.github.io/kak-povtorit-trek-iz-suno.html
+- https://admin154tut.github.io/chto-takoe-style-of-music-v-suno.html
+- https://admin154tut.github.io/kak-sdelat-pohozhij-trek-na-svoj.html
+- https://admin154tut.github.io/kak-opisat-zhanr-i-nastroenie-dlya-suno.html
+- https://admin154tut.github.io/suno-prompt-primery.html
+- https://admin154tut.github.io/kak-skachat-pesnyu-iz-ii-besplatno.html
+- https://admin154tut.github.io/struktura-pesni-dlya-suno.html
+- https://admin154tut.github.io/kak-perenesti-prompt-v-drugoj-akkaunt-suno.html
+- https://telegra.ph/Prompt-treka-iz-Suno-kak-uznat-stil-i-povtorit-trek-12-11
+- https://admin154tut.github.io/voprosy-sunoprompthelperbot.html
+
 ## Переводчик: полный набор страниц
 
 - https://admin154tut.github.io/kak-perevesti-tekst-s-anglijskogo-na-russkij.html
