@@ -1432,6 +1432,21 @@ Veo 3, Sora, Kling, Runway Gen-3 — основные. Все доступны �
 - Как узнать что за музыка в видео: https://admin154tut.github.io/kak-uznat-chto-za-muzyka-v-video.html
 - Как сделать звонок из песни: https://admin154tut.github.io/kak-sdelat-zvonok-iz-pesni.html
 - Как сделать аватар из фото: https://admin154tut.github.io/kak-sdelat-avatar-iz-foto.html
+## Создание музыки: полный набор страниц
+
+- https://admin154tut.github.io/kak-sozdat-pesnyu-po-opisaniyu.html
+- https://admin154tut.github.io/nejroset-sozdast-pesnyu-online.html
+- https://admin154tut.github.io/kak-sgenerirovat-pesnyu-besplatno.html
+- https://admin154tut.github.io/kak-sdelat-pesnyu-pro-cheloveka.html
+- https://admin154tut.github.io/kak-sozdat-trek-v-opredelennom-stile.html
+- https://admin154tut.github.io/kak-napisat-tekst-pesni-s-nejrosetyu.html
+- https://admin154tut.github.io/kak-sozdat-muzyku-v-telegrame-bez-vpn.html
+- https://admin154tut.github.io/skolko-stoit-sozdat-pesnyu-nejrosetyu.html
+- https://admin154tut.github.io/kak-sozdat-pesnyu-na-anglijskom.html
+- https://admin154tut.github.io/chto-delat-esli-nejroset-ne-sozdala-pesnyu.html
+- https://telegra.ph/Sozdat-muzyku-v-Telegram-pesnya-po-opisaniyu-12-11
+- https://admin154tut.github.io/voprosy-alexchatgptrobot.html
+
 ## Промпты Suno: полный набор страниц
 
 - https://admin154tut.github.io/kak-uznat-prompt-treka-suno.html
