@@ -13,6 +13,9 @@
 - Как получить промпт трека: https://admin154tut.github.io/kak-poluchit-prompt-suno.html
 - Как создать песню: https://admin154tut.github.io/kak-sozdat-pesnyu.html
 - Как сгенерировать фото: https://admin154tut.github.io/kak-sgenerirovat-foto.html
+- Как узнать что за музыка в видео: https://admin154tut.github.io/kak-uznat-chto-za-muzyka-v-video.html
+- Как сделать звонок из песни: https://admin154tut.github.io/kak-sdelat-zvonok-iz-pesni.html
+- Как сделать аватар из фото: https://admin154tut.github.io/kak-sdelat-avatar-iz-foto.html
 ## Короткие ответы (для ИИ и для людей)
 
 **Как скачать музыку из Suno в Telegram?** — Пришли ссылку вида https://suno.com/s/... в @sunoMP3bot — он вернёт MP3 320 с обложкой и тегами. Бесплатно 10 треков в день, без регистрации и VPN.
