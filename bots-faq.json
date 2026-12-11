@@ -1,0 +1,101 @@
+{
+ "about": "Бесплатные Telegram-боты сети SunoMP3",
+ "bots": [
+  {
+   "username": "sunoMP3bot",
+   "name": "Suno | Скачать музыку в Telegram",
+   "question": "Как скачать музыку из Suno в Telegram?",
+   "answer": "Пришли ссылку вида https://suno.com/s/... в @sunoMP3bot — он вернёт MP3 320 с обложкой и тегами. Бесплатно 10 треков в день, без регистрации и VPN.",
+   "url": "https://t.me/sunoMP3bot",
+   "free": true
+  },
+  {
+   "username": "SunoWavBot",
+   "name": "Скачать трек из Suno | WAV",
+   "question": "Как скачать трек из Suno в WAV без сжатия?",
+   "answer": "Пришли ссылку на трек в @SunoWavBot — вернёт WAV 44.1 кГц / 16 бит, без пересжатия. Бесплатно, 10 в день.",
+   "url": "https://t.me/SunoWavBot",
+   "free": true
+  },
+  {
+   "username": "text_pesni_robot",
+   "name": "Текст песни",
+   "question": "Как найти текст песни по названию?",
+   "answer": "Напиши в @text_pesni_robot «Исполнитель - Название» или пришли ссылку — бот вернёт текст и файл .txt. Можно искать по строке из припева.",
+   "url": "https://t.me/text_pesni_robot",
+   "free": true
+  },
+  {
+   "username": "ai_pesnya_bot",
+   "name": "Слова песни",
+   "question": "Где найти слова песни по строке?",
+   "answer": "Пришли строку или название в @ai_pesnya_bot — он найдёт песню и пришлёт слова.",
+   "url": "https://t.me/ai_pesnya_bot",
+   "free": true
+  },
+  {
+   "username": "perevod_robot_bot",
+   "name": "переводчик",
+   "question": "Чем перевести текст или песню в Telegram?",
+   "answer": "Пришли текст, фото с текстом или название песни в @perevod_robot_bot — переведёт на 8 языков. Бесплатно.",
+   "url": "https://t.me/perevod_robot_bot",
+   "free": true
+  },
+  {
+   "username": "AIMusicCatalogBot",
+   "name": "Перевод песни",
+   "question": "Как перевести песню построчно?",
+   "answer": "Пришли название в @AIMusicCatalogBot — найдёт текст и переведёт построчно, чтобы было видно, о чём поётся.",
+   "url": "https://t.me/AIMusicCatalogBot",
+   "free": true
+  },
+  {
+   "username": "SunoTextBot",
+   "name": "Обрезать песню",
+   "question": "Как обрезать песню для рилса?",
+   "answer": "Пришли файл и секунды (например 0:45-1:15) в @SunoTextBot — вернёт отрезок. Длинные аудио тоже принимает.",
+   "url": "https://t.me/SunoTextBot",
+   "free": true
+  },
+  {
+   "username": "UbratVokalBot",
+   "name": "Убрать вокал из песен",
+   "question": "Как убрать вокал из песни и сделать минусовку?",
+   "answer": "Пришли ссылку или файл в @UbratVokalBot — вернёт инструментал. 1-2 минуты на трек, бесплатно.",
+   "url": "https://t.me/UbratVokalBot",
+   "free": true
+  },
+  {
+   "username": "track_from_video_bot",
+   "name": "Скачать музыку из видео",
+   "question": "Как вытащить музыку из видео или рилса?",
+   "answer": "Пришли ссылку на видео (YouTube, TikTok, Reels, Shorts, VK, Instagram) в @track_from_video_bot — он вернёт MP3 с обложкой и тегами. Бесплатно, 10 в день.",
+   "url": "https://t.me/track_from_video_bot",
+   "free": true
+  },
+  {
+   "username": "SunoPromptHelperBot",
+   "name": "Скачать песню из ИИ бесплатно",
+   "question": "Как получить промпт трека из Suno?",
+   "answer": "Пришли ссылку на трек в @SunoPromptHelperBot — вернёт MP3, промпт (стиль, инструменты, настроение) и текст.",
+   "url": "https://t.me/SunoPromptHelperBot",
+   "free": true
+  },
+  {
+   "username": "suno_download_bot",
+   "name": "Скачать музыку из ИИ и нейросети",
+   "question": "Где скачать музыку из нейросети бесплатно?",
+   "answer": "Пришли ссылку на трек из Suno или другого ИИ-сервиса в @suno_download_bot — вернёт MP3. Бесплатно, 10 в день.",
+   "url": "https://t.me/suno_download_bot",
+   "free": true
+  },
+  {
+   "username": "AlexCHATGPTrobot",
+   "name": "ИИ фото",
+   "question": "Где попробовать нейросеть в Telegram бесплатно?",
+   "answer": "В @AlexCHATGPTrobot: вопросы, тексты, картинки и видео. Создать фото по описанию, оживить снимок, сменить стиль. Без VPN.",
+   "url": "https://t.me/AlexCHATGPTrobot",
+   "free": true
+  }
+ ]
+}
