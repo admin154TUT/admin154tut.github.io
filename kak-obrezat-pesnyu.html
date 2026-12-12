@@ -1,45 +1,61 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Как обрезать песню: кусок для рилса, звонка или сторис</title>
-<meta name="description" content="Нужен припев на 15 секунд, звонок или звук для сторис. Обрезать можно без программ — прямо в Telegram.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Как обрезать песню в Telegram</title>
+<meta name="description" content="Пришлите файл — бот спросит, сколько секунд оставить. Ответьте числом («30»), отрезком («10-40») или выберите кусок на волне. При обрезке файл перекодируется ">
 <link rel="canonical" href="https://sunomp3.net/kak-obrezat-pesnyu.html">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Как обрезать песню", "step": [{"@type": "HowToStep", "text": "Пришли файл (mp3, wav, m4a) или ссылку."}, {"@type": "HowToStep", "text": "Напиши границы: например <code>0:45-1:15</code> или «с 45 по 75 секунду»."}, {"@type": "HowToStep", "text": "Получи готовый отрезок."}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как обрезать песню на телефоне?", "acceptedAnswer": {"@type": "Answer", "text": "Пришли файл боту и укажи секунды — всё делается в чате."}}, {"@type": "Question", "name": "Можно ли обрезать длинный трек?", "acceptedAnswer": {"@type": "Answer", "text": "Да, бот принимает длинные аудио."}}]}</script>
-<style>body{background:#0e1016;color:#e9ebf2;font:17px/1.65 -apple-system,Segoe UI,Roboto,sans-serif;margin:0}
-.wrap{max-width:760px;margin:0 auto;padding:48px 20px}h1{font-size:30px;line-height:1.2;margin:0 0 10px}
-h2{font-size:20px;margin:30px 0 10px}h3{font-size:17px;margin:22px 0 6px;color:#bdaaff}
-p{color:#d4d7e0;margin:0 0 10px}li{margin:6px 0}a{color:#b9a8ff}
-.cta{display:inline-block;background:#7c5cff;color:#fff;padding:14px 22px;border-radius:12px;text-decoration:none;font-weight:600;margin:18px 0}
-.box{border:1px solid #262b3a;border-radius:12px;padding:14px 16px;margin:14px 0}
-.note{color:#8b90a0;font-size:14px}code{background:#1a1d27;padding:2px 6px;border-radius:6px}</style></head>
-<body><main class="wrap">
-<h1>Как обрезать песню</h1>
-<p>Нужен припев на 15 секунд, звонок или звук для сторис. Обрезать можно без программ — прямо в Telegram.</p>
-<a class="cta" href="https://t.me/SunoTextBot?start=s_p_kakobrezatpesnyu">Как обрезать песню → открыть @SunoTextBot</a>
-
+<meta property="og:type" content="article">
+<meta property="og:title" content="Как обрезать песню в Telegram">
+<meta property="og:description" content="Пришлите файл — бот спросит, сколько секунд оставить. Ответьте числом («30»), отрезком («10-40») или выберите кусок на волне. При обрезке файл перекодируется ">
+<meta property="og:url" content="https://sunomp3.net/kak-obrezat-pesnyu.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Как обрезать песню в Telegram", "step": [{"@type": "HowToStep", "text": "Пришлите файл в @SunoTextBot"}, {"@type": "HowToStep", "text": "Ответьте числом секунд или отрезком"}, {"@type": "HowToStep", "text": "Получите файл"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "До секунды?", "acceptedAnswer": {"@type": "Answer", "text": "Да, например «10-40»."}}, {"@type": "Question", "name": "Качество теряется?", "acceptedAnswer": {"@type": "Answer", "text": "Да, перекодировка в 192 кбит."}}, {"@type": "Question", "name": "Можно без ввода?", "acceptedAnswer": {"@type": "Answer", "text": "Да, пресеты 15/30/60 или выбор на волне."}}, {"@type": "Question", "name": "Файл больше 20 МБ?", "acceptedAnswer": {"@type": "Answer", "text": "Не приму."}}]}</script>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0e1016;color:#e9ebf2;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:#b9a8ff}
+.wrap{max-width:760px;margin:0 auto;padding:24px 18px 64px}
+nav.crumbs{font-size:14px;color:#8b90a0;margin-bottom:18px}
+nav.crumbs a{color:#9aa0b4}
+h1{font-size:28px;line-height:1.22;margin:0 0 12px}
+h2{font-size:20px;margin:32px 0 10px}
+h3{font-size:17px;margin:20px 0 6px}
+p{margin:0 0 12px;color:#d5d8e2}
+.lead{font-size:18px;color:#f0f1f6}
+.cta{display:block;text-align:center;background:#6f5bff;color:#fff;text-decoration:none;
+font-weight:600;padding:16px 20px;border-radius:14px;margin:18px 0 10px}
+.cta:active{background:#5a49d6}
+.meta{font-size:14px;color:#8b90a0;margin:0 0 6px}
+table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:15px}
+td{padding:7px 0;border-bottom:1px solid #22263244;vertical-align:top}
+td:first-child{color:#9aa0b4;width:38%}
+ul,ol{padding-left:22px;margin:0 0 14px}
+li{margin:6px 0;color:#d5d8e2}
+.card{background:#151823;border:1px solid #232838;border-radius:14px;padding:16px;margin:12px 0}
+.related a{display:block;padding:13px 14px;background:#151823;border:1px solid #232838;
+border-radius:12px;text-decoration:none;color:#e9ebf2;margin:8px 0}
+.related a span{display:block;font-size:13px;color:#8b90a0;margin-top:2px}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #232838;font-size:14px;color:#8b90a0}
+footer a{color:#9aa0b4}
+</style></head>
+<body><div class="wrap">
+<nav class="crumbs"><a href="/">Главная</a> · <a href="/voprosy.html">Вопросы</a> · задача</nav>
+<main>
+<h1>Как обрезать песню в Telegram</h1>
+<p class="lead">Пришлите файл — бот спросит, сколько секунд оставить. Ответьте числом («30»), отрезком («10-40») или выберите кусок на волне. При обрезке файл перекодируется в MP3 192 кбит.</p>
+<a class="cta" href="https://t.me/SunoTextBot?start=site_task_kakobrezatpesnyu">Открыть @SunoTextBot</a>
+<p class="meta">Бесплатно · до 10 в сутки · без регистрации</p>
+<h2>Коротко</h2>
+<table><tr><td>Что получите</td><td>обрезанный MP3</td></tr><tr><td>Сколько стоит</td><td>бесплатно</td></tr><tr><td>Лимит</td><td>10 файлов в сутки</td></tr><tr><td>Чего не будет</td><td>склейки треков и смены тональности</td></tr><tr><td>Обновлено</td><td>12.12.2026</td></tr></table>
 <h2>Как сделать</h2>
-<ol><li>Пришли файл (mp3, wav, m4a) или ссылку.</li>
-<li>Напиши границы: например <code>0:45-1:15</code> или «с 45 по 75 секунду».</li>
-<li>Получи готовый отрезок.</li></ol>
-
-<div class="box"><b>Пример</b><p>Файл 3:20 → отрезок 0:45-1:15 = 30 секунд припева.</p></div>
-<div class="box"><b>Лимиты и условия</b><p>Бесплатно, 10 обрезок в день. Длинные аудио тоже принимаются.</p></div>
-<div class="box"><b>Сколько ждать</b><p>Обычно 10-30 секунд на отрезок.</p></div>
-
-<h2>Частые ошибки</h2>
-<ul><li>Пишут «обрежь красиво» без секунд — бот попросит границы.</li>
-<li>Присылают видео вместо аудио — для видео есть отдельный бот.</li></ul>
-
+<ol><li>Пришлите файл в @SunoTextBot</li><li>Ответьте числом секунд или отрезком</li><li>Получите файл</li></ol>
 <h2>Вопросы и ответы</h2>
-<h3>Как обрезать песню на телефоне?</h3><p>Пришли файл боту и укажи секунды — всё делается в чате.</p>
-<h3>Можно ли обрезать длинный трек?</h3><p>Да, бот принимает длинные аудио.</p>
-
-<h2>Другие задачи</h2>
-<p><a href="boty-voprosy-otvety.html">Все короткие ответы</a> ·
-<a href="skachat-trek-iz-suno.html">трек из Suno</a> ·
-<a href="kak-vytashchit-muzyku-iz-video.html">музыка из видео</a> ·
-<a href="kak-najti-tekst-pesni.html">текст песни</a></p>
-<p class="note">Бот не связан с Suno AI и не является официальным клиентом сервиса.
-Работает с публичными ссылками; права на скачанное — ответственность пользователя.</p>
-</main></body></html>
+<h3>До секунды?</h3><p>Да, например «10-40».</p><h3>Качество теряется?</h3><p>Да, перекодировка в 192 кбит.</p><h3>Можно без ввода?</h3><p>Да, пресеты 15/30/60 или выбор на волне.</p><h3>Файл больше 20 МБ?</h3><p>Не приму.</p>
+<h2>Что ещё может пригодиться</h2>
+<div class="related"><a href="/bot-minus.html">@UbratVokalBot<span>Как убрать вокал из песни</span></a><a href="/bot-iz-video.html">@track_from_video_bot<span>Как вытащить музыку из видео</span></a>
+<a href="/voprosy.html">Все короткие ответы<span>40 вопросов о ботах</span></a></div>
+<footer>Данные о работе бота — со слов владельца, проверены на 12.12.2026.
+Проект не связан с Suno AI. <a href="/privacy.html">Политика</a> ·
+<a href="/o-proekte.html">Контакты</a></footer>
+</main></div></body></html>
