@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Сколько ждать файл от бота — тайминги и что делать, если дольше</title>
+<meta name="description" content="Замерено на сервере: медиана выдачи MP3 — 38 секунд, 90-й процентиль — 53 секунды, видео — около 45. Что делать, если дольше.">
+<link rel="canonical" href="https://sunomp3.net/skolko-zhdat.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Сколько ждать файл от бота — тайминги и что делать, если дольше">
+<meta property="og:description" content="Замерено на сервере: медиана выдачи MP3 — 38 секунд, 90-й процентиль — 53 секунды, видео — около 45. Что делать, если дольше.">
+<meta property="og:url" content="https://sunomp3.net/skolko-zhdat.html">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0e1016;color:#e9ebf2;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:#b9a8ff}
+.wrap{max-width:760px;margin:0 auto;padding:24px 18px 64px}
+nav.crumbs{font-size:14px;color:#8b90a0;margin-bottom:18px}
+nav.crumbs a{color:#9aa0b4}
+h1{font-size:28px;line-height:1.22;margin:0 0 12px}
+h2{font-size:20px;margin:32px 0 10px}
+h3{font-size:17px;margin:20px 0 6px}
+p{margin:0 0 12px;color:#d5d8e2}
+.lead{font-size:18px;color:#f0f1f6}
+.cta{display:block;text-align:center;background:#6f5bff;color:#fff;text-decoration:none;
+font-weight:600;padding:16px 20px;border-radius:14px;margin:18px 0 10px}
+.cta:active{background:#5a49d6}
+.meta{font-size:14px;color:#8b90a0;margin:0 0 6px}
+table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:15px}
+td{padding:7px 0;border-bottom:1px solid #22263244;vertical-align:top}
+td:first-child{color:#9aa0b4;width:38%}
+ul,ol{padding-left:22px;margin:0 0 14px}
+li{margin:6px 0;color:#d5d8e2}
+.card{background:#151823;border:1px solid #232838;border-radius:14px;padding:16px;margin:12px 0}
+.related a{display:block;padding:13px 14px;background:#151823;border:1px solid #232838;
+border-radius:12px;text-decoration:none;color:#e9ebf2;margin:8px 0}
+.related a span{display:block;font-size:13px;color:#8b90a0;margin-top:2px}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #232838;font-size:14px;color:#8b90a0}
+footer a{color:#9aa0b4}
+</style></head><body><div class="wrap">
+<main>
+<nav class="crumbs"><a href="/">Главная</a> · <a href="/voprosy.html">Вопросы</a> · сколько ждать</nav>
+<h1>Сколько ждать файл от бота</h1>
+<p class="lead">Обычно меньше минуты. По замерам на нашем сервере: медиана выдачи MP3 — 38 секунд,
+90-й процентиль — 53 секунды, видео — около 45 секунд. Если прошло больше двух минут — дело не в скорости.</p>
+<a class="cta" href="https://t.me/sunoMP3bot?start=site_wait">Открыть @sunoMP3bot</a>
+
+<h2>Тайминги</h2>
+<table>
+<tr><td>MP3 из Suno</td><td>медиана 38 с · 90% быстрее 53 с</td></tr>
+<tr><td>Звук из видео</td><td>около 45 с</td></tr>
+<tr><td>WAV</td><td>около 40 с, файл больше MP3</td></tr>
+<tr><td>Обрезка</td><td>несколько секунд</td></tr>
+<tr><td>Перевод</td><td>несколько секунд</td></tr>
+</table>
+<p class="meta">Замеры по нашему серверу за декабрь 2026. У вас может быть дольше из-за скорости сети.</p>
+
+<h2>Что делает бот, пока вы ждёте</h2>
+<ol>
+<li>Проверяет ссылку.</li>
+<li>Запрашивает страницу трека у источника.</li>
+<li>Скачивает звук и обложку.</li>
+<li>Собирает файл с названием и тегами.</li>
+<li>Отправляет в чат.</li>
+</ol>
+
+<h2>Если дольше двух минут</h2>
+<ol>
+<li>Проверьте ссылку — она должна быть публичной и вести на трек, а не на плейлист.</li>
+<li>Посмотрите, не кончился ли дневной лимит.</li>
+<li>Пришлите ссылку ещё раз — иногда источник отвечает медленно.</li>
+<li>Если повтор не помог, загляните в <a href="/bot-ne-rabotaet.html">разбор пяти причин</a>.</li>
+</ol>
+
+<h2>Вопросы и ответы</h2>
+<h3>Бот «завис» — это нормально?</h3><p>Нет. Если дольше двух минут — скорее всего ссылка не подошла.</p>
+<h3>Можно закрыть чат?</h3><p>Да, файл придёт и без вас.</p>
+<h3>Почему WAV дольше?</h3><p>Файл больше: около 10 МБ на минуту записи.</p>
+<footer>Обновлено 12.12.2026. <a href="/limity.html">Лимиты</a> ·
+<a href="/bot-ne-rabotaet.html">Не работает</a></footer>
+</main></div></body></html>
