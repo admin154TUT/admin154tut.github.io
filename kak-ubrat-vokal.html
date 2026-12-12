@@ -1,45 +1,61 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Как убрать вокал из песни и получить минусовку</title>
-<meta name="description" content="Нужна минусовка для выступления, караоке или ремикса. Голос отделяется от музыки нейросетью — по ссылке или файлу.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Как убрать вокал из песни</title>
+<meta name="description" content="Пришлите трек или ссылку — бот вернёт минус без голоса. Можно получить и акапеллу. Честно о качестве: если трек записан в широком стерео, вокал может остаться">
 <link rel="canonical" href="https://sunomp3.net/kak-ubrat-vokal.html">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Как убрать вокал из песни", "step": [{"@type": "HowToStep", "text": "Пришли ссылку на трек или файл."}, {"@type": "HowToStep", "text": "Выбери, что нужно: инструментал или отдельно голос."}, {"@type": "HowToStep", "text": "Получи результат файлом."}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как сделать минусовку из песни?", "acceptedAnswer": {"@type": "Answer", "text": "Пришли трек боту — он вернёт инструментал без вокала."}}, {"@type": "Question", "name": "Можно ли отделить голос?", "acceptedAnswer": {"@type": "Answer", "text": "Да, бот отдаёт и голос, и инструментал отдельными файлами."}}]}</script>
-<style>body{background:#0e1016;color:#e9ebf2;font:17px/1.65 -apple-system,Segoe UI,Roboto,sans-serif;margin:0}
-.wrap{max-width:760px;margin:0 auto;padding:48px 20px}h1{font-size:30px;line-height:1.2;margin:0 0 10px}
-h2{font-size:20px;margin:30px 0 10px}h3{font-size:17px;margin:22px 0 6px;color:#bdaaff}
-p{color:#d4d7e0;margin:0 0 10px}li{margin:6px 0}a{color:#b9a8ff}
-.cta{display:inline-block;background:#7c5cff;color:#fff;padding:14px 22px;border-radius:12px;text-decoration:none;font-weight:600;margin:18px 0}
-.box{border:1px solid #262b3a;border-radius:12px;padding:14px 16px;margin:14px 0}
-.note{color:#8b90a0;font-size:14px}code{background:#1a1d27;padding:2px 6px;border-radius:6px}</style></head>
-<body><main class="wrap">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Как убрать вокал из песни">
+<meta property="og:description" content="Пришлите трек или ссылку — бот вернёт минус без голоса. Можно получить и акапеллу. Честно о качестве: если трек записан в широком стерео, вокал может остаться">
+<meta property="og:url" content="https://sunomp3.net/kak-ubrat-vokal.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Как убрать вокал из песни", "step": [{"@type": "HowToStep", "text": "Пришлите трек в @UbratVokalBot"}, {"@type": "HowToStep", "text": "Дождитесь минуса"}, {"@type": "HowToStep", "text": "При желании обрежьте"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Почему вокал слышен?", "acceptedAnswer": {"@type": "Answer", "text": "Так записан трек — гашение центра не справляется."}}, {"@type": "Question", "name": "Акапелла есть?", "acceptedAnswer": {"@type": "Answer", "text": "Да."}}, {"@type": "Question", "name": "Сколько в день?", "acceptedAnswer": {"@type": "Answer", "text": "До 10."}}, {"@type": "Question", "name": "Ссылка подойдёт?", "acceptedAnswer": {"@type": "Answer", "text": "Да, публичная."}}]}</script>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0e1016;color:#e9ebf2;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:#b9a8ff}
+.wrap{max-width:760px;margin:0 auto;padding:24px 18px 64px}
+nav.crumbs{font-size:14px;color:#8b90a0;margin-bottom:18px}
+nav.crumbs a{color:#9aa0b4}
+h1{font-size:28px;line-height:1.22;margin:0 0 12px}
+h2{font-size:20px;margin:32px 0 10px}
+h3{font-size:17px;margin:20px 0 6px}
+p{margin:0 0 12px;color:#d5d8e2}
+.lead{font-size:18px;color:#f0f1f6}
+.cta{display:block;text-align:center;background:#6f5bff;color:#fff;text-decoration:none;
+font-weight:600;padding:16px 20px;border-radius:14px;margin:18px 0 10px}
+.cta:active{background:#5a49d6}
+.meta{font-size:14px;color:#8b90a0;margin:0 0 6px}
+table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:15px}
+td{padding:7px 0;border-bottom:1px solid #22263244;vertical-align:top}
+td:first-child{color:#9aa0b4;width:38%}
+ul,ol{padding-left:22px;margin:0 0 14px}
+li{margin:6px 0;color:#d5d8e2}
+.card{background:#151823;border:1px solid #232838;border-radius:14px;padding:16px;margin:12px 0}
+.related a{display:block;padding:13px 14px;background:#151823;border:1px solid #232838;
+border-radius:12px;text-decoration:none;color:#e9ebf2;margin:8px 0}
+.related a span{display:block;font-size:13px;color:#8b90a0;margin-top:2px}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #232838;font-size:14px;color:#8b90a0}
+footer a{color:#9aa0b4}
+</style></head>
+<body><div class="wrap">
+<nav class="crumbs"><a href="/">Главная</a> · <a href="/voprosy.html">Вопросы</a> · задача</nav>
+<main>
 <h1>Как убрать вокал из песни</h1>
-<p>Нужна минусовка для выступления, караоке или ремикса. Голос отделяется от музыки нейросетью — по ссылке или файлу.</p>
-<a class="cta" href="https://t.me/UbratVokalBot?start=s_p_kakubratvokal">Как убрать вокал из песни → открыть @UbratVokalBot</a>
-
+<p class="lead">Пришлите трек или ссылку — бот вернёт минус без голоса. Можно получить и акапеллу. Честно о качестве: если трек записан в широком стерео, вокал может остаться слышен.</p>
+<a class="cta" href="https://t.me/UbratVokalBot?start=site_task_kakubratvokal">Открыть @UbratVokalBot</a>
+<p class="meta">Бесплатно · до 10 в сутки · без регистрации</p>
+<h2>Коротко</h2>
+<table><tr><td>Что получите</td><td>минус или акапеллу</td></tr><tr><td>Сколько стоит</td><td>бесплатно</td></tr><tr><td>Лимит</td><td>10 файлов в сутки</td></tr><tr><td>Чего не будет</td><td>идеального разделения на широком стерео</td></tr><tr><td>Обновлено</td><td>12.12.2026</td></tr></table>
 <h2>Как сделать</h2>
-<ol><li>Пришли ссылку на трек или файл.</li>
-<li>Выбери, что нужно: инструментал или отдельно голос.</li>
-<li>Получи результат файлом.</li></ol>
-
-<div class="box"><b>Пример</b><p>Трек 3:10 → инструментал без голоса, 1-2 минуты обработки.</p></div>
-<div class="box"><b>Лимиты и условия</b><p>Бесплатно, 10 обработок в день.</p></div>
-<div class="box"><b>Сколько ждать</b><p>1-2 минуты на трек.</p></div>
-
-<h2>Частые ошибки</h2>
-<ul><li>Ждут идеального разделения на любом треке — сложные миксы делятся хуже.</li>
-<li>Присылают видео вместо аудио.</li></ul>
-
+<ol><li>Пришлите трек в @UbratVokalBot</li><li>Дождитесь минуса</li><li>При желании обрежьте</li></ol>
 <h2>Вопросы и ответы</h2>
-<h3>Как сделать минусовку из песни?</h3><p>Пришли трек боту — он вернёт инструментал без вокала.</p>
-<h3>Можно ли отделить голос?</h3><p>Да, бот отдаёт и голос, и инструментал отдельными файлами.</p>
-
-<h2>Другие задачи</h2>
-<p><a href="boty-voprosy-otvety.html">Все короткие ответы</a> ·
-<a href="skachat-trek-iz-suno.html">трек из Suno</a> ·
-<a href="kak-vytashchit-muzyku-iz-video.html">музыка из видео</a> ·
-<a href="kak-najti-tekst-pesni.html">текст песни</a></p>
-<p class="note">Бот не связан с Suno AI и не является официальным клиентом сервиса.
-Работает с публичными ссылками; права на скачанное — ответственность пользователя.</p>
-</main></body></html>
+<h3>Почему вокал слышен?</h3><p>Так записан трек — гашение центра не справляется.</p><h3>Акапелла есть?</h3><p>Да.</p><h3>Сколько в день?</h3><p>До 10.</p><h3>Ссылка подойдёт?</h3><p>Да, публичная.</p>
+<h2>Что ещё может пригодиться</h2>
+<div class="related"><a href="/bot-obrezka.html">@SunoTextBot<span>Как обрезать песню в Telegram</span></a><a href="/bot-iz-video.html">@track_from_video_bot<span>Как вытащить музыку из видео</span></a>
+<a href="/voprosy.html">Все короткие ответы<span>40 вопросов о ботах</span></a></div>
+<footer>Данные о работе бота — со слов владельца, проверены на 12.12.2026.
+Проект не связан с Suno AI. <a href="/privacy.html">Политика</a> ·
+<a href="/o-proekte.html">Контакты</a></footer>
+</main></div></body></html>
