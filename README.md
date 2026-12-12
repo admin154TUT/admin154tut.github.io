@@ -6,7 +6,7 @@
 и вертикальное видео 1080×1920 для Reels. Бесплатно 10 треков в день, без регистрации
 и без расширений.
 
-**Бот:** [@sunoMP3bot](https://t.me/sunoMP3bot) · **Сайт:** https://admin154tut.github.io/
+**Бот:** [@sunoMP3bot](https://t.me/sunoMP3bot) · **Сайт:** https://sunomp3.net/
 
 ---
 
