@@ -1,46 +1,61 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Как вытащить музыку из видео: YouTube, Reels, TikTok, Shorts</title>
-<meta name="description" content="Из ролика нужен только звук: трек для монтажа, музыка из рилса, звук из shorts. Скачивать видео целиком не нужно.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Как вытащить музыку из видео</title>
+<meta name="description" content="Пришлите боту ссылку на ролик — из рилса, тиктока, шортса или обычного видео — и получите звук отдельным MP3. Под файлом три кнопки: обрезать, убрать вокал, п">
 <link rel="canonical" href="https://sunomp3.net/kak-vytashchit-muzyku-iz-video.html">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Как вытащить музыку из видео", "step": [{"@type": "HowToStep", "text": "Скопируй ссылку на видео (YouTube, TikTok, Reels, Shorts, VK, Instagram)."}, {"@type": "HowToStep", "text": "Отправь ссылку боту @track_from_video_bot."}, {"@type": "HowToStep", "text": "Получи MP3 с обложкой и тегами."}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как скачать музыку из рилса без водяного знака?", "acceptedAnswer": {"@type": "Answer", "text": "Пришли ссылку на рилс боту — он вернёт MP3 без видео и без водяных знаков."}}, {"@type": "Question", "name": "Работает ли с TikTok и Shorts?", "acceptedAnswer": {"@type": "Answer", "text": "Да: TikTok, YouTube, Shorts, Reels, VK, Instagram — любая публичная ссылка."}}]}</script>
-<style>body{background:#0e1016;color:#e9ebf2;font:17px/1.65 -apple-system,Segoe UI,Roboto,sans-serif;margin:0}
-.wrap{max-width:760px;margin:0 auto;padding:48px 20px}h1{font-size:30px;line-height:1.2;margin:0 0 10px}
-h2{font-size:20px;margin:30px 0 10px}h3{font-size:17px;margin:22px 0 6px;color:#bdaaff}
-p{color:#d4d7e0;margin:0 0 10px}li{margin:6px 0}a{color:#b9a8ff}
-.cta{display:inline-block;background:#7c5cff;color:#fff;padding:14px 22px;border-radius:12px;text-decoration:none;font-weight:600;margin:18px 0}
-.box{border:1px solid #262b3a;border-radius:12px;padding:14px 16px;margin:14px 0}
-.note{color:#8b90a0;font-size:14px}code{background:#1a1d27;padding:2px 6px;border-radius:6px}</style></head>
-<body><main class="wrap">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Как вытащить музыку из видео">
+<meta property="og:description" content="Пришлите боту ссылку на ролик — из рилса, тиктока, шортса или обычного видео — и получите звук отдельным MP3. Под файлом три кнопки: обрезать, убрать вокал, п">
+<meta property="og:url" content="https://sunomp3.net/kak-vytashchit-muzyku-iz-video.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Как вытащить музыку из видео", "step": [{"@type": "HowToStep", "text": "Скопируйте ссылку на видео"}, {"@type": "HowToStep", "text": "Отправьте её в @track_from_video_bot"}, {"@type": "HowToStep", "text": "Получите MP3"}, {"@type": "HowToStep", "text": "Обрежьте или уберите вокал, если нужно"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Из каких сервисов?", "acceptedAnswer": {"@type": "Answer", "text": "Из тех, где ссылка публичная."}}, {"@type": "Question", "name": "Видео скачается?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, только звук."}}, {"@type": "Question", "name": "Почему трек короткий?", "acceptedAnswer": {"@type": "Answer", "text": "Бот берёт длину ролика."}}, {"@type": "Question", "name": "Можно с телефона?", "acceptedAnswer": {"@type": "Answer", "text": "Да."}}]}</script>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0e1016;color:#e9ebf2;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:#b9a8ff}
+.wrap{max-width:760px;margin:0 auto;padding:24px 18px 64px}
+nav.crumbs{font-size:14px;color:#8b90a0;margin-bottom:18px}
+nav.crumbs a{color:#9aa0b4}
+h1{font-size:28px;line-height:1.22;margin:0 0 12px}
+h2{font-size:20px;margin:32px 0 10px}
+h3{font-size:17px;margin:20px 0 6px}
+p{margin:0 0 12px;color:#d5d8e2}
+.lead{font-size:18px;color:#f0f1f6}
+.cta{display:block;text-align:center;background:#6f5bff;color:#fff;text-decoration:none;
+font-weight:600;padding:16px 20px;border-radius:14px;margin:18px 0 10px}
+.cta:active{background:#5a49d6}
+.meta{font-size:14px;color:#8b90a0;margin:0 0 6px}
+table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:15px}
+td{padding:7px 0;border-bottom:1px solid #22263244;vertical-align:top}
+td:first-child{color:#9aa0b4;width:38%}
+ul,ol{padding-left:22px;margin:0 0 14px}
+li{margin:6px 0;color:#d5d8e2}
+.card{background:#151823;border:1px solid #232838;border-radius:14px;padding:16px;margin:12px 0}
+.related a{display:block;padding:13px 14px;background:#151823;border:1px solid #232838;
+border-radius:12px;text-decoration:none;color:#e9ebf2;margin:8px 0}
+.related a span{display:block;font-size:13px;color:#8b90a0;margin-top:2px}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #232838;font-size:14px;color:#8b90a0}
+footer a{color:#9aa0b4}
+</style></head>
+<body><div class="wrap">
+<nav class="crumbs"><a href="/">Главная</a> · <a href="/voprosy.html">Вопросы</a> · задача</nav>
+<main>
 <h1>Как вытащить музыку из видео</h1>
-<p>Из ролика нужен только звук: трек для монтажа, музыка из рилса, звук из shorts. Скачивать видео целиком не нужно.</p>
-<a class="cta" href="https://t.me/track_from_video_bot?start=s_p_kakvytashchitmuzyk">Как вытащить музыку из видео → открыть @track_from_video_bot</a>
-
+<p class="lead">Пришлите боту ссылку на ролик — из рилса, тиктока, шортса или обычного видео — и получите звук отдельным MP3. Под файлом три кнопки: обрезать, убрать вокал, поделиться.</p>
+<a class="cta" href="https://t.me/track_from_video_bot?start=site_task_kakvytashchitmuzykuizvid">Открыть @track_from_video_bot</a>
+<p class="meta">Бесплатно · до 10 в сутки · без регистрации</p>
+<h2>Коротко</h2>
+<table><tr><td>Что получите</td><td>MP3 со звуком из ролика</td></tr><tr><td>Сколько стоит</td><td>бесплатно</td></tr><tr><td>Лимит</td><td>10 файлов в сутки</td></tr><tr><td>Чего не будет</td><td>видео целиком — только звук</td></tr><tr><td>Обновлено</td><td>12.12.2026</td></tr></table>
 <h2>Как сделать</h2>
-<ol><li>Скопируй ссылку на видео (YouTube, TikTok, Reels, Shorts, VK, Instagram).</li>
-<li>Отправь ссылку боту @track_from_video_bot.</li>
-<li>Получи MP3 с обложкой и тегами.</li></ol>
-
-<div class="box"><b>Пример</b><p>Ссылка на рилс → MP3 с названием и обложкой, готов к монтажу.</p></div>
-<div class="box"><b>Лимиты и условия</b><p>Бесплатно, 10 файлов в день. Без регистрации и VPN.</p></div>
-<div class="box"><b>Сколько ждать</b><p>Обычно меньше минуты.</p></div>
-
-<h2>Частые ошибки</h2>
-<ul><li>Присылают сам файл видео — бот ждёт ссылку.</li>
-<li>Ссылки из закрытых профилей не работают: бот видит только публичное.</li>
-<li>Ждут «определись, что за песня» — для этого есть бот текста и поиска.</li></ul>
-
+<ol><li>Скопируйте ссылку на видео</li><li>Отправьте её в @track_from_video_bot</li><li>Получите MP3</li><li>Обрежьте или уберите вокал, если нужно</li></ol>
 <h2>Вопросы и ответы</h2>
-<h3>Как скачать музыку из рилса без водяного знака?</h3><p>Пришли ссылку на рилс боту — он вернёт MP3 без видео и без водяных знаков.</p>
-<h3>Работает ли с TikTok и Shorts?</h3><p>Да: TikTok, YouTube, Shorts, Reels, VK, Instagram — любая публичная ссылка.</p>
-
-<h2>Другие задачи</h2>
-<p><a href="boty-voprosy-otvety.html">Все короткие ответы</a> ·
-<a href="skachat-trek-iz-suno.html">трек из Suno</a> ·
-<a href="kak-vytashchit-muzyku-iz-video.html">музыка из видео</a> ·
-<a href="kak-najti-tekst-pesni.html">текст песни</a></p>
-<p class="note">Бот не связан с Suno AI и не является официальным клиентом сервиса.
-Работает с публичными ссылками; права на скачанное — ответственность пользователя.</p>
-</main></body></html>
+<h3>Из каких сервисов?</h3><p>Из тех, где ссылка публичная.</p><h3>Видео скачается?</h3><p>Нет, только звук.</p><h3>Почему трек короткий?</h3><p>Бот берёт длину ролика.</p><h3>Можно с телефона?</h3><p>Да.</p>
+<h2>Что ещё может пригодиться</h2>
+<div class="related"><a href="/bot-obrezka.html">@SunoTextBot<span>Как обрезать песню в Telegram</span></a><a href="/bot-minus.html">@UbratVokalBot<span>Как убрать вокал из песни</span></a><a href="/bot-tekst-pesni.html">@text_pesni_robot<span>Как найти текст песни по названию</span></a>
+<a href="/voprosy.html">Все короткие ответы<span>40 вопросов о ботах</span></a></div>
+<footer>Данные о работе бота — со слов владельца, проверены на 12.12.2026.
+Проект не связан с Suno AI. <a href="/privacy.html">Политика</a> ·
+<a href="/o-proekte.html">Контакты</a></footer>
+</main></div></body></html>
