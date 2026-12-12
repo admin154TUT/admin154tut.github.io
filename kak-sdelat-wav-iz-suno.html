@@ -1,59 +1,61 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Как получить WAV из Suno: без сжатия, 44.1 кГц / 16 бит</title>
-<meta name="description" content="MP3 сжимает звук. Если нужен исходный WAV — например, для монтажа, мастеринга или релиза — его можно получить из той же ссылки на трек.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Как получить WAV из Suno</title>
+<meta name="description" content="Официально WAV доступен только на Pro и Premier и только с сайта. Бот отдаёт WAV по публичной ссылке без входа в аккаунт. Лимит — 10 файлов в сутки.">
 <link rel="canonical" href="https://sunomp3.net/kak-sdelat-wav-iz-suno.html">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Как сделать WAV из трека Suno", "step": [{"@type": "HowToStep", "text": "Скопируй ссылку на трек в Suno."}, {"@type": "HowToStep", "text": "Отправь её боту @SunoWavBot."}, {"@type": "HowToStep", "text": "Получи WAV 44.1 кГц / 16 бит без пересжатия из MP3."}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Чем WAV отличается от MP3?", "acceptedAnswer": {"@type": "Answer", "text": "WAV не сжимает звук, MP3 сжимает с потерями. Для монтажа и релиза берут WAV."}}, {"@type": "Question", "name": "Можно ли получить WAV без подписки Suno?", "acceptedAnswer": {"@type": "Answer", "text": "Да, через бота: он работает по публичной ссылке на трек."}}]}</script>
-<style>body{background:#0e1016;color:#e9ebf2;font:17px/1.65 -apple-system,Segoe UI,Roboto,sans-serif;margin:0}
-.wrap{max-width:760px;margin:0 auto;padding:48px 20px}h1{font-size:30px;line-height:1.2;margin:0 0 10px}
-h2{font-size:20px;margin:30px 0 10px}h3{font-size:17px;margin:22px 0 6px;color:#bdaaff}
-p{color:#d4d7e0;margin:0 0 10px}li{margin:6px 0}a{color:#b9a8ff}
-.cta{display:inline-block;background:#7c5cff;color:#fff;padding:14px 22px;border-radius:12px;text-decoration:none;font-weight:600;margin:18px 0}
-.box{border:1px solid #262b3a;border-radius:12px;padding:14px 16px;margin:14px 0}
-.note{color:#8b90a0;font-size:14px}code{background:#1a1d27;padding:2px 6px;border-radius:6px}</style></head>
-<body><main class="wrap">
-<h1>Как сделать WAV из трека Suno</h1>
-<p>MP3 сжимает звук. Если нужен исходный WAV — например, для монтажа, мастеринга или релиза — его можно получить из той же ссылки на трек.</p>
-<a class="cta" href="https://t.me/SunoWavBot?start=s_p_kaksdelatwavizsuno">Как сделать WAV из трека Suno → открыть @SunoWavBot</a>
-
+<meta property="og:type" content="article">
+<meta property="og:title" content="Как получить WAV из Suno">
+<meta property="og:description" content="Официально WAV доступен только на Pro и Premier и только с сайта. Бот отдаёт WAV по публичной ссылке без входа в аккаунт. Лимит — 10 файлов в сутки.">
+<meta property="og:url" content="https://sunomp3.net/kak-sdelat-wav-iz-suno.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Как получить WAV из Suno", "step": [{"@type": "HowToStep", "text": "Скопируйте ссылку на трек"}, {"@type": "HowToStep", "text": "Пришлите её в @SunoWavBot"}, {"@type": "HowToStep", "text": "Получите WAV"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Почему Suno не даёт WAV?", "acceptedAnswer": {"@type": "Answer", "text": "По справке Suno WAV только на Pro и Premier и только с сайта, не с телефона."}}, {"@type": "Question", "name": "Сколько весит?", "acceptedAnswer": {"@type": "Answer", "text": "Около 10 МБ на минуту."}}, {"@type": "Question", "name": "Зачем WAV?", "acceptedAnswer": {"@type": "Answer", "text": "Для монтажа и мастеринга."}}, {"@type": "Question", "name": "Это подписка?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, бот не заменяет Pro."}}]}</script>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0e1016;color:#e9ebf2;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:#b9a8ff}
+.wrap{max-width:760px;margin:0 auto;padding:24px 18px 64px}
+nav.crumbs{font-size:14px;color:#8b90a0;margin-bottom:18px}
+nav.crumbs a{color:#9aa0b4}
+h1{font-size:28px;line-height:1.22;margin:0 0 12px}
+h2{font-size:20px;margin:32px 0 10px}
+h3{font-size:17px;margin:20px 0 6px}
+p{margin:0 0 12px;color:#d5d8e2}
+.lead{font-size:18px;color:#f0f1f6}
+.cta{display:block;text-align:center;background:#6f5bff;color:#fff;text-decoration:none;
+font-weight:600;padding:16px 20px;border-radius:14px;margin:18px 0 10px}
+.cta:active{background:#5a49d6}
+.meta{font-size:14px;color:#8b90a0;margin:0 0 6px}
+table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:15px}
+td{padding:7px 0;border-bottom:1px solid #22263244;vertical-align:top}
+td:first-child{color:#9aa0b4;width:38%}
+ul,ol{padding-left:22px;margin:0 0 14px}
+li{margin:6px 0;color:#d5d8e2}
+.card{background:#151823;border:1px solid #232838;border-radius:14px;padding:16px;margin:12px 0}
+.related a{display:block;padding:13px 14px;background:#151823;border:1px solid #232838;
+border-radius:12px;text-decoration:none;color:#e9ebf2;margin:8px 0}
+.related a span{display:block;font-size:13px;color:#8b90a0;margin-top:2px}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #232838;font-size:14px;color:#8b90a0}
+footer a{color:#9aa0b4}
+</style></head>
+<body><div class="wrap">
+<nav class="crumbs"><a href="/">Главная</a> · <a href="/voprosy.html">Вопросы</a> · задача</nav>
+<main>
+<h1>Как получить WAV из Suno</h1>
+<p class="lead">Официально WAV доступен только на Pro и Premier и только с сайта. Бот отдаёт WAV по публичной ссылке без входа в аккаунт. Лимит — 10 файлов в сутки.</p>
+<a class="cta" href="https://t.me/SunoWavBot?start=site_task_kaksdelatwavizsuno">Открыть @SunoWavBot</a>
+<p class="meta">Бесплатно · до 10 в сутки · без регистрации</p>
+<h2>Коротко</h2>
+<table><tr><td>Что получите</td><td>WAV-файл</td></tr><tr><td>Сколько стоит</td><td>бесплатно</td></tr><tr><td>Лимит</td><td>10 файлов в сутки</td></tr><tr><td>Важно</td><td>WAV не улучшает звук, если источник был сжат</td></tr><tr><td>Обновлено</td><td>12.12.2026</td></tr></table>
 <h2>Как сделать</h2>
-<ol><li>Скопируй ссылку на трек в Suno.</li>
-<li>Отправь её боту @SunoWavBot.</li>
-<li>Получи WAV 44.1 кГц / 16 бит без пересжатия из MP3.</li></ol>
-
-<div class="box"><b>Пример</b><p>Ссылка на трек → файл .wav, 44 100 Гц, 16 бит, без потери качества относительно источника.</p></div>
-<div class="box"><b>Лимиты и условия</b><p>Бесплатно, 10 файлов в день. Ограничения по длине трека нет.</p></div>
-<div class="box"><b>Сколько ждать</b><p>WAV тяжелее MP3, поэтому чуть дольше: медиана около 40 секунд.</p></div>
-
-
-<h2>Что говорит сам Suno</h2>
-<p>Официальная справка Suno (проверено 12.12.2026):</p>
-<ul>
-<li>бесплатный аккаунт получает <b>до 7 пробных скачиваний за всё время</b>,
-без коммерческих прав (<a href="https://help.suno.com/en/articles/13614785" rel="nofollow">help.suno.com</a>);</li>
-<li><b>WAV доступен только на Pro и Premier</b>, и качать его нужно с сайта, а не с телефона —
-на телефоне по умолчанию сохраняется MP3
-(<a href="https://help.suno.com/en/articles/2479873" rel="nofollow">help.suno.com</a>).</li>
-</ul>
-<p>То есть у бесплатного аккаунта файл получить можно — но всего 7 раз за всю жизнь аккаунта,
-и только MP3. Бот работает по публичной ссылке и не требует входа в аккаунт Suno.</p>
-
-
-<h2>Частые ошибки</h2>
-<ul><li>Ждут WAV там, где Suno сам отдал MP3 — качество выше источника не станет.</li>
-<li>Качают WAV ради «веса» — для соцсетей наоборот удобнее MP3.</li></ul>
-
+<ol><li>Скопируйте ссылку на трек</li><li>Пришлите её в @SunoWavBot</li><li>Получите WAV</li></ol>
 <h2>Вопросы и ответы</h2>
-<h3>Чем WAV отличается от MP3?</h3><p>WAV не сжимает звук, MP3 сжимает с потерями. Для монтажа и релиза берут WAV.</p>
-<h3>Можно ли получить WAV без подписки Suno?</h3><p>Да, через бота: он работает по публичной ссылке на трек.</p>
-
-<h2>Другие задачи</h2>
-<p><a href="boty-voprosy-otvety.html">Все короткие ответы</a> ·
-<a href="skachat-trek-iz-suno.html">трек из Suno</a> ·
-<a href="kak-vytashchit-muzyku-iz-video.html">музыка из видео</a> ·
-<a href="kak-najti-tekst-pesni.html">текст песни</a></p>
-<p class="note">Бот не связан с Suno AI и не является официальным клиентом сервиса.
-Работает с публичными ссылками; права на скачанное — ответственность пользователя.</p>
-</main></body></html>
+<h3>Почему Suno не даёт WAV?</h3><p>По справке Suno WAV только на Pro и Premier и только с сайта, не с телефона.</p><h3>Сколько весит?</h3><p>Около 10 МБ на минуту.</p><h3>Зачем WAV?</h3><p>Для монтажа и мастеринга.</p><h3>Это подписка?</h3><p>Нет, бот не заменяет Pro.</p>
+<h2>Что ещё может пригодиться</h2>
+<div class="related"><a href="/bot-suno-mp3.html">@sunoMP3bot<span>Как скачать трек из Suno файлом в Telegram</span></a><a href="/bot-obrezka.html">@SunoTextBot<span>Как обрезать песню в Telegram</span></a>
+<a href="/voprosy.html">Все короткие ответы<span>40 вопросов о ботах</span></a></div>
+<footer>Данные о работе бота — со слов владельца, проверены на 12.12.2026.
+Проект не связан с Suno AI. <a href="/privacy.html">Политика</a> ·
+<a href="/o-proekte.html">Контакты</a></footer>
+</main></div></body></html>
