@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>@ai_pesnya_bot — слова песни из нейросети</title>
-<meta name="description" content="Бот находит текст песни по названию. Второй вход в ту же задачу, если первый бот занят.">
+<title>@ai_pesnya_bot — слова песни, свой лимит</title>
+<meta name="description" content="Этот бот ищет текст песни так же, как @text_pesni_robot, но у него свой счётчик: если у первого закончились 10 запросов на сегодня, здесь остаются свои 10. Уд">
 <link rel="canonical" href="https://sunomp3.net/bot-slova.html">
 <meta property="og:type" content="article">
-<meta property="og:title" content="@ai_pesnya_bot — слова песни из нейросети">
-<meta property="og:description" content="Бот находит текст песни по названию. Второй вход в ту же задачу, если первый бот занят.">
+<meta property="og:title" content="@ai_pesnya_bot — слова песни, свой лимит">
+<meta property="og:description" content="Этот бот ищет текст песни так же, как @text_pesni_robot, но у него свой счётчик: если у первого закончились 10 запросов на сегодня, здесь остаются свои 10. Уд">
 <meta property="og:url" content="https://sunomp3.net/bot-slova.html">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "@ai_pesnya_bot", "applicationCategory": "MultimediaApplication", "operatingSystem": "Telegram", "url": "https://t.me/ai_pesnya_bot", "description": "Бот находит текст песни по названию. Второй вход в ту же задачу, если первый бот занят.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RUB"}, "author": {"@type": "Organization", "name": "SunoMP3", "url": "https://sunomp3.net/"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Чем отличается от @text_pesni_robot?", "acceptedAnswer": {"@type": "Answer", "text": "Ничем по сути: это второй вход в ту же задачу."}}, {"@type": "Question", "name": "Бесплатно?", "acceptedAnswer": {"@type": "Answer", "text": "Да, до 10 в сутки."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "@ai_pesnya_bot", "applicationCategory": "MultimediaApplication", "operatingSystem": "Telegram", "url": "https://t.me/ai_pesnya_bot", "description": "Этот бот ищет текст песни так же, как @text_pesni_robot, но у него свой счётчик: если у первого закончились 10 запросов на сегодня, здесь остаются свои 10. Удобно, когда нужно много текстов подряд.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RUB"}, "author": {"@type": "Organization", "name": "SunoMP3", "url": "https://sunomp3.net/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Зачем второй бот с той же функцией?", "acceptedAnswer": {"@type": "Answer", "text": "У каждого бота свой дневной лимит. Если в одном закончились 10 запросов, во втором они остаются."}}, {"@type": "Question", "name": "Лимиты общие?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, отдельные: 10 в этом боте и 10 в @text_pesni_robot."}}, {"@type": "Question", "name": "Можно по строке?", "acceptedAnswer": {"@type": "Answer", "text": "Да, достаточно фрагмента."}}, {"@type": "Question", "name": "Бесплатно?", "acceptedAnswer": {"@type": "Answer", "text": "Да, 10 запросов в сутки."}}]}</script>
 <style>
 :root{color-scheme:dark}
 *{box-sizing:border-box}
@@ -42,15 +42,15 @@ footer a{color:#9aa0b4}
 <body><div class="wrap">
 <nav class="crumbs"><a href="/">Главная</a> · <a href="/voprosy.html">Вопросы</a> · бот @ai_pesnya_bot</nav>
 <main>
-<h1>Как найти слова песни</h1>
-<p class="lead">Бот находит текст песни по названию. Второй вход в ту же задачу, если первый бот занят.</p>
+<h1>Слова песни: второй бот, если у первого кончился лимит</h1>
+<p class="lead">Этот бот ищет текст песни так же, как @text_pesni_robot, но у него свой счётчик: если у первого закончились 10 запросов на сегодня, здесь остаются свои 10. Удобно, когда нужно много текстов подряд.</p>
 <a class="cta" href="https://t.me/ai_pesnya_bot?start=site_bot_slova">Открыть @ai_pesnya_bot</a>
 <p class="meta">Бесплатно · до 10 в сутки · без регистрации</p>
 
 <h2>Коротко о боте</h2>
 <table>
-<tr><td>Что делает</td><td>ищет текст по названию; работает в Telegram</td></tr>
-<tr><td>Чего не делает</td><td>не переводит; не определяет по звуку</td></tr>
+<tr><td>Что делает</td><td>ищет текст песни по названию; даёт свои 10 запросов в сутки — отдельно от другого бота; работает в Telegram</td></tr>
+<tr><td>Чего не делает</td><td>не переводит текст; не определяет песню по звуку; не платный</td></tr>
 <tr><td>Язык</td><td>русский</td></tr>
 <tr><td>Лимит</td><td>до 10 в сутки</td></tr>
 <tr><td>Цена</td><td>бесплатно, платных тарифов нет</td></tr>
@@ -62,7 +62,7 @@ footer a{color:#9aa0b4}
 <ol><li>Откройте @ai_pesnya_bot</li><li>Напишите название</li><li>Получите текст</li></ol>
 
 <h2>Вопросы и ответы</h2>
-<h3>Чем отличается от @text_pesni_robot?</h3><p>Ничем по сути: это второй вход в ту же задачу.</p><h3>Бесплатно?</h3><p>Да, до 10 в сутки.</p>
+<h3>Зачем второй бот с той же функцией?</h3><p>У каждого бота свой дневной лимит. Если в одном закончились 10 запросов, во втором они остаются.</p><h3>Лимиты общие?</h3><p>Нет, отдельные: 10 в этом боте и 10 в @text_pesni_robot.</p><h3>Можно по строке?</h3><p>Да, достаточно фрагмента.</p><h3>Бесплатно?</h3><p>Да, 10 запросов в сутки.</p>
 
 <h2>Что ещё может пригодиться</h2>
 <div class="related"><a href="/bot-tekst-pesni.html">@text_pesni_robot<span>Как найти текст песни по названию</span></a><a href="/bot-perevodchik.html">@perevod_robot_bot<span>Как перевести текст в Telegram</span></a>
