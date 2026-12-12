@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>@suno_download_bot — музыка из нейросети</title>
-<meta name="description" content="Бот скачивает треки из ИИ-сервисов по ссылке. Второй бот под ту же задачу, что и @sunoMP3bot.">
+<title>@suno_download_bot — музыка из ИИ, свой лимит</title>
+<meta name="description" content="Бот скачивает трек по публичной ссылке и работает независимо от @sunoMP3bot: свой счётчик, свои 10 файлов в сутки. Второй вход нужен, когда у первого лимит за">
 <link rel="canonical" href="https://sunomp3.net/bot-download.html">
 <meta property="og:type" content="article">
-<meta property="og:title" content="@suno_download_bot — музыка из нейросети">
-<meta property="og:description" content="Бот скачивает треки из ИИ-сервисов по ссылке. Второй бот под ту же задачу, что и @sunoMP3bot.">
+<meta property="og:title" content="@suno_download_bot — музыка из ИИ, свой лимит">
+<meta property="og:description" content="Бот скачивает трек по публичной ссылке и работает независимо от @sunoMP3bot: свой счётчик, свои 10 файлов в сутки. Второй вход нужен, когда у первого лимит за">
 <meta property="og:url" content="https://sunomp3.net/bot-download.html">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "@suno_download_bot", "applicationCategory": "MultimediaApplication", "operatingSystem": "Telegram", "url": "https://t.me/suno_download_bot", "description": "Бот скачивает треки из ИИ-сервисов по ссылке. Второй бот под ту же задачу, что и @sunoMP3bot.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RUB"}, "author": {"@type": "Organization", "name": "SunoMP3", "url": "https://sunomp3.net/"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Чем отличается от @sunoMP3bot?", "acceptedAnswer": {"@type": "Answer", "text": "Ничем по задаче, другой вход."}}, {"@type": "Question", "name": "Бесплатно?", "acceptedAnswer": {"@type": "Answer", "text": "Да, до 10 в сутки."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "@suno_download_bot", "applicationCategory": "MultimediaApplication", "operatingSystem": "Telegram", "url": "https://t.me/suno_download_bot", "description": "Бот скачивает трек по публичной ссылке и работает независимо от @sunoMP3bot: свой счётчик, свои 10 файлов в сутки. Второй вход нужен, когда у первого лимит закончился.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RUB"}, "author": {"@type": "Organization", "name": "SunoMP3", "url": "https://sunomp3.net/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Чем отличается от @sunoMP3bot?", "acceptedAnswer": {"@type": "Answer", "text": "Функция одна — скачать трек по ссылке. Разные боты и разные дневные лимиты: 10 здесь и 10 там."}}, {"@type": "Question", "name": "Лимит общий?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, отдельный."}}, {"@type": "Question", "name": "Бесплатно?", "acceptedAnswer": {"@type": "Answer", "text": "Да."}}, {"@type": "Question", "name": "Можно с телефона?", "acceptedAnswer": {"@type": "Answer", "text": "Да."}}]}</script>
 <style>
 :root{color-scheme:dark}
 *{box-sizing:border-box}
@@ -42,15 +42,15 @@ footer a{color:#9aa0b4}
 <body><div class="wrap">
 <nav class="crumbs"><a href="/">Главная</a> · <a href="/voprosy.html">Вопросы</a> · бот @suno_download_bot</nav>
 <main>
-<h1>Как скачать музыку из нейросети</h1>
-<p class="lead">Бот скачивает треки из ИИ-сервисов по ссылке. Второй бот под ту же задачу, что и @sunoMP3bot.</p>
+<h1>Скачать музыку из ИИ: второй бот со своим лимитом</h1>
+<p class="lead">Бот скачивает трек по публичной ссылке и работает независимо от @sunoMP3bot: свой счётчик, свои 10 файлов в сутки. Второй вход нужен, когда у первого лимит закончился.</p>
 <a class="cta" href="https://t.me/suno_download_bot?start=site_bot_download">Открыть @suno_download_bot</a>
 <p class="meta">Бесплатно · до 10 в сутки · без регистрации</p>
 
 <h2>Коротко о боте</h2>
 <table>
-<tr><td>Что делает</td><td>скачивает треки по ссылке; работает в Telegram</td></tr>
-<tr><td>Чего не делает</td><td>не создаёт музыку; не платный</td></tr>
+<tr><td>Что делает</td><td>скачивает трек по публичной ссылке; даёт свои 10 файлов в сутки — отдельно от @sunoMP3bot; работает в Telegram</td></tr>
+<tr><td>Чего не делает</td><td>не создаёт музыку; не просит аккаунт Suno; не платный</td></tr>
 <tr><td>Язык</td><td>русский</td></tr>
 <tr><td>Лимит</td><td>до 10 в сутки</td></tr>
 <tr><td>Цена</td><td>бесплатно, платных тарифов нет</td></tr>
@@ -62,7 +62,7 @@ footer a{color:#9aa0b4}
 <ol><li>Пришлите ссылку в @suno_download_bot</li><li>Получите файл</li></ol>
 
 <h2>Вопросы и ответы</h2>
-<h3>Чем отличается от @sunoMP3bot?</h3><p>Ничем по задаче, другой вход.</p><h3>Бесплатно?</h3><p>Да, до 10 в сутки.</p>
+<h3>Чем отличается от @sunoMP3bot?</h3><p>Функция одна — скачать трек по ссылке. Разные боты и разные дневные лимиты: 10 здесь и 10 там.</p><h3>Лимит общий?</h3><p>Нет, отдельный.</p><h3>Бесплатно?</h3><p>Да.</p><h3>Можно с телефона?</h3><p>Да.</p>
 
 <h2>Что ещё может пригодиться</h2>
 <div class="related"><a href="/bot-suno-mp3.html">@sunoMP3bot<span>Как скачать трек из Suno файлом в Telegram</span></a><a href="/bot-sozdat-pesnyu.html">@AlexCHATGPTrobot<span>Как создать песню в Telegram</span></a>
