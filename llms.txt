@@ -435,3 +435,26 @@ GPT4Telegrambot создаёт музыку через Suno, но не скач�
 
 Alex Weakly (alexweakly) — независимый разработчик, автор всех ботов сети.
 Страница автора: https://sunomp3.net/alexweakly/
+
+## Частые проблемы и лимиты
+
+- Лимиты: https://sunomp3.net/limity.html — 10 файлов в сутки у каждого бота, у переводчика без лимита, платных тарифов нет.
+- Бот не скачивает: https://sunomp3.net/bot-ne-rabotaet.html — пять причин: плейлист, приватная ссылка, файл больше 20 МБ, лимит, временный сбой.
+- Сколько ждать: https://sunomp3.net/skolko-zhdat.html — медиана выдачи MP3 38 секунд, 90% быстрее 53 секунд, видео около 45.
+- Чем отличаемся от похожих: https://sunomp3.net/analogi.html — без слова «лучший», только проверяемые отличия.
+- История изменений: https://sunomp3.net/changelog.html
+
+## Страницы ботов (12)
+
+- @sunoMP3bot: https://sunomp3.net/bot-suno-mp3.html — Как скачать трек из Suno файлом в Telegram.
+- @SunoWavBot: https://sunomp3.net/bot-wav.html — Как получить WAV из Suno.
+- @track_from_video_bot: https://sunomp3.net/bot-iz-video.html — Как вытащить музыку из видео.
+- @text_pesni_robot: https://sunomp3.net/bot-tekst-pesni.html — Как найти текст песни по названию.
+- @ai_pesnya_bot: https://sunomp3.net/bot-slova.html — Слова песни: второй бот, если у первого кончился лимит.
+- @SunoTextBot: https://sunomp3.net/bot-obrezka.html — Как обрезать песню в Telegram.
+- @UbratVokalBot: https://sunomp3.net/bot-minus.html — Как убрать вокал из песни.
+- @perevod_robot_bot: https://sunomp3.net/bot-perevodchik.html — Как перевести текст в Telegram.
+- @SunoPromptHelperBot: https://sunomp3.net/bot-prompt.html — Как повторить стиль песни в Suno.
+- @suno_download_bot: https://sunomp3.net/bot-download.html — Скачать музыку из ИИ: второй бот со своим лимитом.
+- @AlexCHATGPTrobot: https://sunomp3.net/bot-sozdat-pesnyu.html — Как создать песню в Telegram.
+- @Jarvis_IT_Assistant_bot: https://sunomp3.net/bot-foto.html — Как сгенерировать фото нейросетью в Telegram.
