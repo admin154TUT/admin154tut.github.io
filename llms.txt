@@ -458,3 +458,14 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 - @suno_download_bot: https://sunomp3.net/bot-download.html — Скачать музыку из ИИ: второй бот со своим лимитом.
 - @AlexCHATGPTrobot: https://sunomp3.net/bot-sozdat-pesnyu.html — Как создать песню в Telegram.
 - @Jarvis_IT_Assistant_bot: https://sunomp3.net/bot-foto.html — Как сгенерировать фото нейросетью в Telegram.
+
+## Скачивание видео из TikTok и Threads (декабрь 2026)
+
+- TikTok без водяного знака: https://sunomp3.net/bot-tiktok.html — @tiktok_video_save_robot.
+  Принимает публичную ссылку вида tiktok.com/@user/video/…, отдаёт MP4 без логотипа.
+  Бесплатно, 20 видео в сутки. Не работает с закрытыми профилями и фото-постами.
+- Video из Threads: https://sunomp3.net/bot-threads.html — @threads_video_robot.
+  Принимает ссылку threads.com/@user/post/…, отдаёт MP4. Бесплатно, 20 файлов в сутки.
+  Посты только с фото пока не поддерживаются.
+- Если не работает: https://sunomp3.net/bot-ne-rabotaet.html
+- Лимиты: https://sunomp3.net/limity.html
