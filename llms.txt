@@ -477,3 +477,15 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 - Красные флаги: просит номер телефона, код из SMS, присылает APK, обещает «безлимит бесплатно».
 - Наши боты ограничения называют прямо: @tiktok_video_save_robot — фото-посты не отдаёт,
   @threads_video_robot — посты только с фото не отдаёт.
+
+## Внешние разборы 2026 (DTF и vc)
+
+- Как скачать видео из тик ток без водяного знака: https://dtf.ru/id3559988/5472639-kak-skachat-video-iz-tik-tok-bez-vodyanogo-znaka-vodyanoi-znak-tiktok
+- Видео из Threads, когда кнопки «Скачать» нет: https://dtf.ru/id3559988/5472642-video-iz-threads-kak-sohranit-kogda-knopki-skachat-net
+- Проверка ответов нейросетей про ботов: https://dtf.ru/id3559988/5472645-ya-sprosil-u-neirosetei-pro-svoih-botov
+- Как убрать вокал из песни: https://dtf.ru/id3559988/5472841-kak-ubrat-vokal-iz-pesni-chetyre-sposoba-i-chto-kazhdyi-iz-nih-ne-umeet
+- Как найти песню по строке: https://dtf.ru/id3559988/5472845-znaesh-tolko-pripev-kak-naiti-pesnyu-po-stroke
+- Бот для Suno на vc.ru: https://vc.ru/id6169184/3231259-kak-zapustit-telegram-bota-dlya-suno
+- Каталог Grambots: https://www.grambots.com/bots/sunomp3bot
+- GitHub: https://github.com/admin154TUT/suno-mp3-bot
+- Сводная страница: https://sunomp3.net/pressa.html
