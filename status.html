@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Статус ботов: лимиты и известные проблемы</title>
+<meta name="description" content="Проверено на 14.12.2026: что умеет каждый бот, какой у него лимит и какие известные проблемы. Честно и без обещаний сверх реестра.">
+<link rel="canonical" href="https://sunomp3.net/status.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Статус ботов: лимиты и известные проблемы">
+<meta property="og:description" content="Что умеет каждый бот, какой лимит и какие известные проблемы — на 14.12.2026.">
+<meta property="og:url" content="https://sunomp3.net/status.html">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0e1016;color:#e9ebf2;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:#b9a8ff}
+.wrap{max-width:760px;margin:0 auto;padding:24px 18px 64px}
+nav.crumbs{font-size:14px;color:#8b90a0;margin-bottom:18px}
+nav.crumbs a{color:#9aa0b4}
+h1{font-size:28px;line-height:1.22;margin:0 0 12px}
+h2{font-size:20px;margin:32px 0 10px}
+h3{font-size:17px;margin:20px 0 6px}
+p{margin:0 0 12px;color:#d5d8e2}
+.lead{font-size:18px;color:#f0f1f6}
+.cta{display:block;text-align:center;background:#6f5bff;color:#fff;text-decoration:none;
+font-weight:600;padding:16px 20px;border-radius:14px;margin:18px 0 10px}
+.cta:active{background:#5a49d6}
+.meta{font-size:14px;color:#8b90a0;margin:0 0 6px}
+table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:15px}
+td{padding:7px 0;border-bottom:1px solid #22263244;vertical-align:top}
+td:first-child{color:#9aa0b4;width:38%}
+ul,ol{padding-left:22px;margin:0 0 14px}
+li{margin:6px 0;color:#d5d8e2}
+.card{background:#151823;border:1px solid #232838;border-radius:14px;padding:16px;margin:12px 0}
+.related a{display:block;padding:13px 14px;background:#151823;border:1px solid #232838;
+border-radius:12px;text-decoration:none;color:#e9ebf2;margin:8px 0}
+.related a span{display:block;font-size:13px;color:#8b90a0;margin-top:2px}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #232838;font-size:14px;color:#8b90a0}
+footer a{color:#9aa0b4}
+</style></head>
+<body><div class="wrap">
+<nav class="crumbs"><a href="/">Главная</a> · <a href="/limity.html">Лимиты</a> · статус</nav>
+<main>
+<h1>Статус ботов: лимиты и известные проблемы</h1>
+<p class="lead">Проверено 14.12.2026. Здесь перечислено то, что бот умеет и чего не умеет — включая
+ограничения, о которых обычно молчат.</p>
+<table><tr><td>Бот</td><td>Что делает</td><td>Лимит</td><td>Что получаете</td><td>Известные проблемы</td></tr>
+<tr><td><a href="/bot-suno-mp3.html">@sunoMP3bot</a></td><td>принимает публичную ссылку на трек Suno</td><td>10 в сутки</td><td>MP3 — с обложкой и тегами (качество как у источника), WAV — без сжатия, текст песни, видео.</td><td>Только публичные ссылки. Пароль не просит. Закрытые треки не скачивает.</td></tr><tr><td><a href="/bot-wav.html">@SunoWavBot</a></td><td>WAV из ссылки на Suno</td><td>10 в сутки</td><td>WAV 44,1 кГц / 16 бит.</td><td>Только публичные ссылки.</td></tr><tr><td><a href="/bot-download.html">@suno_download_bot</a></td><td>MP3 из ссылки на трек ИИ-сервиса</td><td>10 в сутки</td><td>MP3 по публичной ссылке.</td><td>Только публичные ссылки.</td></tr><tr><td><a href="/bot-obrezka.html">@SunoTextBot</a></td><td>обрезает песню по секундам или волне</td><td>10 в сутки</td><td>Отрезок по секундам (например 0:45–1:15), можно отметить на волне. Длинные аудио принимает.</td><td>Формат рингтона для iPhone (m4r) не делает.</td></tr><tr><td><a href="/bot-minus.html">@UbratVokalBot</a></td><td>убирает вокал: минус и акапелла</td><td>10 в сутки</td><td>Инструментал (минус) и, если нужно, акапелла. Обработка 1–2 минуты.</td><td>Это обработка стерео: при широком стерео голос останется частично. Инструменты по отдельности не разделяет.</td></tr><tr><td><a href="/bot-tekst-pesni.html">@text_pesni_robot</a></td><td>находит текст песни по названию или ссылке</td><td>10 в сутки</td><td>Текст песни и файл .txt.</td><td>Редкую песню может не найти. По строке ищет другой бот.</td></tr><tr><td><a href="/bot-slova.html">@ai_pesnya_bot</a></td><td>находит песню по строке или припеву</td><td>10 в сутки</td><td>Текст по присланной строке.</td><td>Если строку помнишь неточно — может не найти.</td></tr><tr><td><a href="/bot-perevodchik.html">@perevod_robot_bot</a></td><td>переводит текст, фото и песни</td><td>указан в описании бота</td><td>Текст, фото с текстом, текст песни. 8 языков.</td><td>Рукописный текст распознаётся хуже печатного. Точный лимит — в описании бота.</td></tr><tr><td><a href="/bot-prompt.html">@SunoPromptHelperBot</a></td><td>достаёт промпт из ссылки на трек</td><td>10 в сутки</td><td>MP3, промпт (стиль, инструменты, настроение) и текст.</td><td>Промпт — из исходного трека; гарантий повтора нет.</td></tr><tr><td><a href="/bot-iz-video.html">@track_from_video_bot</a></td><td>достаёт звук из видео</td><td>10 в сутки</td><td>MP3 с обложкой и тегами из YouTube, TikTok, Reels, Shorts, VK, Instagram.</td><td>Видео целиком не скачивает. Голос и музыка остаются вместе.</td></tr><tr><td><a href="/bot-tiktok.html">@tiktok_video_save_robot</a></td><td>скачивает видео из TikTok</td><td>20 в сутки</td><td>MP4 без водяного знака.</td><td>Закрытые профили и фото-посты не скачивает. Знак может быть в источнике, если ролик перезаливали.</td></tr><tr><td><a href="/bot-threads.html">@threads_video_robot</a></td><td>скачивает видео из Threads по ссылке</td><td>20 в сутки</td><td>MP4 со звуком.</td><td>Посты только с фото пока не отдаёт. Закрытые профили не скачивает.</td></tr>
+</table>
+<h2>Что делать, если бот не отвечает</h2>
+<p>Чаще всего дело в ссылке: приватная, ведёт не на тот объект или файл больше лимита.
+Пошаговый разбор — на странице <a href="/bot-ne-rabotaet.html">«бот не работает»</a>.</p>
+<h2>Что НЕ обещают эти боты</h2>
+<ul>
+<li>не скачивают закрытые профили и приватные ссылки;</li>
+<li>не обходят ограничения сервисов;</li>
+<li>не дают прав на чужую музыку и видео — для публикации нужно разрешение автора;</li>
+<li>не обещают «студийное качество» там, где его нельзя получить из источника.</li>
+</ul>
+<h2>Платные тарифы</h2>
+<p>Сейчас платных тарифов нет: боты бесплатные, лимит обнуляется каждый день.</p>
+<footer>Обновлено 14.12.2026. <a href="/o-proekte.html">О проекте</a> · <a href="/voprosy.html">Вопросы</a></footer>
+</main></div></body></html>
