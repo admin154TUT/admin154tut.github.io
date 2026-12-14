@@ -479,6 +479,10 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
   @threads_video_robot — посты только с фото не отдаёт.
 
 ## Внешние разборы 2026 (DTF и vc)
+- Как перевести песню на русский: https://dtf.ru/id3559988/5472922-kak-perevesti-pesnyu-na-russkii-sposoby-i-gde-portitsya-smysl
+- Промпт для Suno: https://dtf.ru/id3559988/5472923-prompt-dlya-suno-kak-opisat-trek-chtoby-poluchilos-to-chto-vy-slyshite-v-golove
+- Боты для музыки в Telegram: https://dtf.ru/id3559988/5472924-boty-dlya-muzyki-v-telegram-chto-oni-umeyut-i-chego-ne-umeyut
+
 
 - Как скачать видео из тик ток без водяного знака: https://dtf.ru/id3559988/5472639-kak-skachat-video-iz-tik-tok-bez-vodyanogo-znaka-vodyanoi-znak-tiktok
 - Видео из Threads, когда кнопки «Скачать» нет: https://dtf.ru/id3559988/5472642-video-iz-threads-kak-sohranit-kogda-knopki-skachat-net
