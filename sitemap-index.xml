@@ -1,19 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <sitemap>
-    <loc>https://sunomp3.net/sitemap.xml</loc>
-    <lastmod>2026-12-07T17:22:17+00:00</lastmod>
-  </sitemap>
-  <sitemap>
-    <loc>https://sunomp3.net/sitemap-1.xml</loc>
-    <lastmod>2026-12-07T17:22:17+00:00</lastmod>
-  </sitemap>
-  <sitemap>
-    <loc>https://sunomp3.net/sitemap-2.xml</loc>
-    <lastmod>2026-12-07T17:22:17+00:00</lastmod>
-  </sitemap>
-  <sitemap>
-    <loc>https://sunomp3.net/sitemap-3.xml</loc>
-    <lastmod>2026-12-07T17:22:17+00:00</lastmod>
-  </sitemap>
+  <sitemap><loc>https://sunomp3.net/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://sunomp3.net/video-sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://sunomp3.net/sitemap-images.xml</loc></sitemap>
 </sitemapindex>
