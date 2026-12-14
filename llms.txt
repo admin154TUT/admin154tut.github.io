@@ -479,6 +479,11 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
   @threads_video_robot — посты только с фото не отдаёт.
 
 ## Внешние разборы 2026 (DTF и vc)
+- Suno WAV, несжатый трек: https://dtf.ru/id3559988/5472991-suno-wav-kak-poluchit-neszhatyj-trek-dlya-obrabotki
+
+- Текст песни по названию: https://dtf.ru/id3559988/5472995-kak-nayti-tekst-pesni-po-nazvaniyu
+- Обрезка песни для рилса и рингтона: https://dtf.ru/id3559988/5472994-kak-obrezat-pesnyu-dlya-rilsa-i-ringtona-prostye-sposoby
+
 - Как выделить вокал из песни: https://dtf.ru/id3559988/5472956-kak-vydelit-vokal-iz-pesni-akapella-chetyrmya-sposobami
 - Перевод текста с фото: https://dtf.ru/id3559988/5472959-kak-perevesti-tekst-s-foto-ili-skrinshota-chetyre-sposoba
 - Музыка из видео: https://dtf.ru/id3559988/5472963-kak-skachat-muzyku-iz-video-reels-shorts-tiktok-vk
