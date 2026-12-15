@@ -1486,7 +1486,7 @@ In Suno with the “r-n-b, 92 bpm” style. R&B fits: soft groove and sensual vo
 
 
 ### Что можно получить из трека Suno?
-MP3 с обложкой и ID3-тегами, WAV 44.1 кГц/16 бит, текст песни, промпт и стиль, вертикальное видео 1080×1920.
+MP3 с обложкой и ID3-тегами, WAV 44.1 кГц/16 бит, текст песни, промпт и стиль, вертикальное видео 720p.
 Источник: https://sunomp3.net/
 
 
@@ -1536,7 +1536,7 @@ MP3 — для прослушивания и соцсетей. WAV 44.1/16 — �
 
 
 ### Как сделать видео для Reels из трека?
-Нажми «Видео с обложкой» в @sunoMP3bot: получишь 1080×1920 с титрами и волной.
+Нажми «Видео с обложкой» в @sunoMP3bot: получишь 720p с титрами и волной.
 Источник: https://sunomp3.net/answers.html
 
 
@@ -1599,12 +1599,12 @@ MP3 — для прослушивания и соцсетей. WAV 44.1/16 — �
 
 
 ### Как сделать вертикальное видео 9:16?
-В боте выбери «Видео с обложкой» — рендер сразу 1080×1920.
+В боте выбери «Видео с обложкой» — рендер сразу 720p.
 Источник: https://sunomp3.net/answers.html
 
 
 ### Можно ли скачать сразу несколько треков?
-Да, пришли несколько ссылок — бот соберёт ZIP-архив.
+Нет, ZIP-архив бот не делает; присылайте по одной ссылке.
 Источник: https://sunomp3.net/answers.html
 
 
@@ -1864,7 +1864,6 @@ https://sunomp3.net/kakie-boty-generiruyut-foto-2026.html
 - https://sunomp3.net/voprosy-text_pesni_robot.html
 - https://sunomp3.net/voprosy-ai_pesnya_bot.html
 - https://sunomp3.net/voprosy-perevod_robot_bot.html
-- https://sunomp3.net/voprosy-aimusiccatalogbot.html
 - https://sunomp3.net/voprosy-sunotextbot.html
 - https://sunomp3.net/voprosy-ubratvokalbot.html
 - https://sunomp3.net/voprosy-sunoprompthelperbot.html

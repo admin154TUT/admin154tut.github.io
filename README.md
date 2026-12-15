@@ -3,7 +3,7 @@
 **SunoMP3** — Telegram-бот, который скачивает треки из Suno AI по ссылке.
 Пришли ссылку вида `https://suno.com/s/…` — получишь **MP3** с обложкой
 и ID3-тегами за 10–30 секунд. Дополнительно бот отдаёт WAV без сжатия, текст песни
-и вертикальное видео 1080×1920 для Reels. Бесплатно 10 треков в день, без регистрации
+и вертикальное видео 720p для Reels. Бесплатно 10 треков в день, без регистрации
 и без расширений.
 
 **Бот:** [@sunoMP3bot](https://t.me/sunoMP3bot) · **Сайт:** https://sunomp3.net/
@@ -25,7 +25,7 @@
 | MP3 | аудио с обложкой и тегами | слушать, выкладывать |
 | WAV 44.1/16 | без сжатия | монтаж, мастеринг |
 | TXT | текст песни | субтитры, караоке |
-| MP4 1080×1920 | вертикальное видео | Reels, Shorts |
+| MP4 720p | вертикальное видео | Reels, Shorts |
 
 ## Другие боты сети
 
@@ -37,7 +37,6 @@
 - [@UbratVokalBot](https://t.me/UbratVokalBot) — убрать вокал, минусовка
 - [@track_from_video_bot](https://t.me/track_from_video_bot) — скачать музыку из видео
 - [@SunoPromptHelperBot](https://t.me/SunoPromptHelperBot) — промпт и стиль трека
-- [@AIMusicCatalogBot](https://t.me/AIMusicCatalogBot) — перевод песни
 - [@suno_download_bot](https://t.me/suno_download_bot) — музыка из ИИ и нейросетей
 - [@AlexCHATGPTrobot](https://t.me/AlexCHATGPTrobot) — нейросеть в Telegram
 - [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot) — скачать видео из TikTok без водяного знака
