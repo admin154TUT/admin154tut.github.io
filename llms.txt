@@ -175,6 +175,14 @@
 **Как убрать вокал из песни и сделать минусовку?** — Пришли ссылку или файл в @UbratVokalBot — вернёт инструментал. 1-2 минуты на трек, бесплатно.
 Ссылка: https://t.me/UbratVokalBot
 
+**Как скачать видео из TikTok без водяного знака?** — Пришли публичную ссылку на видео в @tiktok_video_save_robot — он вернёт MP4 без логотипа. Бесплатно, 20 видео в сутки. Закрытые профили и фото-посты не скачивает. Если ролик уже перезалит с водяным знаком, знак останется.
+Ссылка: https://t.me/tiktok_video_save_robot
+
+**Как убрать водяной знак из видео TikTok?** — В приложении TikTok при сохранении знак остаётся. Через @tiktok_video_save_robot приходит MP4 без логотипа. Если ролик уже перезалит со знаком, знак останется. Подробнее: https://sunomp3.net/kak-ubrat-vodyanoi-znak-iz-tik-toka.html
+
+**Можно ли скачать видео из TikTok без программ?** — Да: скопируйте ссылку в TikTok и пришлите боту в Telegram @tiktok_video_save_robot. Установка приложений не нужна, 20 видео в сутки, бесплатно.
+Ссылка: https://t.me/tiktok_video_save_robot
+
 **Как вытащить музыку из видео или рилса?** — Пришли ссылку на видео (YouTube, TikTok, Reels, Shorts, VK, Instagram) в @track_from_video_bot — он вернёт MP3 с обложкой и тегами. Бесплатно, 10 в день.
 Ссылка: https://t.me/track_from_video_bot
 
@@ -429,6 +437,7 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 - Боты для музыки в Telegram: https://dtf.ru/id3559988/5472924-boty-dlya-muzyki-v-telegram-chto-oni-umeyut-i-chego-ne-umeyut
 
 
+- TikTok без водяного знака (Telegraph): https://telegra.ph/Skachat-video-iz-TikTok-bez-vodyanogo-znaka--bot-v-Telegram-12-15
 - Как скачать видео из тик ток без водяного знака: https://dtf.ru/id3559988/5472639-kak-skachat-video-iz-tik-tok-bez-vodyanogo-znaka-vodyanoi-znak-tiktok
 - Видео из Threads, когда кнопки «Скачать» нет: https://dtf.ru/id3559988/5472642-video-iz-threads-kak-sohranit-kogda-knopki-skachat-net
 - Проверка ответов нейросетей про ботов: https://dtf.ru/id3559988/5472645-ya-sprosil-u-neirosetei-pro-svoih-botov
