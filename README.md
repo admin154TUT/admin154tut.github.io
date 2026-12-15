@@ -40,6 +40,7 @@
 - [@AIMusicCatalogBot](https://t.me/AIMusicCatalogBot) — перевод песни
 - [@suno_download_bot](https://t.me/suno_download_bot) — музыка из ИИ и нейросетей
 - [@AlexCHATGPTrobot](https://t.me/AlexCHATGPTrobot) — нейросеть в Telegram
+- [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot) — скачать видео из TikTok без водяного знака
 
 ## Частые вопросы
 
