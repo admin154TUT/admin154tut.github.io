@@ -286,30 +286,21 @@
 {"q": "Where to get r&b music for игры?", "a": "In Suno with the “r-n-b, 92 bpm” style. R&B fits: soft groove and sensual vocal. This is for background for game footage.", "url": "https://admin154tut.github.io/en/r-n-b-game.html", "lang": "en"}
 {"q": "Где взять музыку в стиле r&b для рекламы?", "a": "В Suno по промпту «r-n-b, 92 bpm». R&B подходит: мягкий грув и чувственный вокал. рекламы — это музыка для рекламного креатива.", "url": "https://admin154tut.github.io/r-n-b-ad.html", "lang": "ru"}
 {"q": "Where to get r&b music for рекламы?", "a": "In Suno with the “r-n-b, 92 bpm” style. R&B fits: soft groove and sensual vocal. This is for music for ad creatives.", "url": "https://admin154tut.github.io/en/r-n-b-ad.html", "lang": "en"}
-{"q": "Как скачать трек из Suno?", "a": "Открой @sunoMP3bot в Telegram и пришли ссылку на трек. Бот вернёт MP3 320 kbps с обложкой и ID3-тегами, WAV, текст и видео.", "url": "https://t.me/sunoMP3bot", "lang": "ru"}
-{"q": "Как скачать песню из Suno?", "a": "Открой @sunoPesnyaBot в Telegram и пришли ссылку на трек. Бот вернёт песня в MP3 320 с обложкой.", "url": "https://t.me/sunoPesnyaBot", "lang": "ru"}
-{"q": "Как каталог AI-музыки?", "a": "Открой @AIMusicCatalogBot в Telegram и пришли ссылку на трек. Бот вернёт чарт нейро-треков и добавление своих.", "url": "https://t.me/AIMusicCatalogBot", "lang": "ru"}
+{"q": "Как скачать трек из Suno?", "a": "Открой @sunoMP3bot в Telegram и пришли ссылку на трек. Бот вернёт MP3 с обложкой и ID3-тегами, WAV, текст и видео.", "url": "https://t.me/sunoMP3bot", "lang": "ru"}
 {"q": "Как скачать WAV из Suno?", "a": "Открой @SunoWavBot в Telegram и пришли ссылку на трек. Бот вернёт WAV 44.1 кГц / 16 бит без сжатия.", "url": "https://t.me/SunoWavBot", "lang": "ru"}
 {"q": "Как получить текст песни из Suno?", "a": "Открой @SunoTextBot в Telegram и пришли ссылку на трек. Бот вернёт lyrics трека по ссылке.", "url": "https://t.me/SunoTextBot", "lang": "ru"}
 {"q": "Как получить промпт из трека?", "a": "Открой @SunoPromptHelperBot в Telegram и пришли ссылку на трек. Бот вернёт Style of Music, теги и структура.", "url": "https://t.me/SunoPromptHelperBot", "lang": "ru"}
-{"q": "Как создать песню?", "a": "Открой @SunoCreateapp в Telegram и пришли ссылку на трек. Бот вернёт промпт для Suno по идее за 3 секунды.", "url": "https://t.me/SunoCreateapp", "lang": "ru"}
 {"q": "Как убрать вокал?", "a": "Открой @UbratVokalBot в Telegram и пришли ссылку на трек. Бот вернёт минусовка и акапелла.", "url": "https://t.me/UbratVokalBot", "lang": "ru"}
-{"q": "Как конвертировать файл?", "a": "Открой @format_box_bot в Telegram и пришли ссылку на трек. Бот вернёт HEIC в JPG, WebP в PNG, PDF в Word.", "url": "https://t.me/format_box_bot", "lang": "ru"}
-{"q": "Как скачать музыку из ИИ?", "a": "Открой @suno_download_bot в Telegram и пришли ссылку на трек. Бот вернёт музыка из нейросетей: MP3 320, видео, WAV.", "url": "https://t.me/suno_download_bot", "lang": "ru"}
-{"q": "Как скачать песню из ИИ?", "a": "Открой @mp3_suno_bot в Telegram и пришли ссылку на трек. Бот вернёт песня из нейросети в MP3 по ссылке.", "url": "https://t.me/mp3_suno_bot", "lang": "ru"}
-{"q": "Что такое SunoMP3?", "a": "SunoMP3 — независимый сервис выгрузки музыки из Suno AI через Telegram-ботов и расширение Chrome. Не связан с Suno AI.", "url": "https://admin154tut.github.io/", "lang": "ru"}
-{"q": "Сколько стоит?", "a": "Бесплатно 3 скачивания в день. PRO — 50 в день и видео 1080p. Пакет 5 скачиваний — 19 ⭐.", "url": "https://admin154tut.github.io/", "lang": "ru"}
-{"q": "Что можно получить из трека Suno?", "a": "MP3 320 kbps с обложкой и ID3-тегами, WAV 44.1 кГц/16 бит, текст песни, промпт и стиль, вертикальное видео 1080×1920.", "url": "https://admin154tut.github.io/", "lang": "ru"}
+{"q": "Как скачать музыку из ИИ?", "a": "Открой @suno_download_bot в Telegram и пришли ссылку на трек. Бот вернёт музыка из нейросетей: MP3, видео, WAV.", "url": "https://t.me/suno_download_bot", "lang": "ru"}
+{"q": "Сколько стоит?", "a": "Бесплатно 3 скачивания в день.  Пакет 5 скачиваний — 19 ⭐.", "url": "https://admin154tut.github.io/", "lang": "ru"}
+{"q": "Что можно получить из трека Suno?", "a": "MP3 с обложкой и ID3-тегами, WAV 44.1 кГц/16 бит, текст песни, промпт и стиль, вертикальное видео 1080×1920.", "url": "https://admin154tut.github.io/", "lang": "ru"}
 {"q": "Нужна ли регистрация?", "a": "Нет. Достаточно открыть бота в Telegram и прислать ссылку на трек.", "url": "https://admin154tut.github.io/", "lang": "ru"}
 {"q": "Сколько ждать файл?", "a": "Обычно 10–30 секунд. Повторное скачивание того же трека — мгновенно, файл берётся из кэша.", "url": "https://admin154tut.github.io/", "lang": "ru"}
-{"q": "Есть ли расширение для Chrome?", "a": "Да: «Suno в Telegram — трек в один клик». Рейтинг 5.0. Добавляет панель MP3/WAV/текст/промпт на страницу трека Suno.", "url": "https://admin154tut.github.io/", "lang": "ru"}
 {"q": "Сколько страниц на сайте?", "a": "Более 2200 страниц: жанры, настроения, применения, инструменты, темы, нейросети — на русском и английском.", "url": "https://admin154tut.github.io/", "lang": "ru"}
-{"q": "Какие нейросети поддерживаются?", "a": "Suno (музыка), Veo 3, Sora, Kling, Runway (видео), Nano Banana, Midjourney, DALL-E (фото), ChatGPT, Claude (текст).", "url": "https://admin154tut.github.io/", "lang": "ru"}
-{"q": "Как конвертировать файл?", "a": "Пришли файл боту @format_box_bot: HEIC, WebP, AVIF, PNG, JPG конвертируются между собой и в PDF; PDF — в Word или картинки. Бесплатно 3 файла в день.", "url": "https://admin154tut.github.io/", "lang": "ru"}
 {"q": "Почему трек из Suno скачивается тихим?", "a": "Suno отдаёт поток с нормализацией. Для громкости используй WAV из @SunoWavBot и нормализуй в редакторе до -14 LUFS.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
 {"q": "Как скачать трек из Suno, если нет кнопки скачивания?", "a": "Пришли ссылку на трек боту @sunoMP3bot — он заберёт файл со стороны сервиса, кнопка не нужна.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
 {"q": "Можно ли использовать треки Suno в своих видео?", "a": "Да, для личных видео и соцсетей. Для коммерции проверь условия тарифа Suno.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
-{"q": "Что лучше: MP3 или WAV?", "a": "MP3 320 — для прослушивания и соцсетей. WAV 44.1/16 — для монтажа и мастеринга, без потерь.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
+{"q": "Что лучше: MP3 или WAV?", "a": "MP3 — для прослушивания и соцсетей. WAV 44.1/16 — для монтажа и мастеринга, без потерь.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
 {"q": "Как получить текст песни из Suno?", "a": "Пришли ссылку на трек боту @SunoTextBot — вернёт lyrics, которые поются в треке.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
 {"q": "Как узнать промпт чужого трека?", "a": "Пришли ссылку @SunoPromptHelperBot — вернёт Style of Music, теги и структуру.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
 {"q": "Как сделать видео для Reels из трека?", "a": "Нажми «Видео с обложкой» в @sunoMP3bot: получишь 1080×1920 с титрами и волной.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
@@ -317,14 +308,7 @@
 {"q": "Что такое ID3-теги и зачем они?", "a": "Это метаданные файла: название, артист, обложка. С ними трек правильно отображается в плеере и Авто.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
 {"q": "Почему видео не собирается?", "a": "Обычно из-за длины трека или памяти. Бот повторяет рендер автоматически; если не вышло — попробуй короткий рилс.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
 {"q": "Как удалить свои данные?", "a": "Команда /delete в боте удаляет историю, лимиты и бонусы.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
-{"q": "Есть ли API?", "a": "Публичного API нет. Взаимодействие — через Telegram-ботов и расширение Chrome.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
-{"q": "Что лучше для клипа: Veo 3 или Sora?", "a": "Veo 3 — кинематографичнее и лучше держит физику на коротких кадрах. Sora — длиннее сцены и сюжет.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
-{"q": "Kling бесплатный?", "a": "Даёт кредиты при регистрации, дальше платно. Для проб хватает.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
-{"q": "Как получить фото в стиле Nano Banana?", "a": "Открой @AlexCHATGPTrobot и опиши кадр: свет, ракурс, стиль.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
-{"q": "Чем Nano Banana отличается от Midjourney?", "a": "Nano Banana лучше в фотореализме и правках по тексту, Midjourney — в стилизованном арте.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
 {"q": "Можно ли сделать минусовку из трека?", "a": "Да, @UbratVokalBot разделит трек на инструментал и акапеллу.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
-{"q": "Как попасть в каталог AI-музыки?", "a": "Пришли ссылку @AIMusicCatalogBot — трек появится в чарте, за него можно голосовать.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
-{"q": "Какие нейросети для видео есть в 2026?", "a": "Veo 3, Sora, Kling, Runway Gen-3 — основные. Все доступны через @VEO3_ROOBOT.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
 {"q": "Почему трек не находится?", "a": "Ссылка должна быть на suno.com (song или /s/). Приватные треки недоступны.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
 {"q": "Как быстро приходит файл?", "a": "10–30 секунд. Повторно — мгновенно из кэша.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
 {"q": "Что такое Style of Music?", "a": "Поле в Suno, где задаётся жанр, настроение, темп и инструменты.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
@@ -336,7 +320,4 @@
 {"q": "Как отключить рассылку?", "a": "Кнопка «Не присылать» в любом сообщении или /stop.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
 {"q": "Где хранятся мои файлы?", "a": "Только в кэше сервера, до 6 часов. После этого удаляются автоматически.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
 {"q": "Поддерживается ли Udio?", "a": "Скачивание — только Suno. Udio есть в каталоге как альтернатива.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
-{"q": "Как конвертировать HEIC в JPG?", "a": "Пришли HEIC-файл боту @format_box_bot и выбери JPG. Бесплатно, без регистрации.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
-{"q": "Как перевести PDF в Word?", "a": "Отправь PDF боту @format_box_bot и нажми «В Word (DOCX)». Работает до 50 страниц.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
-{"q": "Чем конвертировать WebP в PNG?", "a": "@format_box_bot конвертирует WebP, AVIF, HEIC, PNG, JPG между собой и в PDF.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
-{"q": "Сколько стоит конвертация?", "a": "Бесплатно 3 файла в день, PRO — 50. Файлы удаляются сразу после обработки.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
+{"q": "Сколько стоит конвертация?", "a": "Бесплатно 3 файла в день,. Файлы удаляются сразу после обработки.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
