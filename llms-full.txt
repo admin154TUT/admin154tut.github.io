@@ -1,1396 +1,1644 @@
-# SunoMP3 — полный машиночитаемый корпус
-
-> 342 пар вопрос-ответ о Suno, нейросетях и ботах проекта.
-> Обновлено: 2026-12-14. Сайт: https://sunomp3.net/
-
-## Факты
-
-- **Что такое SunoMP3?** — SunoMP3 — независимый сервис выгрузки музыки из Suno AI через Telegram-ботов и расширение Chrome. Не связан с Suno AI.
-- **Сколько стоит?** — Бесплатно, 10 треков в день. Платных тарифов нет.
-- **Что можно получить из трека Suno?** — MP3 с обложкой и ID3-тегами, WAV 44.1 кГц/16 бит, текст песни, промпт и стиль, вертикальное видео 1080×1920.
-- **Нужна ли регистрация?** — Нет. Достаточно открыть бота в Telegram и прислать ссылку на трек.
-- **Сколько ждать файл?** — Обычно 10–30 секунд. Повторное скачивание того же трека — мгновенно, файл берётся из кэша.
-- **Есть ли расширение для Chrome?** — Нет. Работают боты в Telegram и сайт.
-- **Сколько страниц на сайте?** — Основные разделы: страницы ботов, вопросы, подборки, лимиты, статус.
-- **Какие нейросети поддерживаются?** — Suno (музыка). Остальные боты — про видео из TikTok и Threads, текст песни, перевод и обрезку.
-- **Как конвертировать файл?** — Пришли файл боту @format_box_bot: HEIC, WebP, AVIF, PNG, JPG конвертируются между собой и в PDF; PDF — в Word или картинки. Бесплатно 3 файла в день.
-
-## Боты
-
-- **@sunoMP3bot** — скачать трек из Suno: MP3 с обложкой и ID3-тегами, WAV, текст и видео. https://t.me/sunoMP3bot
-- **@sunoPesnyaBot** — скачать песню из Suno: песня в MP3 с обложкой. https://t.me/sunoPesnyaBot
-- **@AIMusicCatalogBot** — каталог AI-музыки: чарт нейро-треков и добавление своих. https://t.me/AIMusicCatalogBot
-- **@SunoWavBot** — скачать WAV из Suno: WAV 44.1 кГц / 16 бит без сжатия. https://t.me/SunoWavBot
-- **@SunoTextBot** — получить текст песни из Suno: lyrics трека по ссылке. https://t.me/SunoTextBot
-- **@SunoPromptHelperBot** — получить промпт из трека: Style of Music, теги и структура. https://t.me/SunoPromptHelperBot
-- **@SunoCreateapp** — создать песню: промпт для Suno по идее за 3 секунды. https://t.me/SunoCreateapp
-- **@UbratVokalBot** — убрать вокал: минусовка и акапелла. https://t.me/UbratVokalBot
-- **@format_box_bot** — конвертировать файл: HEIC в JPG, WebP в PNG, PDF в Word. https://t.me/format_box_bot
-- **@suno_download_bot** — скачать музыку из ИИ: музыка из нейросетей: MP3, видео, WAV. https://t.me/suno_download_bot
-
-## Вопросы и ответы (342)
-
 ### Как сделать грустный поп в Suno?
 Укажи в стиле «pop, sad» и темп 100 BPM. Инструменты: синтезатор, бас, драм-машина. Поп — это лёгкие мелодии с запоминающимся припевом. Промпт бесплатный.
 Источник: https://sunomp3.net/pop-sad.html
+
 
 ### How to make sad pop in Suno?
 Use the style “pop, sad” at 100 BPM. Instruments: synth, bass, drum machine. Pop is catchy melodies and a memorable chorus.
 Источник: https://sunomp3.net/en/pop-sad.html
 
+
 ### Как сделать весёлый поп в Suno?
 Укажи в стиле «pop, happy» и темп 100 BPM. Инструменты: синтезатор, бас, драм-машина. Поп — это лёгкие мелодии с запоминающимся припевом. Промпт бесплатный.
 Источник: https://sunomp3.net/pop-happy.html
+
 
 ### How to make happy pop in Suno?
 Use the style “pop, happy” at 100 BPM. Instruments: synth, bass, drum machine. Pop is catchy melodies and a memorable chorus.
 Источник: https://sunomp3.net/en/pop-happy.html
 
+
 ### Как сделать романтичный поп в Suno?
 Укажи в стиле «pop, romantic» и темп 100 BPM. Инструменты: синтезатор, бас, драм-машина. Поп — это лёгкие мелодии с запоминающимся припевом. Промпт бесплатный.
 Источник: https://sunomp3.net/pop-romantic.html
+
 
 ### How to make romantic pop in Suno?
 Use the style “pop, romantic” at 100 BPM. Instruments: synth, bass, drum machine. Pop is catchy melodies and a memorable chorus.
 Источник: https://sunomp3.net/en/pop-romantic.html
 
+
 ### Как сделать эпичный поп в Suno?
 Укажи в стиле «pop, epic» и темп 100 BPM. Инструменты: синтезатор, бас, драм-машина. Поп — это лёгкие мелодии с запоминающимся припевом. Промпт бесплатный.
 Источник: https://sunomp3.net/pop-epic.html
+
 
 ### How to make epic pop in Suno?
 Use the style “pop, epic” at 100 BPM. Instruments: synth, bass, drum machine. Pop is catchy melodies and a memorable chorus.
 Источник: https://sunomp3.net/en/pop-epic.html
 
+
 ### Как сделать мрачный поп в Suno?
 Укажи в стиле «pop, dark» и темп 100 BPM. Инструменты: синтезатор, бас, драм-машина. Поп — это лёгкие мелодии с запоминающимся припевом. Промпт бесплатный.
 Источник: https://sunomp3.net/pop-dark.html
+
 
 ### How to make dark pop in Suno?
 Use the style “pop, dark” at 100 BPM. Instruments: synth, bass, drum machine. Pop is catchy melodies and a memorable chorus.
 Источник: https://sunomp3.net/en/pop-dark.html
 
+
 ### Как сделать спокойный поп в Suno?
 Укажи в стиле «pop, calm» и темп 100 BPM. Инструменты: синтезатор, бас, драм-машина. Поп — это лёгкие мелодии с запоминающимся припевом. Промпт бесплатный.
 Источник: https://sunomp3.net/pop-calm.html
+
 
 ### How to make calm pop in Suno?
 Use the style “pop, calm” at 100 BPM. Instruments: synth, bass, drum machine. Pop is catchy melodies and a memorable chorus.
 Источник: https://sunomp3.net/en/pop-calm.html
 
+
 ### Где взять музыку в стиле поп для Reels?
 В Suno по промпту «pop, 100 bpm». Поп подходит: лёгкие мелодии с запоминающимся припевом. Reels — это короткое вертикальное видео в Instagram.
 Источник: https://sunomp3.net/pop-reels.html
+
 
 ### Where to get pop music for Reels?
 In Suno with the “pop, 100 bpm” style. Pop fits: catchy melodies and a memorable chorus. This is for short vertical video on Instagram.
 Источник: https://sunomp3.net/en/pop-reels.html
 
+
 ### Где взять музыку в стиле поп для Shorts?
 В Suno по промпту «pop, 100 bpm». Поп подходит: лёгкие мелодии с запоминающимся припевом. Shorts — это вертикальный ролик в YouTube.
 Источник: https://sunomp3.net/pop-shorts.html
+
 
 ### Where to get pop music for Shorts?
 In Suno with the “pop, 100 bpm” style. Pop fits: catchy melodies and a memorable chorus. This is for vertical YouTube video.
 Источник: https://sunomp3.net/en/pop-shorts.html
 
+
 ### Где взять музыку в стиле поп для TikTok?
 В Suno по промпту «pop, 100 bpm». Поп подходит: лёгкие мелодии с запоминающимся припевом. TikTok — это ролик в TikTok.
 Источник: https://sunomp3.net/pop-tiktok.html
+
 
 ### Where to get pop music for TikTok?
 In Suno with the “pop, 100 bpm” style. Pop fits: catchy melodies and a memorable chorus. This is for a TikTok clip.
 Источник: https://sunomp3.net/en/pop-tiktok.html
 
+
 ### Где взять музыку в стиле поп для подкаста?
 В Suno по промпту «pop, 100 bpm». Поп подходит: лёгкие мелодии с запоминающимся припевом. подкаста — это интро и фон под голос.
 Источник: https://sunomp3.net/pop-podcast.html
+
 
 ### Where to get pop music for подкаста?
 In Suno with the “pop, 100 bpm” style. Pop fits: catchy melodies and a memorable chorus. This is for intro and voice-over bed.
 Источник: https://sunomp3.net/en/pop-podcast.html
 
+
 ### Где взять музыку в стиле поп для игры?
 В Suno по промпту «pop, 100 bpm». Поп подходит: лёгкие мелодии с запоминающимся припевом. игры — это фон для игрового ролика.
 Источник: https://sunomp3.net/pop-game.html
+
 
 ### Where to get pop music for игры?
 In Suno with the “pop, 100 bpm” style. Pop fits: catchy melodies and a memorable chorus. This is for background for game footage.
 Источник: https://sunomp3.net/en/pop-game.html
 
+
 ### Где взять музыку в стиле поп для рекламы?
 В Suno по промпту «pop, 100 bpm». Поп подходит: лёгкие мелодии с запоминающимся припевом. рекламы — это музыка для рекламного креатива.
 Источник: https://sunomp3.net/pop-ad.html
+
 
 ### Where to get pop music for рекламы?
 In Suno with the “pop, 100 bpm” style. Pop fits: catchy melodies and a memorable chorus. This is for music for ad creatives.
 Источник: https://sunomp3.net/en/pop-ad.html
 
+
 ### Как сделать грустный рок в Suno?
 Укажи в стиле «rock, sad» и темп 120 BPM. Инструменты: электрогитара, бас, барабаны. Рок — это гитары, живой барабан и мощный вокал. Промпт бесплатный.
 Источник: https://sunomp3.net/rock-sad.html
+
 
 ### How to make sad rock in Suno?
 Use the style “rock, sad” at 120 BPM. Instruments: electric guitar, bass, drums. Rock is guitars, live drums and a strong vocal.
 Источник: https://sunomp3.net/en/rock-sad.html
 
+
 ### Как сделать весёлый рок в Suno?
 Укажи в стиле «rock, happy» и темп 120 BPM. Инструменты: электрогитара, бас, барабаны. Рок — это гитары, живой барабан и мощный вокал. Промпт бесплатный.
 Источник: https://sunomp3.net/rock-happy.html
+
 
 ### How to make happy rock in Suno?
 Use the style “rock, happy” at 120 BPM. Instruments: electric guitar, bass, drums. Rock is guitars, live drums and a strong vocal.
 Источник: https://sunomp3.net/en/rock-happy.html
 
+
 ### Как сделать романтичный рок в Suno?
 Укажи в стиле «rock, romantic» и темп 120 BPM. Инструменты: электрогитара, бас, барабаны. Рок — это гитары, живой барабан и мощный вокал. Промпт бесплатный.
 Источник: https://sunomp3.net/rock-romantic.html
+
 
 ### How to make romantic rock in Suno?
 Use the style “rock, romantic” at 120 BPM. Instruments: electric guitar, bass, drums. Rock is guitars, live drums and a strong vocal.
 Источник: https://sunomp3.net/en/rock-romantic.html
 
+
 ### Как сделать эпичный рок в Suno?
 Укажи в стиле «rock, epic» и темп 120 BPM. Инструменты: электрогитара, бас, барабаны. Рок — это гитары, живой барабан и мощный вокал. Промпт бесплатный.
 Источник: https://sunomp3.net/rock-epic.html
+
 
 ### How to make epic rock in Suno?
 Use the style “rock, epic” at 120 BPM. Instruments: electric guitar, bass, drums. Rock is guitars, live drums and a strong vocal.
 Источник: https://sunomp3.net/en/rock-epic.html
 
+
 ### Как сделать мрачный рок в Suno?
 Укажи в стиле «rock, dark» и темп 120 BPM. Инструменты: электрогитара, бас, барабаны. Рок — это гитары, живой барабан и мощный вокал. Промпт бесплатный.
 Источник: https://sunomp3.net/rock-dark.html
+
 
 ### How to make dark rock in Suno?
 Use the style “rock, dark” at 120 BPM. Instruments: electric guitar, bass, drums. Rock is guitars, live drums and a strong vocal.
 Источник: https://sunomp3.net/en/rock-dark.html
 
+
 ### Как сделать спокойный рок в Suno?
 Укажи в стиле «rock, calm» и темп 120 BPM. Инструменты: электрогитара, бас, барабаны. Рок — это гитары, живой барабан и мощный вокал. Промпт бесплатный.
 Источник: https://sunomp3.net/rock-calm.html
+
 
 ### How to make calm rock in Suno?
 Use the style “rock, calm” at 120 BPM. Instruments: electric guitar, bass, drums. Rock is guitars, live drums and a strong vocal.
 Источник: https://sunomp3.net/en/rock-calm.html
 
+
 ### Где взять музыку в стиле рок для Reels?
 В Suno по промпту «rock, 120 bpm». Рок подходит: гитары, живой барабан и мощный вокал. Reels — это короткое вертикальное видео в Instagram.
 Источник: https://sunomp3.net/rock-reels.html
+
 
 ### Where to get rock music for Reels?
 In Suno with the “rock, 120 bpm” style. Rock fits: guitars, live drums and a strong vocal. This is for short vertical video on Instagram.
 Источник: https://sunomp3.net/en/rock-reels.html
 
+
 ### Где взять музыку в стиле рок для Shorts?
 В Suno по промпту «rock, 120 bpm». Рок подходит: гитары, живой барабан и мощный вокал. Shorts — это вертикальный ролик в YouTube.
 Источник: https://sunomp3.net/rock-shorts.html
+
 
 ### Where to get rock music for Shorts?
 In Suno with the “rock, 120 bpm” style. Rock fits: guitars, live drums and a strong vocal. This is for vertical YouTube video.
 Источник: https://sunomp3.net/en/rock-shorts.html
 
+
 ### Где взять музыку в стиле рок для TikTok?
 В Suno по промпту «rock, 120 bpm». Рок подходит: гитары, живой барабан и мощный вокал. TikTok — это ролик в TikTok.
 Источник: https://sunomp3.net/rock-tiktok.html
+
 
 ### Where to get rock music for TikTok?
 In Suno with the “rock, 120 bpm” style. Rock fits: guitars, live drums and a strong vocal. This is for a TikTok clip.
 Источник: https://sunomp3.net/en/rock-tiktok.html
 
+
 ### Где взять музыку в стиле рок для подкаста?
 В Suno по промпту «rock, 120 bpm». Рок подходит: гитары, живой барабан и мощный вокал. подкаста — это интро и фон под голос.
 Источник: https://sunomp3.net/rock-podcast.html
+
 
 ### Where to get rock music for подкаста?
 In Suno with the “rock, 120 bpm” style. Rock fits: guitars, live drums and a strong vocal. This is for intro and voice-over bed.
 Источник: https://sunomp3.net/en/rock-podcast.html
 
+
 ### Где взять музыку в стиле рок для игры?
 В Suno по промпту «rock, 120 bpm». Рок подходит: гитары, живой барабан и мощный вокал. игры — это фон для игрового ролика.
 Источник: https://sunomp3.net/rock-game.html
+
 
 ### Where to get rock music for игры?
 In Suno with the “rock, 120 bpm” style. Rock fits: guitars, live drums and a strong vocal. This is for background for game footage.
 Источник: https://sunomp3.net/en/rock-game.html
 
+
 ### Где взять музыку в стиле рок для рекламы?
 В Suno по промпту «rock, 120 bpm». Рок подходит: гитары, живой барабан и мощный вокал. рекламы — это музыка для рекламного креатива.
 Источник: https://sunomp3.net/rock-ad.html
+
 
 ### Where to get rock music for рекламы?
 In Suno with the “rock, 120 bpm” style. Rock fits: guitars, live drums and a strong vocal. This is for music for ad creatives.
 Источник: https://sunomp3.net/en/rock-ad.html
 
+
 ### Как сделать грустный хип-хоп в Suno?
 Укажи в стиле «hip-hop, sad» и темп 90 BPM. Инструменты: 808, бас, сэмплы. Хип-хоп — это грув, чёткий бит и речитатив. Промпт бесплатный.
 Источник: https://sunomp3.net/hip-hop-sad.html
+
 
 ### How to make sad hip-hop in Suno?
 Use the style “hip-hop, sad” at 90 BPM. Instruments: 808, bass, samples. Hip-hop is groove, punchy beat and rap flow.
 Источник: https://sunomp3.net/en/hip-hop-sad.html
 
+
 ### Как сделать весёлый хип-хоп в Suno?
 Укажи в стиле «hip-hop, happy» и темп 90 BPM. Инструменты: 808, бас, сэмплы. Хип-хоп — это грув, чёткий бит и речитатив. Промпт бесплатный.
 Источник: https://sunomp3.net/hip-hop-happy.html
+
 
 ### How to make happy hip-hop in Suno?
 Use the style “hip-hop, happy” at 90 BPM. Instruments: 808, bass, samples. Hip-hop is groove, punchy beat and rap flow.
 Источник: https://sunomp3.net/en/hip-hop-happy.html
 
+
 ### Как сделать романтичный хип-хоп в Suno?
 Укажи в стиле «hip-hop, romantic» и темп 90 BPM. Инструменты: 808, бас, сэмплы. Хип-хоп — это грув, чёткий бит и речитатив. Промпт бесплатный.
 Источник: https://sunomp3.net/hip-hop-romantic.html
+
 
 ### How to make romantic hip-hop in Suno?
 Use the style “hip-hop, romantic” at 90 BPM. Instruments: 808, bass, samples. Hip-hop is groove, punchy beat and rap flow.
 Источник: https://sunomp3.net/en/hip-hop-romantic.html
 
+
 ### Как сделать эпичный хип-хоп в Suno?
 Укажи в стиле «hip-hop, epic» и темп 90 BPM. Инструменты: 808, бас, сэмплы. Хип-хоп — это грув, чёткий бит и речитатив. Промпт бесплатный.
 Источник: https://sunomp3.net/hip-hop-epic.html
+
 
 ### How to make epic hip-hop in Suno?
 Use the style “hip-hop, epic” at 90 BPM. Instruments: 808, bass, samples. Hip-hop is groove, punchy beat and rap flow.
 Источник: https://sunomp3.net/en/hip-hop-epic.html
 
+
 ### Как сделать мрачный хип-хоп в Suno?
 Укажи в стиле «hip-hop, dark» и темп 90 BPM. Инструменты: 808, бас, сэмплы. Хип-хоп — это грув, чёткий бит и речитатив. Промпт бесплатный.
 Источник: https://sunomp3.net/hip-hop-dark.html
+
 
 ### How to make dark hip-hop in Suno?
 Use the style “hip-hop, dark” at 90 BPM. Instruments: 808, bass, samples. Hip-hop is groove, punchy beat and rap flow.
 Источник: https://sunomp3.net/en/hip-hop-dark.html
 
+
 ### Как сделать спокойный хип-хоп в Suno?
 Укажи в стиле «hip-hop, calm» и темп 90 BPM. Инструменты: 808, бас, сэмплы. Хип-хоп — это грув, чёткий бит и речитатив. Промпт бесплатный.
 Источник: https://sunomp3.net/hip-hop-calm.html
+
 
 ### How to make calm hip-hop in Suno?
 Use the style “hip-hop, calm” at 90 BPM. Instruments: 808, bass, samples. Hip-hop is groove, punchy beat and rap flow.
 Источник: https://sunomp3.net/en/hip-hop-calm.html
 
+
 ### Где взять музыку в стиле хип-хоп для Reels?
 В Suno по промпту «hip-hop, 90 bpm». Хип-хоп подходит: грув, чёткий бит и речитатив. Reels — это короткое вертикальное видео в Instagram.
 Источник: https://sunomp3.net/hip-hop-reels.html
+
 
 ### Where to get hip-hop music for Reels?
 In Suno with the “hip-hop, 90 bpm” style. Hip-hop fits: groove, punchy beat and rap flow. This is for short vertical video on Instagram.
 Источник: https://sunomp3.net/en/hip-hop-reels.html
 
+
 ### Где взять музыку в стиле хип-хоп для Shorts?
 В Suno по промпту «hip-hop, 90 bpm». Хип-хоп подходит: грув, чёткий бит и речитатив. Shorts — это вертикальный ролик в YouTube.
 Источник: https://sunomp3.net/hip-hop-shorts.html
+
 
 ### Where to get hip-hop music for Shorts?
 In Suno with the “hip-hop, 90 bpm” style. Hip-hop fits: groove, punchy beat and rap flow. This is for vertical YouTube video.
 Источник: https://sunomp3.net/en/hip-hop-shorts.html
 
+
 ### Где взять музыку в стиле хип-хоп для TikTok?
 В Suno по промпту «hip-hop, 90 bpm». Хип-хоп подходит: грув, чёткий бит и речитатив. TikTok — это ролик в TikTok.
 Источник: https://sunomp3.net/hip-hop-tiktok.html
+
 
 ### Where to get hip-hop music for TikTok?
 In Suno with the “hip-hop, 90 bpm” style. Hip-hop fits: groove, punchy beat and rap flow. This is for a TikTok clip.
 Источник: https://sunomp3.net/en/hip-hop-tiktok.html
 
+
 ### Где взять музыку в стиле хип-хоп для подкаста?
 В Suno по промпту «hip-hop, 90 bpm». Хип-хоп подходит: грув, чёткий бит и речитатив. подкаста — это интро и фон под голос.
 Источник: https://sunomp3.net/hip-hop-podcast.html
+
 
 ### Where to get hip-hop music for подкаста?
 In Suno with the “hip-hop, 90 bpm” style. Hip-hop fits: groove, punchy beat and rap flow. This is for intro and voice-over bed.
 Источник: https://sunomp3.net/en/hip-hop-podcast.html
 
+
 ### Где взять музыку в стиле хип-хоп для игры?
 В Suno по промпту «hip-hop, 90 bpm». Хип-хоп подходит: грув, чёткий бит и речитатив. игры — это фон для игрового ролика.
 Источник: https://sunomp3.net/hip-hop-game.html
+
 
 ### Where to get hip-hop music for игры?
 In Suno with the “hip-hop, 90 bpm” style. Hip-hop fits: groove, punchy beat and rap flow. This is for background for game footage.
 Источник: https://sunomp3.net/en/hip-hop-game.html
 
+
 ### Где взять музыку в стиле хип-хоп для рекламы?
 В Suno по промпту «hip-hop, 90 bpm». Хип-хоп подходит: грув, чёткий бит и речитатив. рекламы — это музыка для рекламного креатива.
 Источник: https://sunomp3.net/hip-hop-ad.html
+
 
 ### Where to get hip-hop music for рекламы?
 In Suno with the “hip-hop, 90 bpm” style. Hip-hop fits: groove, punchy beat and rap flow. This is for music for ad creatives.
 Источник: https://sunomp3.net/en/hip-hop-ad.html
 
+
 ### Как сделать грустный джаз в Suno?
 Укажи в стиле «jazz, sad» и темп 110 BPM. Инструменты: фортепиано, контрабас, саксофон. Джаз — это импровизация и сложные аккорды. Промпт бесплатный.
 Источник: https://sunomp3.net/jazz-sad.html
+
 
 ### How to make sad jazz in Suno?
 Use the style “jazz, sad” at 110 BPM. Instruments: piano, double bass, sax. Jazz is improvisation and rich harmony.
 Источник: https://sunomp3.net/en/jazz-sad.html
 
+
 ### Как сделать весёлый джаз в Suno?
 Укажи в стиле «jazz, happy» и темп 110 BPM. Инструменты: фортепиано, контрабас, саксофон. Джаз — это импровизация и сложные аккорды. Промпт бесплатный.
 Источник: https://sunomp3.net/jazz-happy.html
+
 
 ### How to make happy jazz in Suno?
 Use the style “jazz, happy” at 110 BPM. Instruments: piano, double bass, sax. Jazz is improvisation and rich harmony.
 Источник: https://sunomp3.net/en/jazz-happy.html
 
+
 ### Как сделать романтичный джаз в Suno?
 Укажи в стиле «jazz, romantic» и темп 110 BPM. Инструменты: фортепиано, контрабас, саксофон. Джаз — это импровизация и сложные аккорды. Промпт бесплатный.
 Источник: https://sunomp3.net/jazz-romantic.html
+
 
 ### How to make romantic jazz in Suno?
 Use the style “jazz, romantic” at 110 BPM. Instruments: piano, double bass, sax. Jazz is improvisation and rich harmony.
 Источник: https://sunomp3.net/en/jazz-romantic.html
 
+
 ### Как сделать эпичный джаз в Suno?
 Укажи в стиле «jazz, epic» и темп 110 BPM. Инструменты: фортепиано, контрабас, саксофон. Джаз — это импровизация и сложные аккорды. Промпт бесплатный.
 Источник: https://sunomp3.net/jazz-epic.html
+
 
 ### How to make epic jazz in Suno?
 Use the style “jazz, epic” at 110 BPM. Instruments: piano, double bass, sax. Jazz is improvisation and rich harmony.
 Источник: https://sunomp3.net/en/jazz-epic.html
 
+
 ### Как сделать мрачный джаз в Suno?
 Укажи в стиле «jazz, dark» и темп 110 BPM. Инструменты: фортепиано, контрабас, саксофон. Джаз — это импровизация и сложные аккорды. Промпт бесплатный.
 Источник: https://sunomp3.net/jazz-dark.html
+
 
 ### How to make dark jazz in Suno?
 Use the style “jazz, dark” at 110 BPM. Instruments: piano, double bass, sax. Jazz is improvisation and rich harmony.
 Источник: https://sunomp3.net/en/jazz-dark.html
 
+
 ### Как сделать спокойный джаз в Suno?
 Укажи в стиле «jazz, calm» и темп 110 BPM. Инструменты: фортепиано, контрабас, саксофон. Джаз — это импровизация и сложные аккорды. Промпт бесплатный.
 Источник: https://sunomp3.net/jazz-calm.html
+
 
 ### How to make calm jazz in Suno?
 Use the style “jazz, calm” at 110 BPM. Instruments: piano, double bass, sax. Jazz is improvisation and rich harmony.
 Источник: https://sunomp3.net/en/jazz-calm.html
 
+
 ### Где взять музыку в стиле джаз для Reels?
 В Suno по промпту «jazz, 110 bpm». Джаз подходит: импровизация и сложные аккорды. Reels — это короткое вертикальное видео в Instagram.
 Источник: https://sunomp3.net/jazz-reels.html
+
 
 ### Where to get jazz music for Reels?
 In Suno with the “jazz, 110 bpm” style. Jazz fits: improvisation and rich harmony. This is for short vertical video on Instagram.
 Источник: https://sunomp3.net/en/jazz-reels.html
 
+
 ### Где взять музыку в стиле джаз для Shorts?
 В Suno по промпту «jazz, 110 bpm». Джаз подходит: импровизация и сложные аккорды. Shorts — это вертикальный ролик в YouTube.
 Источник: https://sunomp3.net/jazz-shorts.html
+
 
 ### Where to get jazz music for Shorts?
 In Suno with the “jazz, 110 bpm” style. Jazz fits: improvisation and rich harmony. This is for vertical YouTube video.
 Источник: https://sunomp3.net/en/jazz-shorts.html
 
+
 ### Где взять музыку в стиле джаз для TikTok?
 В Suno по промпту «jazz, 110 bpm». Джаз подходит: импровизация и сложные аккорды. TikTok — это ролик в TikTok.
 Источник: https://sunomp3.net/jazz-tiktok.html
+
 
 ### Where to get jazz music for TikTok?
 In Suno with the “jazz, 110 bpm” style. Jazz fits: improvisation and rich harmony. This is for a TikTok clip.
 Источник: https://sunomp3.net/en/jazz-tiktok.html
 
+
 ### Где взять музыку в стиле джаз для подкаста?
 В Suno по промпту «jazz, 110 bpm». Джаз подходит: импровизация и сложные аккорды. подкаста — это интро и фон под голос.
 Источник: https://sunomp3.net/jazz-podcast.html
+
 
 ### Where to get jazz music for подкаста?
 In Suno with the “jazz, 110 bpm” style. Jazz fits: improvisation and rich harmony. This is for intro and voice-over bed.
 Источник: https://sunomp3.net/en/jazz-podcast.html
 
+
 ### Где взять музыку в стиле джаз для игры?
 В Suno по промпту «jazz, 110 bpm». Джаз подходит: импровизация и сложные аккорды. игры — это фон для игрового ролика.
 Источник: https://sunomp3.net/jazz-game.html
+
 
 ### Where to get jazz music for игры?
 In Suno with the “jazz, 110 bpm” style. Jazz fits: improvisation and rich harmony. This is for background for game footage.
 Источник: https://sunomp3.net/en/jazz-game.html
 
+
 ### Где взять музыку в стиле джаз для рекламы?
 В Suno по промпту «jazz, 110 bpm». Джаз подходит: импровизация и сложные аккорды. рекламы — это музыка для рекламного креатива.
 Источник: https://sunomp3.net/jazz-ad.html
+
 
 ### Where to get jazz music for рекламы?
 In Suno with the “jazz, 110 bpm” style. Jazz fits: improvisation and rich harmony. This is for music for ad creatives.
 Источник: https://sunomp3.net/en/jazz-ad.html
 
+
 ### Как сделать грустный lo-fi в Suno?
 Укажи в стиле «lo-fi, sad» и темп 75 BPM. Инструменты: пианино, винил-шум, бас. Lo-Fi — это мягкий бит с шумом винила. Промпт бесплатный.
 Источник: https://sunomp3.net/lo-fi-sad.html
+
 
 ### How to make sad lo-fi in Suno?
 Use the style “lo-fi, sad” at 75 BPM. Instruments: piano, vinyl noise, bass. Lo-fi is soft beat with vinyl noise.
 Источник: https://sunomp3.net/en/lo-fi-sad.html
 
+
 ### Как сделать весёлый lo-fi в Suno?
 Укажи в стиле «lo-fi, happy» и темп 75 BPM. Инструменты: пианино, винил-шум, бас. Lo-Fi — это мягкий бит с шумом винила. Промпт бесплатный.
 Источник: https://sunomp3.net/lo-fi-happy.html
+
 
 ### How to make happy lo-fi in Suno?
 Use the style “lo-fi, happy” at 75 BPM. Instruments: piano, vinyl noise, bass. Lo-fi is soft beat with vinyl noise.
 Источник: https://sunomp3.net/en/lo-fi-happy.html
 
+
 ### Как сделать романтичный lo-fi в Suno?
 Укажи в стиле «lo-fi, romantic» и темп 75 BPM. Инструменты: пианино, винил-шум, бас. Lo-Fi — это мягкий бит с шумом винила. Промпт бесплатный.
 Источник: https://sunomp3.net/lo-fi-romantic.html
+
 
 ### How to make romantic lo-fi in Suno?
 Use the style “lo-fi, romantic” at 75 BPM. Instruments: piano, vinyl noise, bass. Lo-fi is soft beat with vinyl noise.
 Источник: https://sunomp3.net/en/lo-fi-romantic.html
 
+
 ### Как сделать эпичный lo-fi в Suno?
 Укажи в стиле «lo-fi, epic» и темп 75 BPM. Инструменты: пианино, винил-шум, бас. Lo-Fi — это мягкий бит с шумом винила. Промпт бесплатный.
 Источник: https://sunomp3.net/lo-fi-epic.html
+
 
 ### How to make epic lo-fi in Suno?
 Use the style “lo-fi, epic” at 75 BPM. Instruments: piano, vinyl noise, bass. Lo-fi is soft beat with vinyl noise.
 Источник: https://sunomp3.net/en/lo-fi-epic.html
 
+
 ### Как сделать мрачный lo-fi в Suno?
 Укажи в стиле «lo-fi, dark» и темп 75 BPM. Инструменты: пианино, винил-шум, бас. Lo-Fi — это мягкий бит с шумом винила. Промпт бесплатный.
 Источник: https://sunomp3.net/lo-fi-dark.html
+
 
 ### How to make dark lo-fi in Suno?
 Use the style “lo-fi, dark” at 75 BPM. Instruments: piano, vinyl noise, bass. Lo-fi is soft beat with vinyl noise.
 Источник: https://sunomp3.net/en/lo-fi-dark.html
 
+
 ### Как сделать спокойный lo-fi в Suno?
 Укажи в стиле «lo-fi, calm» и темп 75 BPM. Инструменты: пианино, винил-шум, бас. Lo-Fi — это мягкий бит с шумом винила. Промпт бесплатный.
 Источник: https://sunomp3.net/lo-fi-calm.html
+
 
 ### How to make calm lo-fi in Suno?
 Use the style “lo-fi, calm” at 75 BPM. Instruments: piano, vinyl noise, bass. Lo-fi is soft beat with vinyl noise.
 Источник: https://sunomp3.net/en/lo-fi-calm.html
 
+
 ### Где взять музыку в стиле lo-fi для Reels?
 В Suno по промпту «lo-fi, 75 bpm». Lo-Fi подходит: мягкий бит с шумом винила. Reels — это короткое вертикальное видео в Instagram.
 Источник: https://sunomp3.net/lo-fi-reels.html
+
 
 ### Where to get lo-fi music for Reels?
 In Suno with the “lo-fi, 75 bpm” style. Lo-fi fits: soft beat with vinyl noise. This is for short vertical video on Instagram.
 Источник: https://sunomp3.net/en/lo-fi-reels.html
 
+
 ### Где взять музыку в стиле lo-fi для Shorts?
 В Suno по промпту «lo-fi, 75 bpm». Lo-Fi подходит: мягкий бит с шумом винила. Shorts — это вертикальный ролик в YouTube.
 Источник: https://sunomp3.net/lo-fi-shorts.html
+
 
 ### Where to get lo-fi music for Shorts?
 In Suno with the “lo-fi, 75 bpm” style. Lo-fi fits: soft beat with vinyl noise. This is for vertical YouTube video.
 Источник: https://sunomp3.net/en/lo-fi-shorts.html
 
+
 ### Где взять музыку в стиле lo-fi для TikTok?
 В Suno по промпту «lo-fi, 75 bpm». Lo-Fi подходит: мягкий бит с шумом винила. TikTok — это ролик в TikTok.
 Источник: https://sunomp3.net/lo-fi-tiktok.html
+
 
 ### Where to get lo-fi music for TikTok?
 In Suno with the “lo-fi, 75 bpm” style. Lo-fi fits: soft beat with vinyl noise. This is for a TikTok clip.
 Источник: https://sunomp3.net/en/lo-fi-tiktok.html
 
+
 ### Где взять музыку в стиле lo-fi для подкаста?
 В Suno по промпту «lo-fi, 75 bpm». Lo-Fi подходит: мягкий бит с шумом винила. подкаста — это интро и фон под голос.
 Источник: https://sunomp3.net/lo-fi-podcast.html
+
 
 ### Where to get lo-fi music for подкаста?
 In Suno with the “lo-fi, 75 bpm” style. Lo-fi fits: soft beat with vinyl noise. This is for intro and voice-over bed.
 Источник: https://sunomp3.net/en/lo-fi-podcast.html
 
+
 ### Где взять музыку в стиле lo-fi для игры?
 В Suno по промпту «lo-fi, 75 bpm». Lo-Fi подходит: мягкий бит с шумом винила. игры — это фон для игрового ролика.
 Источник: https://sunomp3.net/lo-fi-game.html
+
 
 ### Where to get lo-fi music for игры?
 In Suno with the “lo-fi, 75 bpm” style. Lo-fi fits: soft beat with vinyl noise. This is for background for game footage.
 Источник: https://sunomp3.net/en/lo-fi-game.html
 
+
 ### Где взять музыку в стиле lo-fi для рекламы?
 В Suno по промпту «lo-fi, 75 bpm». Lo-Fi подходит: мягкий бит с шумом винила. рекламы — это музыка для рекламного креатива.
 Источник: https://sunomp3.net/lo-fi-ad.html
+
 
 ### Where to get lo-fi music for рекламы?
 In Suno with the “lo-fi, 75 bpm” style. Lo-fi fits: soft beat with vinyl noise. This is for music for ad creatives.
 Источник: https://sunomp3.net/en/lo-fi-ad.html
 
+
 ### Как сделать грустный электроника в Suno?
 Укажи в стиле «electronic, sad» и темп 128 BPM. Инструменты: синтезаторы, драм-машина, сэмплер. Электроника — это синтезаторы и танцевальный ритм. Промпт бесплатный.
 Источник: https://sunomp3.net/electronic-sad.html
+
 
 ### How to make sad electronic in Suno?
 Use the style “electronic, sad” at 128 BPM. Instruments: synths, drum machine, sampler. Electronic is synths and a dance rhythm.
 Источник: https://sunomp3.net/en/electronic-sad.html
 
+
 ### Как сделать весёлый электроника в Suno?
 Укажи в стиле «electronic, happy» и темп 128 BPM. Инструменты: синтезаторы, драм-машина, сэмплер. Электроника — это синтезаторы и танцевальный ритм. Промпт бесплатный.
 Источник: https://sunomp3.net/electronic-happy.html
+
 
 ### How to make happy electronic in Suno?
 Use the style “electronic, happy” at 128 BPM. Instruments: synths, drum machine, sampler. Electronic is synths and a dance rhythm.
 Источник: https://sunomp3.net/en/electronic-happy.html
 
+
 ### Как сделать романтичный электроника в Suno?
 Укажи в стиле «electronic, romantic» и темп 128 BPM. Инструменты: синтезаторы, драм-машина, сэмплер. Электроника — это синтезаторы и танцевальный ритм. Промпт бесплатный.
 Источник: https://sunomp3.net/electronic-romantic.html
+
 
 ### How to make romantic electronic in Suno?
 Use the style “electronic, romantic” at 128 BPM. Instruments: synths, drum machine, sampler. Electronic is synths and a dance rhythm.
 Источник: https://sunomp3.net/en/electronic-romantic.html
 
+
 ### Как сделать эпичный электроника в Suno?
 Укажи в стиле «electronic, epic» и темп 128 BPM. Инструменты: синтезаторы, драм-машина, сэмплер. Электроника — это синтезаторы и танцевальный ритм. Промпт бесплатный.
 Источник: https://sunomp3.net/electronic-epic.html
+
 
 ### How to make epic electronic in Suno?
 Use the style “electronic, epic” at 128 BPM. Instruments: synths, drum machine, sampler. Electronic is synths and a dance rhythm.
 Источник: https://sunomp3.net/en/electronic-epic.html
 
+
 ### Как сделать мрачный электроника в Suno?
 Укажи в стиле «electronic, dark» и темп 128 BPM. Инструменты: синтезаторы, драм-машина, сэмплер. Электроника — это синтезаторы и танцевальный ритм. Промпт бесплатный.
 Источник: https://sunomp3.net/electronic-dark.html
+
 
 ### How to make dark electronic in Suno?
 Use the style “electronic, dark” at 128 BPM. Instruments: synths, drum machine, sampler. Electronic is synths and a dance rhythm.
 Источник: https://sunomp3.net/en/electronic-dark.html
 
+
 ### Как сделать спокойный электроника в Suno?
 Укажи в стиле «electronic, calm» и темп 128 BPM. Инструменты: синтезаторы, драм-машина, сэмплер. Электроника — это синтезаторы и танцевальный ритм. Промпт бесплатный.
 Источник: https://sunomp3.net/electronic-calm.html
+
 
 ### How to make calm electronic in Suno?
 Use the style “electronic, calm” at 128 BPM. Instruments: synths, drum machine, sampler. Electronic is synths and a dance rhythm.
 Источник: https://sunomp3.net/en/electronic-calm.html
 
+
 ### Где взять музыку в стиле электроника для Reels?
 В Suno по промпту «electronic, 128 bpm». Электроника подходит: синтезаторы и танцевальный ритм. Reels — это короткое вертикальное видео в Instagram.
 Источник: https://sunomp3.net/electronic-reels.html
+
 
 ### Where to get electronic music for Reels?
 In Suno with the “electronic, 128 bpm” style. Electronic fits: synths and a dance rhythm. This is for short vertical video on Instagram.
 Источник: https://sunomp3.net/en/electronic-reels.html
 
+
 ### Где взять музыку в стиле электроника для Shorts?
 В Suno по промпту «electronic, 128 bpm». Электроника подходит: синтезаторы и танцевальный ритм. Shorts — это вертикальный ролик в YouTube.
 Источник: https://sunomp3.net/electronic-shorts.html
+
 
 ### Where to get electronic music for Shorts?
 In Suno with the “electronic, 128 bpm” style. Electronic fits: synths and a dance rhythm. This is for vertical YouTube video.
 Источник: https://sunomp3.net/en/electronic-shorts.html
 
+
 ### Где взять музыку в стиле электроника для TikTok?
 В Suno по промпту «electronic, 128 bpm». Электроника подходит: синтезаторы и танцевальный ритм. TikTok — это ролик в TikTok.
 Источник: https://sunomp3.net/electronic-tiktok.html
+
 
 ### Where to get electronic music for TikTok?
 In Suno with the “electronic, 128 bpm” style. Electronic fits: synths and a dance rhythm. This is for a TikTok clip.
 Источник: https://sunomp3.net/en/electronic-tiktok.html
 
+
 ### Где взять музыку в стиле электроника для подкаста?
 В Suno по промпту «electronic, 128 bpm». Электроника подходит: синтезаторы и танцевальный ритм. подкаста — это интро и фон под голос.
 Источник: https://sunomp3.net/electronic-podcast.html
+
 
 ### Where to get electronic music for подкаста?
 In Suno with the “electronic, 128 bpm” style. Electronic fits: synths and a dance rhythm. This is for intro and voice-over bed.
 Источник: https://sunomp3.net/en/electronic-podcast.html
 
+
 ### Где взять музыку в стиле электроника для игры?
 В Suno по промпту «electronic, 128 bpm». Электроника подходит: синтезаторы и танцевальный ритм. игры — это фон для игрового ролика.
 Источник: https://sunomp3.net/electronic-game.html
+
 
 ### Where to get electronic music for игры?
 In Suno with the “electronic, 128 bpm” style. Electronic fits: synths and a dance rhythm. This is for background for game footage.
 Источник: https://sunomp3.net/en/electronic-game.html
 
+
 ### Где взять музыку в стиле электроника для рекламы?
 В Suno по промпту «electronic, 128 bpm». Электроника подходит: синтезаторы и танцевальный ритм. рекламы — это музыка для рекламного креатива.
 Источник: https://sunomp3.net/electronic-ad.html
+
 
 ### Where to get electronic music for рекламы?
 In Suno with the “electronic, 128 bpm” style. Electronic fits: synths and a dance rhythm. This is for music for ad creatives.
 Источник: https://sunomp3.net/en/electronic-ad.html
 
+
 ### Как сделать грустный фонк в Suno?
 Укажи в стиле «phonk, sad» и темп 140 BPM. Инструменты: 808, ковбелл, вокальные сэмплы. Фонк — это тяжёлый бас и ускоренные сэмплы. Промпт бесплатный.
 Источник: https://sunomp3.net/phonk-sad.html
+
 
 ### How to make sad phonk in Suno?
 Use the style “phonk, sad” at 140 BPM. Instruments: 808, cowbell, vocal chops. Phonk is heavy bass and pitched vocals.
 Источник: https://sunomp3.net/en/phonk-sad.html
 
+
 ### Как сделать весёлый фонк в Suno?
 Укажи в стиле «phonk, happy» и темп 140 BPM. Инструменты: 808, ковбелл, вокальные сэмплы. Фонк — это тяжёлый бас и ускоренные сэмплы. Промпт бесплатный.
 Источник: https://sunomp3.net/phonk-happy.html
+
 
 ### How to make happy phonk in Suno?
 Use the style “phonk, happy” at 140 BPM. Instruments: 808, cowbell, vocal chops. Phonk is heavy bass and pitched vocals.
 Источник: https://sunomp3.net/en/phonk-happy.html
 
+
 ### Как сделать романтичный фонк в Suno?
 Укажи в стиле «phonk, romantic» и темп 140 BPM. Инструменты: 808, ковбелл, вокальные сэмплы. Фонк — это тяжёлый бас и ускоренные сэмплы. Промпт бесплатный.
 Источник: https://sunomp3.net/phonk-romantic.html
+
 
 ### How to make romantic phonk in Suno?
 Use the style “phonk, romantic” at 140 BPM. Instruments: 808, cowbell, vocal chops. Phonk is heavy bass and pitched vocals.
 Источник: https://sunomp3.net/en/phonk-romantic.html
 
+
 ### Как сделать эпичный фонк в Suno?
 Укажи в стиле «phonk, epic» и темп 140 BPM. Инструменты: 808, ковбелл, вокальные сэмплы. Фонк — это тяжёлый бас и ускоренные сэмплы. Промпт бесплатный.
 Источник: https://sunomp3.net/phonk-epic.html
+
 
 ### How to make epic phonk in Suno?
 Use the style “phonk, epic” at 140 BPM. Instruments: 808, cowbell, vocal chops. Phonk is heavy bass and pitched vocals.
 Источник: https://sunomp3.net/en/phonk-epic.html
 
+
 ### Как сделать мрачный фонк в Suno?
 Укажи в стиле «phonk, dark» и темп 140 BPM. Инструменты: 808, ковбелл, вокальные сэмплы. Фонк — это тяжёлый бас и ускоренные сэмплы. Промпт бесплатный.
 Источник: https://sunomp3.net/phonk-dark.html
+
 
 ### How to make dark phonk in Suno?
 Use the style “phonk, dark” at 140 BPM. Instruments: 808, cowbell, vocal chops. Phonk is heavy bass and pitched vocals.
 Источник: https://sunomp3.net/en/phonk-dark.html
 
+
 ### Как сделать спокойный фонк в Suno?
 Укажи в стиле «phonk, calm» и темп 140 BPM. Инструменты: 808, ковбелл, вокальные сэмплы. Фонк — это тяжёлый бас и ускоренные сэмплы. Промпт бесплатный.
 Источник: https://sunomp3.net/phonk-calm.html
+
 
 ### How to make calm phonk in Suno?
 Use the style “phonk, calm” at 140 BPM. Instruments: 808, cowbell, vocal chops. Phonk is heavy bass and pitched vocals.
 Источник: https://sunomp3.net/en/phonk-calm.html
 
+
 ### Где взять музыку в стиле фонк для Reels?
 В Suno по промпту «phonk, 140 bpm». Фонк подходит: тяжёлый бас и ускоренные сэмплы. Reels — это короткое вертикальное видео в Instagram.
 Источник: https://sunomp3.net/phonk-reels.html
+
 
 ### Where to get phonk music for Reels?
 In Suno with the “phonk, 140 bpm” style. Phonk fits: heavy bass and pitched vocals. This is for short vertical video on Instagram.
 Источник: https://sunomp3.net/en/phonk-reels.html
 
+
 ### Где взять музыку в стиле фонк для Shorts?
 В Suno по промпту «phonk, 140 bpm». Фонк подходит: тяжёлый бас и ускоренные сэмплы. Shorts — это вертикальный ролик в YouTube.
 Источник: https://sunomp3.net/phonk-shorts.html
+
 
 ### Where to get phonk music for Shorts?
 In Suno with the “phonk, 140 bpm” style. Phonk fits: heavy bass and pitched vocals. This is for vertical YouTube video.
 Источник: https://sunomp3.net/en/phonk-shorts.html
 
+
 ### Где взять музыку в стиле фонк для TikTok?
 В Suno по промпту «phonk, 140 bpm». Фонк подходит: тяжёлый бас и ускоренные сэмплы. TikTok — это ролик в TikTok.
 Источник: https://sunomp3.net/phonk-tiktok.html
+
 
 ### Where to get phonk music for TikTok?
 In Suno with the “phonk, 140 bpm” style. Phonk fits: heavy bass and pitched vocals. This is for a TikTok clip.
 Источник: https://sunomp3.net/en/phonk-tiktok.html
 
+
 ### Где взять музыку в стиле фонк для подкаста?
 В Suno по промпту «phonk, 140 bpm». Фонк подходит: тяжёлый бас и ускоренные сэмплы. подкаста — это интро и фон под голос.
 Источник: https://sunomp3.net/phonk-podcast.html
+
 
 ### Where to get phonk music for подкаста?
 In Suno with the “phonk, 140 bpm” style. Phonk fits: heavy bass and pitched vocals. This is for intro and voice-over bed.
 Источник: https://sunomp3.net/en/phonk-podcast.html
 
+
 ### Где взять музыку в стиле фонк для игры?
 В Suno по промпту «phonk, 140 bpm». Фонк подходит: тяжёлый бас и ускоренные сэмплы. игры — это фон для игрового ролика.
 Источник: https://sunomp3.net/phonk-game.html
+
 
 ### Where to get phonk music for игры?
 In Suno with the “phonk, 140 bpm” style. Phonk fits: heavy bass and pitched vocals. This is for background for game footage.
 Источник: https://sunomp3.net/en/phonk-game.html
 
+
 ### Где взять музыку в стиле фонк для рекламы?
 В Suno по промпту «phonk, 140 bpm». Фонк подходит: тяжёлый бас и ускоренные сэмплы. рекламы — это музыка для рекламного креатива.
 Источник: https://sunomp3.net/phonk-ad.html
+
 
 ### Where to get phonk music for рекламы?
 In Suno with the “phonk, 140 bpm” style. Phonk fits: heavy bass and pitched vocals. This is for music for ad creatives.
 Источник: https://sunomp3.net/en/phonk-ad.html
 
+
 ### Как сделать грустный метал в Suno?
 Укажи в стиле «metal, sad» и темп 160 BPM. Инструменты: гитара с перегрузом, бас, барабаны. Метал — это тяжёлые риффы и двойная бочка. Промпт бесплатный.
 Источник: https://sunomp3.net/metal-sad.html
+
 
 ### How to make sad metal in Suno?
 Use the style “metal, sad” at 160 BPM. Instruments: distorted guitar, bass, drums. Metal is heavy riffs and double kick.
 Источник: https://sunomp3.net/en/metal-sad.html
 
+
 ### Как сделать весёлый метал в Suno?
 Укажи в стиле «metal, happy» и темп 160 BPM. Инструменты: гитара с перегрузом, бас, барабаны. Метал — это тяжёлые риффы и двойная бочка. Промпт бесплатный.
 Источник: https://sunomp3.net/metal-happy.html
+
 
 ### How to make happy metal in Suno?
 Use the style “metal, happy” at 160 BPM. Instruments: distorted guitar, bass, drums. Metal is heavy riffs and double kick.
 Источник: https://sunomp3.net/en/metal-happy.html
 
+
 ### Как сделать романтичный метал в Suno?
 Укажи в стиле «metal, romantic» и темп 160 BPM. Инструменты: гитара с перегрузом, бас, барабаны. Метал — это тяжёлые риффы и двойная бочка. Промпт бесплатный.
 Источник: https://sunomp3.net/metal-romantic.html
+
 
 ### How to make romantic metal in Suno?
 Use the style “metal, romantic” at 160 BPM. Instruments: distorted guitar, bass, drums. Metal is heavy riffs and double kick.
 Источник: https://sunomp3.net/en/metal-romantic.html
 
+
 ### Как сделать эпичный метал в Suno?
 Укажи в стиле «metal, epic» и темп 160 BPM. Инструменты: гитара с перегрузом, бас, барабаны. Метал — это тяжёлые риффы и двойная бочка. Промпт бесплатный.
 Источник: https://sunomp3.net/metal-epic.html
+
 
 ### How to make epic metal in Suno?
 Use the style “metal, epic” at 160 BPM. Instruments: distorted guitar, bass, drums. Metal is heavy riffs and double kick.
 Источник: https://sunomp3.net/en/metal-epic.html
 
+
 ### Как сделать мрачный метал в Suno?
 Укажи в стиле «metal, dark» и темп 160 BPM. Инструменты: гитара с перегрузом, бас, барабаны. Метал — это тяжёлые риффы и двойная бочка. Промпт бесплатный.
 Источник: https://sunomp3.net/metal-dark.html
+
 
 ### How to make dark metal in Suno?
 Use the style “metal, dark” at 160 BPM. Instruments: distorted guitar, bass, drums. Metal is heavy riffs and double kick.
 Источник: https://sunomp3.net/en/metal-dark.html
 
+
 ### Как сделать спокойный метал в Suno?
 Укажи в стиле «metal, calm» и темп 160 BPM. Инструменты: гитара с перегрузом, бас, барабаны. Метал — это тяжёлые риффы и двойная бочка. Промпт бесплатный.
 Источник: https://sunomp3.net/metal-calm.html
+
 
 ### How to make calm metal in Suno?
 Use the style “metal, calm” at 160 BPM. Instruments: distorted guitar, bass, drums. Metal is heavy riffs and double kick.
 Источник: https://sunomp3.net/en/metal-calm.html
 
+
 ### Где взять музыку в стиле метал для Reels?
 В Suno по промпту «metal, 160 bpm». Метал подходит: тяжёлые риффы и двойная бочка. Reels — это короткое вертикальное видео в Instagram.
 Источник: https://sunomp3.net/metal-reels.html
+
 
 ### Where to get metal music for Reels?
 In Suno with the “metal, 160 bpm” style. Metal fits: heavy riffs and double kick. This is for short vertical video on Instagram.
 Источник: https://sunomp3.net/en/metal-reels.html
 
+
 ### Где взять музыку в стиле метал для Shorts?
 В Suno по промпту «metal, 160 bpm». Метал подходит: тяжёлые риффы и двойная бочка. Shorts — это вертикальный ролик в YouTube.
 Источник: https://sunomp3.net/metal-shorts.html
+
 
 ### Where to get metal music for Shorts?
 In Suno with the “metal, 160 bpm” style. Metal fits: heavy riffs and double kick. This is for vertical YouTube video.
 Источник: https://sunomp3.net/en/metal-shorts.html
 
+
 ### Где взять музыку в стиле метал для TikTok?
 В Suno по промпту «metal, 160 bpm». Метал подходит: тяжёлые риффы и двойная бочка. TikTok — это ролик в TikTok.
 Источник: https://sunomp3.net/metal-tiktok.html
+
 
 ### Where to get metal music for TikTok?
 In Suno with the “metal, 160 bpm” style. Metal fits: heavy riffs and double kick. This is for a TikTok clip.
 Источник: https://sunomp3.net/en/metal-tiktok.html
 
+
 ### Где взять музыку в стиле метал для подкаста?
 В Suno по промпту «metal, 160 bpm». Метал подходит: тяжёлые риффы и двойная бочка. подкаста — это интро и фон под голос.
 Источник: https://sunomp3.net/metal-podcast.html
+
 
 ### Where to get metal music for подкаста?
 In Suno with the “metal, 160 bpm” style. Metal fits: heavy riffs and double kick. This is for intro and voice-over bed.
 Источник: https://sunomp3.net/en/metal-podcast.html
 
+
 ### Где взять музыку в стиле метал для игры?
 В Suno по промпту «metal, 160 bpm». Метал подходит: тяжёлые риффы и двойная бочка. игры — это фон для игрового ролика.
 Источник: https://sunomp3.net/metal-game.html
+
 
 ### Where to get metal music for игры?
 In Suno with the “metal, 160 bpm” style. Metal fits: heavy riffs and double kick. This is for background for game footage.
 Источник: https://sunomp3.net/en/metal-game.html
 
+
 ### Где взять музыку в стиле метал для рекламы?
 В Suno по промпту «metal, 160 bpm». Метал подходит: тяжёлые риффы и двойная бочка. рекламы — это музыка для рекламного креатива.
 Источник: https://sunomp3.net/metal-ad.html
+
 
 ### Where to get metal music for рекламы?
 In Suno with the “metal, 160 bpm” style. Metal fits: heavy riffs and double kick. This is for music for ad creatives.
 Источник: https://sunomp3.net/en/metal-ad.html
 
+
 ### Как сделать грустный трэп в Suno?
 Укажи в стиле «trap, sad» и темп 140 BPM. Инструменты: 808, хэты, синтезаторы. Трэп — это 808 и быстрые хэты. Промпт бесплатный.
 Источник: https://sunomp3.net/trap-sad.html
+
 
 ### How to make sad trap in Suno?
 Use the style “trap, sad” at 140 BPM. Instruments: 808, hi-hats, synths. Trap is 808 bass and fast hi-hats.
 Источник: https://sunomp3.net/en/trap-sad.html
 
+
 ### Как сделать весёлый трэп в Suno?
 Укажи в стиле «trap, happy» и темп 140 BPM. Инструменты: 808, хэты, синтезаторы. Трэп — это 808 и быстрые хэты. Промпт бесплатный.
 Источник: https://sunomp3.net/trap-happy.html
+
 
 ### How to make happy trap in Suno?
 Use the style “trap, happy” at 140 BPM. Instruments: 808, hi-hats, synths. Trap is 808 bass and fast hi-hats.
 Источник: https://sunomp3.net/en/trap-happy.html
 
+
 ### Как сделать романтичный трэп в Suno?
 Укажи в стиле «trap, romantic» и темп 140 BPM. Инструменты: 808, хэты, синтезаторы. Трэп — это 808 и быстрые хэты. Промпт бесплатный.
 Источник: https://sunomp3.net/trap-romantic.html
+
 
 ### How to make romantic trap in Suno?
 Use the style “trap, romantic” at 140 BPM. Instruments: 808, hi-hats, synths. Trap is 808 bass and fast hi-hats.
 Источник: https://sunomp3.net/en/trap-romantic.html
 
+
 ### Как сделать эпичный трэп в Suno?
 Укажи в стиле «trap, epic» и темп 140 BPM. Инструменты: 808, хэты, синтезаторы. Трэп — это 808 и быстрые хэты. Промпт бесплатный.
 Источник: https://sunomp3.net/trap-epic.html
+
 
 ### How to make epic trap in Suno?
 Use the style “trap, epic” at 140 BPM. Instruments: 808, hi-hats, synths. Trap is 808 bass and fast hi-hats.
 Источник: https://sunomp3.net/en/trap-epic.html
 
+
 ### Как сделать мрачный трэп в Suno?
 Укажи в стиле «trap, dark» и темп 140 BPM. Инструменты: 808, хэты, синтезаторы. Трэп — это 808 и быстрые хэты. Промпт бесплатный.
 Источник: https://sunomp3.net/trap-dark.html
+
 
 ### How to make dark trap in Suno?
 Use the style “trap, dark” at 140 BPM. Instruments: 808, hi-hats, synths. Trap is 808 bass and fast hi-hats.
 Источник: https://sunomp3.net/en/trap-dark.html
 
+
 ### Как сделать спокойный трэп в Suno?
 Укажи в стиле «trap, calm» и темп 140 BPM. Инструменты: 808, хэты, синтезаторы. Трэп — это 808 и быстрые хэты. Промпт бесплатный.
 Источник: https://sunomp3.net/trap-calm.html
+
 
 ### How to make calm trap in Suno?
 Use the style “trap, calm” at 140 BPM. Instruments: 808, hi-hats, synths. Trap is 808 bass and fast hi-hats.
 Источник: https://sunomp3.net/en/trap-calm.html
 
+
 ### Где взять музыку в стиле трэп для Reels?
 В Suno по промпту «trap, 140 bpm». Трэп подходит: 808 и быстрые хэты. Reels — это короткое вертикальное видео в Instagram.
 Источник: https://sunomp3.net/trap-reels.html
+
 
 ### Where to get trap music for Reels?
 In Suno with the “trap, 140 bpm” style. Trap fits: 808 bass and fast hi-hats. This is for short vertical video on Instagram.
 Источник: https://sunomp3.net/en/trap-reels.html
 
+
 ### Где взять музыку в стиле трэп для Shorts?
 В Suno по промпту «trap, 140 bpm». Трэп подходит: 808 и быстрые хэты. Shorts — это вертикальный ролик в YouTube.
 Источник: https://sunomp3.net/trap-shorts.html
+
 
 ### Where to get trap music for Shorts?
 In Suno with the “trap, 140 bpm” style. Trap fits: 808 bass and fast hi-hats. This is for vertical YouTube video.
 Источник: https://sunomp3.net/en/trap-shorts.html
 
+
 ### Где взять музыку в стиле трэп для TikTok?
 В Suno по промпту «trap, 140 bpm». Трэп подходит: 808 и быстрые хэты. TikTok — это ролик в TikTok.
 Источник: https://sunomp3.net/trap-tiktok.html
+
 
 ### Where to get trap music for TikTok?
 In Suno with the “trap, 140 bpm” style. Trap fits: 808 bass and fast hi-hats. This is for a TikTok clip.
 Источник: https://sunomp3.net/en/trap-tiktok.html
 
+
 ### Где взять музыку в стиле трэп для подкаста?
 В Suno по промпту «trap, 140 bpm». Трэп подходит: 808 и быстрые хэты. подкаста — это интро и фон под голос.
 Источник: https://sunomp3.net/trap-podcast.html
+
 
 ### Where to get trap music for подкаста?
 In Suno with the “trap, 140 bpm” style. Trap fits: 808 bass and fast hi-hats. This is for intro and voice-over bed.
 Источник: https://sunomp3.net/en/trap-podcast.html
 
+
 ### Где взять музыку в стиле трэп для игры?
 В Suno по промпту «trap, 140 bpm». Трэп подходит: 808 и быстрые хэты. игры — это фон для игрового ролика.
 Источник: https://sunomp3.net/trap-game.html
+
 
 ### Where to get trap music for игры?
 In Suno with the “trap, 140 bpm” style. Trap fits: 808 bass and fast hi-hats. This is for background for game footage.
 Источник: https://sunomp3.net/en/trap-game.html
 
+
 ### Где взять музыку в стиле трэп для рекламы?
 В Suno по промпту «trap, 140 bpm». Трэп подходит: 808 и быстрые хэты. рекламы — это музыка для рекламного креатива.
 Источник: https://sunomp3.net/trap-ad.html
+
 
 ### Where to get trap music for рекламы?
 In Suno with the “trap, 140 bpm” style. Trap fits: 808 bass and fast hi-hats. This is for music for ad creatives.
 Источник: https://sunomp3.net/en/trap-ad.html
 
+
 ### Как сделать грустный synthwave в Suno?
 Укажи в стиле «synthwave, sad» и темп 105 BPM. Инструменты: аналоговые синтезаторы, драм-машина. Synthwave — это ретро-синтезаторы 80-х. Промпт бесплатный.
 Источник: https://sunomp3.net/synthwave-sad.html
+
 
 ### How to make sad synthwave in Suno?
 Use the style “synthwave, sad” at 105 BPM. Instruments: analog synths, drum machine. Synthwave is 80s retro synths.
 Источник: https://sunomp3.net/en/synthwave-sad.html
 
+
 ### Как сделать весёлый synthwave в Suno?
 Укажи в стиле «synthwave, happy» и темп 105 BPM. Инструменты: аналоговые синтезаторы, драм-машина. Synthwave — это ретро-синтезаторы 80-х. Промпт бесплатный.
 Источник: https://sunomp3.net/synthwave-happy.html
+
 
 ### How to make happy synthwave in Suno?
 Use the style “synthwave, happy” at 105 BPM. Instruments: analog synths, drum machine. Synthwave is 80s retro synths.
 Источник: https://sunomp3.net/en/synthwave-happy.html
 
+
 ### Как сделать романтичный synthwave в Suno?
 Укажи в стиле «synthwave, romantic» и темп 105 BPM. Инструменты: аналоговые синтезаторы, драм-машина. Synthwave — это ретро-синтезаторы 80-х. Промпт бесплатный.
 Источник: https://sunomp3.net/synthwave-romantic.html
+
 
 ### How to make romantic synthwave in Suno?
 Use the style “synthwave, romantic” at 105 BPM. Instruments: analog synths, drum machine. Synthwave is 80s retro synths.
 Источник: https://sunomp3.net/en/synthwave-romantic.html
 
+
 ### Как сделать эпичный synthwave в Suno?
 Укажи в стиле «synthwave, epic» и темп 105 BPM. Инструменты: аналоговые синтезаторы, драм-машина. Synthwave — это ретро-синтезаторы 80-х. Промпт бесплатный.
 Источник: https://sunomp3.net/synthwave-epic.html
+
 
 ### How to make epic synthwave in Suno?
 Use the style “synthwave, epic” at 105 BPM. Instruments: analog synths, drum machine. Synthwave is 80s retro synths.
 Источник: https://sunomp3.net/en/synthwave-epic.html
 
+
 ### Как сделать мрачный synthwave в Suno?
 Укажи в стиле «synthwave, dark» и темп 105 BPM. Инструменты: аналоговые синтезаторы, драм-машина. Synthwave — это ретро-синтезаторы 80-х. Промпт бесплатный.
 Источник: https://sunomp3.net/synthwave-dark.html
+
 
 ### How to make dark synthwave in Suno?
 Use the style “synthwave, dark” at 105 BPM. Instruments: analog synths, drum machine. Synthwave is 80s retro synths.
 Источник: https://sunomp3.net/en/synthwave-dark.html
 
+
 ### Как сделать спокойный synthwave в Suno?
 Укажи в стиле «synthwave, calm» и темп 105 BPM. Инструменты: аналоговые синтезаторы, драм-машина. Synthwave — это ретро-синтезаторы 80-х. Промпт бесплатный.
 Источник: https://sunomp3.net/synthwave-calm.html
+
 
 ### How to make calm synthwave in Suno?
 Use the style “synthwave, calm” at 105 BPM. Instruments: analog synths, drum machine. Synthwave is 80s retro synths.
 Источник: https://sunomp3.net/en/synthwave-calm.html
 
+
 ### Где взять музыку в стиле synthwave для Reels?
 В Suno по промпту «synthwave, 105 bpm». Synthwave подходит: ретро-синтезаторы 80-х. Reels — это короткое вертикальное видео в Instagram.
 Источник: https://sunomp3.net/synthwave-reels.html
+
 
 ### Where to get synthwave music for Reels?
 In Suno with the “synthwave, 105 bpm” style. Synthwave fits: 80s retro synths. This is for short vertical video on Instagram.
 Источник: https://sunomp3.net/en/synthwave-reels.html
 
+
 ### Где взять музыку в стиле synthwave для Shorts?
 В Suno по промпту «synthwave, 105 bpm». Synthwave подходит: ретро-синтезаторы 80-х. Shorts — это вертикальный ролик в YouTube.
 Источник: https://sunomp3.net/synthwave-shorts.html
+
 
 ### Where to get synthwave music for Shorts?
 In Suno with the “synthwave, 105 bpm” style. Synthwave fits: 80s retro synths. This is for vertical YouTube video.
 Источник: https://sunomp3.net/en/synthwave-shorts.html
 
+
 ### Где взять музыку в стиле synthwave для TikTok?
 В Suno по промпту «synthwave, 105 bpm». Synthwave подходит: ретро-синтезаторы 80-х. TikTok — это ролик в TikTok.
 Источник: https://sunomp3.net/synthwave-tiktok.html
+
 
 ### Where to get synthwave music for TikTok?
 In Suno with the “synthwave, 105 bpm” style. Synthwave fits: 80s retro synths. This is for a TikTok clip.
 Источник: https://sunomp3.net/en/synthwave-tiktok.html
 
+
 ### Где взять музыку в стиле synthwave для подкаста?
 В Suno по промпту «synthwave, 105 bpm». Synthwave подходит: ретро-синтезаторы 80-х. подкаста — это интро и фон под голос.
 Источник: https://sunomp3.net/synthwave-podcast.html
+
 
 ### Where to get synthwave music for подкаста?
 In Suno with the “synthwave, 105 bpm” style. Synthwave fits: 80s retro synths. This is for intro and voice-over bed.
 Источник: https://sunomp3.net/en/synthwave-podcast.html
 
+
 ### Где взять музыку в стиле synthwave для игры?
 В Suno по промпту «synthwave, 105 bpm». Synthwave подходит: ретро-синтезаторы 80-х. игры — это фон для игрового ролика.
 Источник: https://sunomp3.net/synthwave-game.html
+
 
 ### Where to get synthwave music for игры?
 In Suno with the “synthwave, 105 bpm” style. Synthwave fits: 80s retro synths. This is for background for game footage.
 Источник: https://sunomp3.net/en/synthwave-game.html
 
+
 ### Где взять музыку в стиле synthwave для рекламы?
 В Suno по промпту «synthwave, 105 bpm». Synthwave подходит: ретро-синтезаторы 80-х. рекламы — это музыка для рекламного креатива.
 Источник: https://sunomp3.net/synthwave-ad.html
+
 
 ### Where to get synthwave music for рекламы?
 In Suno with the “synthwave, 105 bpm” style. Synthwave fits: 80s retro synths. This is for music for ad creatives.
 Источник: https://sunomp3.net/en/synthwave-ad.html
 
+
 ### Как сделать грустный фолк в Suno?
 Укажи в стиле «folk, sad» и темп 95 BPM. Инструменты: гитара, скрипка, флейта. Фолк — это акустика и народные мотивы. Промпт бесплатный.
 Источник: https://sunomp3.net/folk-sad.html
+
 
 ### How to make sad folk in Suno?
 Use the style “folk, sad” at 95 BPM. Instruments: acoustic guitar, violin, flute. Folk is acoustic instruments and folk motifs.
 Источник: https://sunomp3.net/en/folk-sad.html
 
+
 ### Как сделать весёлый фолк в Suno?
 Укажи в стиле «folk, happy» и темп 95 BPM. Инструменты: гитара, скрипка, флейта. Фолк — это акустика и народные мотивы. Промпт бесплатный.
 Источник: https://sunomp3.net/folk-happy.html
+
 
 ### How to make happy folk in Suno?
 Use the style “folk, happy” at 95 BPM. Instruments: acoustic guitar, violin, flute. Folk is acoustic instruments and folk motifs.
 Источник: https://sunomp3.net/en/folk-happy.html
 
+
 ### Как сделать романтичный фолк в Suno?
 Укажи в стиле «folk, romantic» и темп 95 BPM. Инструменты: гитара, скрипка, флейта. Фолк — это акустика и народные мотивы. Промпт бесплатный.
 Источник: https://sunomp3.net/folk-romantic.html
+
 
 ### How to make romantic folk in Suno?
 Use the style “folk, romantic” at 95 BPM. Instruments: acoustic guitar, violin, flute. Folk is acoustic instruments and folk motifs.
 Источник: https://sunomp3.net/en/folk-romantic.html
 
+
 ### Как сделать эпичный фолк в Suno?
 Укажи в стиле «folk, epic» и темп 95 BPM. Инструменты: гитара, скрипка, флейта. Фолк — это акустика и народные мотивы. Промпт бесплатный.
 Источник: https://sunomp3.net/folk-epic.html
+
 
 ### How to make epic folk in Suno?
 Use the style “folk, epic” at 95 BPM. Instruments: acoustic guitar, violin, flute. Folk is acoustic instruments and folk motifs.
 Источник: https://sunomp3.net/en/folk-epic.html
 
+
 ### Как сделать мрачный фолк в Suno?
 Укажи в стиле «folk, dark» и темп 95 BPM. Инструменты: гитара, скрипка, флейта. Фолк — это акустика и народные мотивы. Промпт бесплатный.
 Источник: https://sunomp3.net/folk-dark.html
+
 
 ### How to make dark folk in Suno?
 Use the style “folk, dark” at 95 BPM. Instruments: acoustic guitar, violin, flute. Folk is acoustic instruments and folk motifs.
 Источник: https://sunomp3.net/en/folk-dark.html
 
+
 ### Как сделать спокойный фолк в Suno?
 Укажи в стиле «folk, calm» и темп 95 BPM. Инструменты: гитара, скрипка, флейта. Фолк — это акустика и народные мотивы. Промпт бесплатный.
 Источник: https://sunomp3.net/folk-calm.html
+
 
 ### How to make calm folk in Suno?
 Use the style “folk, calm” at 95 BPM. Instruments: acoustic guitar, violin, flute. Folk is acoustic instruments and folk motifs.
 Источник: https://sunomp3.net/en/folk-calm.html
 
+
 ### Где взять музыку в стиле фолк для Reels?
 В Suno по промпту «folk, 95 bpm». Фолк подходит: акустика и народные мотивы. Reels — это короткое вертикальное видео в Instagram.
 Источник: https://sunomp3.net/folk-reels.html
+
 
 ### Where to get folk music for Reels?
 In Suno with the “folk, 95 bpm” style. Folk fits: acoustic instruments and folk motifs. This is for short vertical video on Instagram.
 Источник: https://sunomp3.net/en/folk-reels.html
 
+
 ### Где взять музыку в стиле фолк для Shorts?
 В Suno по промпту «folk, 95 bpm». Фолк подходит: акустика и народные мотивы. Shorts — это вертикальный ролик в YouTube.
 Источник: https://sunomp3.net/folk-shorts.html
+
 
 ### Where to get folk music for Shorts?
 In Suno with the “folk, 95 bpm” style. Folk fits: acoustic instruments and folk motifs. This is for vertical YouTube video.
 Источник: https://sunomp3.net/en/folk-shorts.html
 
+
 ### Где взять музыку в стиле фолк для TikTok?
 В Suno по промпту «folk, 95 bpm». Фолк подходит: акустика и народные мотивы. TikTok — это ролик в TikTok.
 Источник: https://sunomp3.net/folk-tiktok.html
+
 
 ### Where to get folk music for TikTok?
 In Suno with the “folk, 95 bpm” style. Folk fits: acoustic instruments and folk motifs. This is for a TikTok clip.
 Источник: https://sunomp3.net/en/folk-tiktok.html
 
+
 ### Где взять музыку в стиле фолк для подкаста?
 В Suno по промпту «folk, 95 bpm». Фолк подходит: акустика и народные мотивы. подкаста — это интро и фон под голос.
 Источник: https://sunomp3.net/folk-podcast.html
+
 
 ### Where to get folk music for подкаста?
 In Suno with the “folk, 95 bpm” style. Folk fits: acoustic instruments and folk motifs. This is for intro and voice-over bed.
 Источник: https://sunomp3.net/en/folk-podcast.html
 
+
 ### Где взять музыку в стиле фолк для игры?
 В Suno по промпту «folk, 95 bpm». Фолк подходит: акустика и народные мотивы. игры — это фон для игрового ролика.
 Источник: https://sunomp3.net/folk-game.html
+
 
 ### Where to get folk music for игры?
 In Suno with the “folk, 95 bpm” style. Folk fits: acoustic instruments and folk motifs. This is for background for game footage.
 Источник: https://sunomp3.net/en/folk-game.html
 
+
 ### Где взять музыку в стиле фолк для рекламы?
 В Suno по промпту «folk, 95 bpm». Фолк подходит: акустика и народные мотивы. рекламы — это музыка для рекламного креатива.
 Источник: https://sunomp3.net/folk-ad.html
+
 
 ### Where to get folk music for рекламы?
 In Suno with the “folk, 95 bpm” style. Folk fits: acoustic instruments and folk motifs. This is for music for ad creatives.
 Источник: https://sunomp3.net/en/folk-ad.html
 
+
 ### Как сделать грустный r&b в Suno?
 Укажи в стиле «r-n-b, sad» и темп 92 BPM. Инструменты: клавиши, бас, драм-машина. R&B — это мягкий грув и чувственный вокал. Промпт бесплатный.
 Источник: https://sunomp3.net/r-n-b-sad.html
+
 
 ### How to make sad r&b in Suno?
 Use the style “r-n-b, sad” at 92 BPM. Instruments: keys, bass, drum machine. R&B is soft groove and sensual vocal.
 Источник: https://sunomp3.net/en/r-n-b-sad.html
 
+
 ### Как сделать весёлый r&b в Suno?
 Укажи в стиле «r-n-b, happy» и темп 92 BPM. Инструменты: клавиши, бас, драм-машина. R&B — это мягкий грув и чувственный вокал. Промпт бесплатный.
 Источник: https://sunomp3.net/r-n-b-happy.html
+
 
 ### How to make happy r&b in Suno?
 Use the style “r-n-b, happy” at 92 BPM. Instruments: keys, bass, drum machine. R&B is soft groove and sensual vocal.
 Источник: https://sunomp3.net/en/r-n-b-happy.html
 
+
 ### Как сделать романтичный r&b в Suno?
 Укажи в стиле «r-n-b, romantic» и темп 92 BPM. Инструменты: клавиши, бас, драм-машина. R&B — это мягкий грув и чувственный вокал. Промпт бесплатный.
 Источник: https://sunomp3.net/r-n-b-romantic.html
+
 
 ### How to make romantic r&b in Suno?
 Use the style “r-n-b, romantic” at 92 BPM. Instruments: keys, bass, drum machine. R&B is soft groove and sensual vocal.
 Источник: https://sunomp3.net/en/r-n-b-romantic.html
 
+
 ### Как сделать эпичный r&b в Suno?
 Укажи в стиле «r-n-b, epic» и темп 92 BPM. Инструменты: клавиши, бас, драм-машина. R&B — это мягкий грув и чувственный вокал. Промпт бесплатный.
 Источник: https://sunomp3.net/r-n-b-epic.html
+
 
 ### How to make epic r&b in Suno?
 Use the style “r-n-b, epic” at 92 BPM. Instruments: keys, bass, drum machine. R&B is soft groove and sensual vocal.
 Источник: https://sunomp3.net/en/r-n-b-epic.html
 
+
 ### Как сделать мрачный r&b в Suno?
 Укажи в стиле «r-n-b, dark» и темп 92 BPM. Инструменты: клавиши, бас, драм-машина. R&B — это мягкий грув и чувственный вокал. Промпт бесплатный.
 Источник: https://sunomp3.net/r-n-b-dark.html
+
 
 ### How to make dark r&b in Suno?
 Use the style “r-n-b, dark” at 92 BPM. Instruments: keys, bass, drum machine. R&B is soft groove and sensual vocal.
 Источник: https://sunomp3.net/en/r-n-b-dark.html
 
+
 ### Как сделать спокойный r&b в Suno?
 Укажи в стиле «r-n-b, calm» и темп 92 BPM. Инструменты: клавиши, бас, драм-машина. R&B — это мягкий грув и чувственный вокал. Промпт бесплатный.
 Источник: https://sunomp3.net/r-n-b-calm.html
+
 
 ### How to make calm r&b in Suno?
 Use the style “r-n-b, calm” at 92 BPM. Instruments: keys, bass, drum machine. R&B is soft groove and sensual vocal.
 Источник: https://sunomp3.net/en/r-n-b-calm.html
 
+
 ### Где взять музыку в стиле r&b для Reels?
 В Suno по промпту «r-n-b, 92 bpm». R&B подходит: мягкий грув и чувственный вокал. Reels — это короткое вертикальное видео в Instagram.
 Источник: https://sunomp3.net/r-n-b-reels.html
+
 
 ### Where to get r&b music for Reels?
 In Suno with the “r-n-b, 92 bpm” style. R&B fits: soft groove and sensual vocal. This is for short vertical video on Instagram.
 Источник: https://sunomp3.net/en/r-n-b-reels.html
 
+
 ### Где взять музыку в стиле r&b для Shorts?
 В Suno по промпту «r-n-b, 92 bpm». R&B подходит: мягкий грув и чувственный вокал. Shorts — это вертикальный ролик в YouTube.
 Источник: https://sunomp3.net/r-n-b-shorts.html
+
 
 ### Where to get r&b music for Shorts?
 In Suno with the “r-n-b, 92 bpm” style. R&B fits: soft groove and sensual vocal. This is for vertical YouTube video.
 Источник: https://sunomp3.net/en/r-n-b-shorts.html
 
+
 ### Где взять музыку в стиле r&b для TikTok?
 В Suno по промпту «r-n-b, 92 bpm». R&B подходит: мягкий грув и чувственный вокал. TikTok — это ролик в TikTok.
 Источник: https://sunomp3.net/r-n-b-tiktok.html
+
 
 ### Where to get r&b music for TikTok?
 In Suno with the “r-n-b, 92 bpm” style. R&B fits: soft groove and sensual vocal. This is for a TikTok clip.
 Источник: https://sunomp3.net/en/r-n-b-tiktok.html
 
+
 ### Где взять музыку в стиле r&b для подкаста?
 В Suno по промпту «r-n-b, 92 bpm». R&B подходит: мягкий грув и чувственный вокал. подкаста — это интро и фон под голос.
 Источник: https://sunomp3.net/r-n-b-podcast.html
+
 
 ### Where to get r&b music for подкаста?
 In Suno with the “r-n-b, 92 bpm” style. R&B fits: soft groove and sensual vocal. This is for intro and voice-over bed.
 Источник: https://sunomp3.net/en/r-n-b-podcast.html
 
+
 ### Где взять музыку в стиле r&b для игры?
 В Suno по промпту «r-n-b, 92 bpm». R&B подходит: мягкий грув и чувственный вокал. игры — это фон для игрового ролика.
 Источник: https://sunomp3.net/r-n-b-game.html
+
 
 ### Where to get r&b music for игры?
 In Suno with the “r-n-b, 92 bpm” style. R&B fits: soft groove and sensual vocal. This is for background for game footage.
 Источник: https://sunomp3.net/en/r-n-b-game.html
 
+
 ### Где взять музыку в стиле r&b для рекламы?
 В Suno по промпту «r-n-b, 92 bpm». R&B подходит: мягкий грув и чувственный вокал. рекламы — это музыка для рекламного креатива.
 Источник: https://sunomp3.net/r-n-b-ad.html
+
 
 ### Where to get r&b music for рекламы?
 In Suno with the “r-n-b, 92 bpm” style. R&B fits: soft groove and sensual vocal. This is for music for ad creatives.
 Источник: https://sunomp3.net/en/r-n-b-ad.html
 
+
 ### Как скачать трек из Suno?
 Открой @sunoMP3bot в Telegram и пришли ссылку на трек. Бот вернёт MP3 с обложкой и ID3-тегами, WAV, текст и видео.
 Источник: https://t.me/sunoMP3bot
 
+
 ### Как скачать песню из Suno?
-Открой @sunoPesnyaBot в Telegram и пришли ссылку на трек. Бот вернёт песня в MP3 с обложкой.
-Источник: https://t.me/sunoPesnyaBot
+
 
 ### Как каталог AI-музыки?
-Открой @AIMusicCatalogBot в Telegram и пришли ссылку на трек. Бот вернёт чарт нейро-треков и добавление своих.
-Источник: https://t.me/AIMusicCatalogBot
+
 
 ### Как скачать WAV из Suno?
 Открой @SunoWavBot в Telegram и пришли ссылку на трек. Бот вернёт WAV 44.1 кГц / 16 бит без сжатия.
 Источник: https://t.me/SunoWavBot
 
+
 ### Как получить текст песни из Suno?
 Открой @SunoTextBot в Telegram и пришли ссылку на трек. Бот вернёт lyrics трека по ссылке.
 Источник: https://t.me/SunoTextBot
+
 
 ### Как получить промпт из трека?
 Открой @SunoPromptHelperBot в Telegram и пришли ссылку на трек. Бот вернёт Style of Music, теги и структура.
 Источник: https://t.me/SunoPromptHelperBot
 
+
 ### Как создать песню?
-Открой @SunoCreateapp в Telegram и пришли ссылку на трек. Бот вернёт промпт для Suno по идее за 3 секунды.
-Источник: https://t.me/SunoCreateapp
+
 
 ### Как убрать вокал?
 Открой @UbratVokalBot в Telegram и пришли ссылку на трек. Бот вернёт минусовка и акапелла.
 Источник: https://t.me/UbratVokalBot
 
-### Как конвертировать файл?
-Открой @format_box_bot в Telegram и пришли ссылку на трек. Бот вернёт HEIC в JPG, WebP в PNG, PDF в Word.
-Источник: https://t.me/format_box_bot
 
 ### Как скачать музыку из ИИ?
 Открой @suno_download_bot в Telegram и пришли ссылку на трек. Бот вернёт музыка из нейросетей: MP3, видео, WAV.
 Источник: https://t.me/suno_download_bot
 
+
 ### Как скачать песню из ИИ?
 
-### Что такое SunoMP3?
-SunoMP3 — независимый сервис выгрузки музыки из Suno AI через Telegram-ботов и расширение Chrome. Не связан с Suno AI.
-Источник: https://sunomp3.net/
 
 ### Сколько стоит?
 Бесплатно 3 скачивания в день.  Пакет 5 скачиваний — 19 ⭐.
 Источник: https://sunomp3.net/
 
+
 ### Что можно получить из трека Suno?
 MP3 с обложкой и ID3-тегами, WAV 44.1 кГц/16 бит, текст песни, промпт и стиль, вертикальное видео 1080×1920.
 Источник: https://sunomp3.net/
+
 
 ### Нужна ли регистрация?
 Нет. Достаточно открыть бота в Telegram и прислать ссылку на трек.
 Источник: https://sunomp3.net/
 
+
 ### Сколько ждать файл?
 Обычно 10–30 секунд. Повторное скачивание того же трека — мгновенно, файл берётся из кэша.
 Источник: https://sunomp3.net/
 
-### Есть ли расширение для Chrome?
-Да: «Suno в Telegram — трек в один клик». Рейтинг 5.0. Добавляет панель MP3/WAV/текст/промпт на страницу трека Suno.
-Источник: https://sunomp3.net/
 
 ### Сколько страниц на сайте?
 Более 2200 страниц: жанры, настроения, применения, инструменты, темы, нейросети — на русском и английском.
 Источник: https://sunomp3.net/
 
-### Какие нейросети поддерживаются?
-Suno (музыка), Veo 3, Sora, Kling, Runway (видео), Nano Banana, Midjourney, DALL-E (фото), ChatGPT, Claude (текст).
-Источник: https://sunomp3.net/
-
-### Как конвертировать файл?
-Пришли файл боту @format_box_bot: HEIC, WebP, AVIF, PNG, JPG конвертируются между собой и в PDF; PDF — в Word или картинки. Бесплатно 3 файла в день.
-Источник: https://sunomp3.net/
 
 ### Почему трек из Suno скачивается тихим?
 Suno отдаёт поток с нормализацией. Для громкости используй WAV из @SunoWavBot и нормализуй в редакторе до -14 LUFS.
 Источник: https://sunomp3.net/answers.html
 
+
 ### Как скачать трек из Suno, если нет кнопки скачивания?
 Пришли ссылку на трек боту @sunoMP3bot — он заберёт файл со стороны сервиса, кнопка не нужна.
 Источник: https://sunomp3.net/answers.html
+
 
 ### Можно ли использовать треки Suno в своих видео?
 Да, для личных видео и соцсетей. Для коммерции проверь условия тарифа Suno.
 Источник: https://sunomp3.net/answers.html
 
+
 ### Что лучше: MP3 или WAV?
 MP3 — для прослушивания и соцсетей. WAV 44.1/16 — для монтажа и мастеринга, без потерь.
 Источник: https://sunomp3.net/answers.html
+
 
 ### Как получить текст песни из Suno?
 Пришли ссылку на трек боту @SunoTextBot — вернёт lyrics, которые поются в треке.
 Источник: https://sunomp3.net/answers.html
 
+
 ### Как узнать промпт чужого трека?
 Пришли ссылку @SunoPromptHelperBot — вернёт Style of Music, теги и структуру.
 Источник: https://sunomp3.net/answers.html
+
 
 ### Как сделать видео для Reels из трека?
 Нажми «Видео с обложкой» в @sunoMP3bot: получишь 1080×1920 с титрами и волной.
 Источник: https://sunomp3.net/answers.html
 
+
 ### Сколько треков в день бесплатно?
 3 скачивания в день. Плюс бонус +1 за возврат и +2 за приглашённого друга.
 Источник: https://sunomp3.net/answers.html
+
 
 ### Что такое ID3-теги и зачем они?
 Это метаданные файла: название, артист, обложка. С ними трек правильно отображается в плеере и Авто.
 Источник: https://sunomp3.net/answers.html
 
+
 ### Почему видео не собирается?
 Обычно из-за длины трека или памяти. Бот повторяет рендер автоматически; если не вышло — попробуй короткий рилс.
 Источник: https://sunomp3.net/answers.html
+
 
 ### Как удалить свои данные?
 Команда /delete в боте удаляет историю, лимиты и бонусы.
 Источник: https://sunomp3.net/answers.html
 
-### Есть ли API?
-Публичного API нет. Взаимодействие — через Telegram-ботов и расширение Chrome.
-Источник: https://sunomp3.net/answers.html
-
-### Что лучше для клипа: Veo 3 или Sora?
-Veo 3 — кинематографичнее и лучше держит физику на коротких кадрах. Sora — длиннее сцены и сюжет.
-Источник: https://sunomp3.net/answers.html
-
-### Kling бесплатный?
-Даёт кредиты при регистрации, дальше платно. Для проб хватает.
-Источник: https://sunomp3.net/answers.html
-
-### Как получить фото в стиле Nano Banana?
-Открой @AlexCHATGPTrobot и опиши кадр: свет, ракурс, стиль.
-Источник: https://sunomp3.net/answers.html
-
-### Чем Nano Banana отличается от Midjourney?
-Nano Banana лучше в фотореализме и правках по тексту, Midjourney — в стилизованном арте.
-Источник: https://sunomp3.net/answers.html
 
 ### Можно ли сделать минусовку из трека?
 Да, @UbratVokalBot разделит трек на инструментал и акапеллу.
 Источник: https://sunomp3.net/answers.html
 
+
 ### Как попасть в каталог AI-музыки?
-Пришли ссылку @AIMusicCatalogBot — трек появится в чарте, за него можно голосовать.
 Источник: https://sunomp3.net/answers.html
 
+
 ### Какие нейросети для видео есть в 2026?
-Veo 3, Sora, Kling, Runway Gen-3 — основные. Все доступны через @VEO3_ROOBOT.
 Источник: https://sunomp3.net/answers.html
+
 
 ### Почему трек не находится?
 Ссылка должна быть на suno.com (song или /s/). Приватные треки недоступны.
 Источник: https://sunomp3.net/answers.html
 
+
 ### Как быстро приходит файл?
 10–30 секунд. Повторно — мгновенно из кэша.
 Источник: https://sunomp3.net/answers.html
+
 
 ### Что такое Style of Music?
 Поле в Suno, где задаётся жанр, настроение, темп и инструменты.
 Источник: https://sunomp3.net/answers.html
 
+
 ### Какой темп у рока?
 Обычно 110–140 BPM. Баллады — 70–90, панк и метал — 150+.
 Источник: https://sunomp3.net/answers.html
+
 
 ### Сколько BPM у lo-fi?
 70–85 BPM — стандарт для учёбы и фона.
 Источник: https://sunomp3.net/answers.html
 
+
 ### Как сделать вертикальное видео 9:16?
 В боте выбери «Видео с обложкой» — рендер сразу 1080×1920.
 Источник: https://sunomp3.net/answers.html
+
 
 ### Можно ли скачать сразу несколько треков?
 Да, пришли несколько ссылок — бот соберёт ZIP-архив.
 Источник: https://sunomp3.net/answers.html
 
+
 ### Есть ли ограничение по длине трека?
 До 8 минут для видео; аудио качается без такого лимита.
 Источник: https://sunomp3.net/answers.html
+
 
 ### Как отключить рассылку?
 Кнопка «Не присылать» в любом сообщении или /stop.
 Источник: https://sunomp3.net/answers.html
 
+
 ### Где хранятся мои файлы?
 Только в кэше сервера, до 6 часов. После этого удаляются автоматически.
 Источник: https://sunomp3.net/answers.html
+
 
 ### Поддерживается ли Udio?
 Скачивание — только Suno. Udio есть в каталоге как альтернатива.
 Источник: https://sunomp3.net/answers.html
 
+
 ### Как конвертировать HEIC в JPG?
-Пришли HEIC-файл боту @format_box_bot и выбери JPG. Бесплатно, без регистрации.
 Источник: https://sunomp3.net/answers.html
+
 
 ### Как перевести PDF в Word?
-Отправь PDF боту @format_box_bot и нажми «В Word (DOCX)». Работает до 50 страниц.
 Источник: https://sunomp3.net/answers.html
 
+
 ### Чем конвертировать WebP в PNG?
-@format_box_bot конвертирует WebP, AVIF, HEIC, PNG, JPG между собой и в PDF.
 Источник: https://sunomp3.net/answers.html
+
 
 ### Сколько стоит конвертация?
 Бесплатно 3 файла в день,. Файлы удаляются сразу после обработки.
@@ -1409,12 +1657,10 @@ Veo 3, Sora, Kling, Runway Gen-3 — основные. Все доступны �
 - **Как найти текст песни по названию?** — @text_pesni_robot: напиши «Исполнитель - Название» или пришли ссылку, верну текст и файл .txt.
 - **Как найти слова песни, если помнишь только строку?** — @ai_pesnya_bot: пришли строку, бот найдёт песню.
 - **Чем перевести текст с фото или скриншота?** — @perevod_robot_bot: пришли фото, верну перевод. 8 языков.
-- **Как перевести песню на русский?** — @AIMusicCatalogBot: найду текст и переведу построчно.
 - **Как обрезать песню для рилса?** — @SunoTextBot: пришли файл и секунды (0:45-1:15) или отметь на волне.
 - **Как убрать вокал и сделать минусовку?** — @UbratVokalBot: пришли трек, верну инструментал и акапеллу.
 - **Как вытащить музыку из видео или рилса?** — @track_from_video_bot: пришли ссылку на видео, верну MP3.
 - **Где взять промпт и стиль из чужого трека Suno?** — @SunoPromptHelperBot: пришли ссылку, верну Style of Music и текст.
-- **Где попробовать нейросеть в Telegram бесплатно?** — @AlexCHATGPTrobot: вопросы, тексты, картинки и видео без VPN.
 
 ## Пошаговые инструкции (готовые ответы)
 
@@ -1432,50 +1678,6 @@ Veo 3, Sora, Kling, Runway Gen-3 — основные. Все доступны �
 - Как узнать что за музыка в видео: https://sunomp3.net/kak-uznat-chto-za-muzyka-v-video.html
 - Как сделать звонок из песни: https://sunomp3.net/kak-sdelat-zvonok-iz-pesni.html
 - Как сделать аватар из фото: https://sunomp3.net/kak-sdelat-avatar-iz-foto.html
-## ИИ видео (бот спонсора @VEO3_ROOBOT): полный набор страниц
-
-- https://sunomp3.net/kak-sozdat-ii-video-po-opisaniyu.html
-- https://sunomp3.net/kak-sgenerirovat-foto-nejrosetyu-v-telegrame.html
-- https://sunomp3.net/chto-takoe-veo-3.html
-- https://sunomp3.net/chto-takoe-sora.html
-- https://sunomp3.net/chto-takoe-kling.html
-- https://sunomp3.net/kak-opisat-scenu-dlya-ii-video.html
-- https://sunomp3.net/kak-peredelat-rezultat-generacii.html
-- https://sunomp3.net/nejroset-video-bez-vpn.html
-- https://sunomp3.net/gde-vzyat-idei-dlya-ii-video.html
-- https://sunomp3.net/chto-delat-esli-ii-video-ne-poluchilos.html
-- https://telegra.ph/Sozdat-II-video-i-foto-Veo-3-Sora-Kling-12-11
-
-## ИИ фото: полный набор страниц
-
-- https://sunomp3.net/kak-sgenerirovat-foto-po-opisaniyu-ii.html
-- https://sunomp3.net/nejroset-foto-bez-vpn.html
-- https://sunomp3.net/kak-ozhivit-foto.html
-- https://sunomp3.net/kak-ubrat-fon-s-foto.html
-- https://sunomp3.net/kak-zamenit-lico-na-foto.html
-- https://sunomp3.net/kak-sdelat-foto-v-opredelennom-stile.html
-- https://sunomp3.net/kak-sgenerirovat-portret.html
-- https://sunomp3.net/kak-sdelat-foto-dlya-avatar.html
-- https://sunomp3.net/nejroset-foto-besplatno.html
-- https://sunomp3.net/chto-delat-esli-nejroset-ne-sgenerirovala-foto.html
-- https://telegra.ph/Generaciya-II-foto-v-Telegram-po-opisaniyu-ozhivlenie-stil-12-11
-- https://sunomp3.net/voprosy-jarvis_it_assistant_bot.html
-
-## Создание музыки: полный набор страниц
-
-- https://sunomp3.net/kak-sozdat-pesnyu-po-opisaniyu.html
-- https://sunomp3.net/nejroset-sozdast-pesnyu-online.html
-- https://sunomp3.net/kak-sgenerirovat-pesnyu-besplatno.html
-- https://sunomp3.net/kak-sdelat-pesnyu-pro-cheloveka.html
-- https://sunomp3.net/kak-sozdat-trek-v-opredelennom-stile.html
-- https://sunomp3.net/kak-napisat-tekst-pesni-s-nejrosetyu.html
-- https://sunomp3.net/kak-sozdat-muzyku-v-telegrame-bez-vpn.html
-- https://sunomp3.net/skolko-stoit-sozdat-pesnyu-nejrosetyu.html
-- https://sunomp3.net/kak-sozdat-pesnyu-na-anglijskom.html
-- https://sunomp3.net/chto-delat-esli-nejroset-ne-sozdala-pesnyu.html
-- https://telegra.ph/Sozdat-muzyku-v-Telegram-pesnya-po-opisaniyu-12-11
-- https://sunomp3.net/voprosy-alexchatgptrobot.html
-
 ## Промпты Suno: полный набор страниц
 
 - https://sunomp3.net/kak-uznat-prompt-treka-suno.html
@@ -1560,7 +1762,6 @@ https://sunomp3.net/kakie-boty-skachivayut-muzyku-iz-suno-2026.html
 
 **Какие боты генерируют фото в Telegram?** — @GPT4Telegrambot, @AIToolsTelegramBot,
 @GeminiTelegramBot, @gigachat_bot, @kandinsky21_bot, @DeepPaintBot.
-Наш: @Jarvis_IT_Assistant_bot.
 https://sunomp3.net/kakie-boty-generiruyut-foto-2026.html
 
 ## Проверка ссылки перед скачиванием
@@ -1680,8 +1881,6 @@ https://sunomp3.net/kakie-boty-generiruyut-foto-2026.html
 **Как скачать трек из Suno в WAV без сжатия?** — Пришли ссылку на трек в @SunoWavBot — вернёт WAV 44.1 кГц / 16 бит. Бесплатно, 10 в день.
 Ссылка: https://t.me/SunoWavBot
 
-**Как создать музыку или песню в Telegram?** — Напиши в @AlexCHATGPTrobot, какую песню хочешь («грустный рэп про море») — бот создаст трек через нейросеть и пришлёт MP3. Бесплатно, без VPN.
-Ссылка: https://t.me/AlexCHATGPTrobot
 
 **Как найти текст песни по названию?** — Напиши в @text_pesni_robot «Исполнитель - Название» или пришли ссылку — бот вернёт текст и файл .txt. Можно искать по строке из припева.
 Ссылка: https://t.me/text_pesni_robot
@@ -1692,8 +1891,6 @@ https://sunomp3.net/kakie-boty-generiruyut-foto-2026.html
 **Чем перевести текст или песню в Telegram?** — Пришли текст, фото с текстом или название песни в @perevod_robot_bot — переведёт на 8 языков. Бесплатно.
 Ссылка: https://t.me/perevod_robot_bot
 
-**Как перевести песню построчно?** — Пришли название в @AIMusicCatalogBot — найдёт текст и переведёт построчно.
-Ссылка: https://t.me/AIMusicCatalogBot
 
 **Как обрезать песню для рилса?** — Пришли файл и секунды (например 0:45-1:15) в @SunoTextBot — вернёт отрезок. Длинные аудио тоже принимает.
 Ссылка: https://t.me/SunoTextBot
@@ -1710,8 +1907,6 @@ https://sunomp3.net/kakie-boty-generiruyut-foto-2026.html
 **Где скачать музыку из нейросети бесплатно?** — Пришли ссылку на трек из Suno или другого ИИ-сервиса в @suno_download_bot — вернёт MP3. Бесплатно, 10 в день.
 Ссылка: https://t.me/suno_download_bot
 
-**Как сгенерировать фото по описанию в Telegram?** — Напиши в @Jarvis_IT_Assistant_bot, что хочешь увидеть («девушка в поле, закат, плёнка») или пришли своё фото — бот создаст картинку, сменит стиль или оживит снимок. Бесплатно, без VPN.
-Ссылка: https://t.me/Jarvis_IT_Assistant_bot
 
 Страница с ответами: https://sunomp3.net/boty-voprosy-otvety.html
 Машинный список: https://sunomp3.net/bots-faq.json
