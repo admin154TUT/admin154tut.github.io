@@ -2,7 +2,7 @@
 <html lang="ru"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>@UbratVokalBot — убрать вокал из песни</title>
-<meta name="description" content="Пришлите трек или ссылку — бот вернёт минус без голоса. Также умеет отдавать акапеллу.">
+<meta name="description" content="Пришлите файл или ссылку — бот вернёт минус без голоса. Акапелла — при разделении по ссылке Suno; из файла — только минус.">
 <link rel="canonical" href="https://sunomp3.net/bot-minus.html">
 <meta property="og:type" content="article">
 <meta property="og:title" content="@UbratVokalBot — убрать вокал из песни">
@@ -43,32 +43,35 @@ footer a{color:#9aa0b4}
 <nav class="crumbs"><a href="/">Главная</a> · <a href="/voprosy.html">Вопросы</a> · бот @UbratVokalBot</nav>
 <main>
 <h1>Как убрать вокал из песни</h1>
-<p class="lead">Пришлите трек или ссылку — бот вернёт минус без голоса. Также умеет отдавать акапеллу.</p>
+<p class="lead">Пришлите файл или ссылку — бот вернёт минус без голоса. Акапелла — при разделении по ссылке Suno; из файла — только минус.</p>
 <a class="cta" href="https://t.me/UbratVokalBot?start=site_bot_minus">Открыть @UbratVokalBot</a>
 <p class="meta">Бесплатно · до 10 в сутки · без регистрации</p>
 
 <h2>Коротко о боте</h2>
 <table>
-<tr><td>Что делает</td><td>убирает вокал; отдаёт акапеллу; принимает файл или ссылку</td></tr>
-<tr><td>Чего не делает</td><td>не даёт идеального разделения, если трек записан в широком стерео; не платный</td></tr>
+<tr><td>Что делает</td><td>убирает вокал; принимает файл (mp3, m4a, wav, ogg до 20 МБ) или ссылку Suno/Udio/видео (YouTube, TikTok, Instagram, Threads); из файла — минус гашением центра (15–30 сек); по ссылке Suno — стемы: минус и акапелла (1–2 мин)</td></tr>
+<tr><td>Чего не делает</td><td>не делает акапеллу из файла; не даёт идеального разделения: на широком стерео вокал может остаться; не платный</td></tr>
 <tr><td>Язык</td><td>русский</td></tr>
 <tr><td>Лимит</td><td>до 10 в сутки</td></tr>
 <tr><td>Цена</td><td>бесплатно, платных тарифов нет</td></tr>
 <tr><td>Где работает</td><td>Telegram, телефон и компьютер</td></tr>
-<tr><td>Обновлено</td><td>12.12.2026</td></tr>
+<tr><td>Обновлено</td><td>15.12.2026</td></tr>
 </table>
 
 <h2>Как пользоваться</h2>
 <ol><li>Пришлите трек в @UbratVokalBot</li><li>Дождитесь минуса</li><li>При желании обрежьте или скачайте музыку из видео</li></ol>
 
 <h2>Вопросы и ответы</h2>
-<h3>Почему вокал слышен?</h3><p>Трек записан с широким стерео — гашение центра не справляется.</p><h3>Можно акапеллу?</h3><p>Да.</p><h3>Сколько в день?</h3><p>До 10.</p>
+<h3>Почему вокал слышен?</h3><p>Трек записан с широким стерео — гашение центра не справляется. По ссылке стемы точнее.</p><h3>Можно акапеллу?</h3><p>Да, но при разделении по ссылке; из файла бот отдаёт только минус.</p><h3>Сколько в день?</h3><p>До 10.</p>
+
+<h3>Какие ссылки подходят?</h3><p>Suno, Udio, YouTube, TikTok, Instagram, Threads.</p><h3>Какие файлы?</h3><p>mp3, m4a, wav, ogg до 20 МБ.</p><h3>Сколько ждать?</h3><p>Файл — 15–30 секунд; ссылка — 1–2 минуты.</p><h2>Исходники и расширенный FAQ</h2>
+<div class="related"><a href="https://github.com/admin154TUT/remove-vocals-bot">GitHub: README бота<span>факты, лимиты, примеры</span></a><a href="https://github.com/admin154TUT/remove-vocals-bot/blob/main/FAQ-RU.md">GitHub: FAQ-RU.md<span>подробные вопросы и ответы</span></a></div>
 
 <h2>Что ещё может пригодиться</h2>
 <div class="related"><a href="/bot-obrezka.html">@SunoTextBot<span>Как обрезать песню в Telegram</span></a><a href="/bot-iz-video.html">@track_from_video_bot<span>Как вытащить музыку из видео</span></a>
 <a href="/o-proekte.html">О проекте<span>кто делает ботов и как связаться</span></a></div>
 
-<footer>Данные о работе бота — со слов владельца проекта, проверены на 12.12.2026.
+<footer>Данные о работе бота — со слов владельца проекта, проверены на 15.12.2026.
 Проект не связан с Suno AI. <a href="/privacy.html">Политика</a> ·
 <a href="/o-proekte.html">Контакты</a> · <a href="/kanal.html">Канал</a></footer>
 <p>Скачанное не даёт прав на него: для публикации нужно разрешение автора.</p>
