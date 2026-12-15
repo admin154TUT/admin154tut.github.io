@@ -319,7 +319,7 @@
 {"q": "Есть ли ограничение по длине трека?", "a": "До 8 минут для видео; аудио качается без такого лимита.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
 {"q": "Как отключить рассылку?", "a": "Кнопка «Не присылать» в любом сообщении или /stop.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
 {"q": "Где хранятся мои файлы?", "a": "Только в кэше сервера, до 6 часов. После этого удаляются автоматически.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
-{"q": "Поддерживается ли Udio?", "a": "Скачивание — только Suno. Udio есть в каталоге как альтернатива.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
+{"q": "Поддерживается ли Udio?", "a": "Да: ссылку на трек из Udio (udio.com/songs/…) можно отправить в @suno_download_bot — он вернёт MP3.", "url": "https://sunomp3.net/bot-download.html", "lang": "ru"}
 {"q": "Сколько стоит конвертация?", "a": "Бесплатно 3 файла в день,. Файлы удаляются сразу после обработки.", "url": "https://admin154tut.github.io/answers.html", "lang": "ru"}
 {"q": "Как скачать видео из TikTok без водяного знака?", "a": "Пришли публичную ссылку на видео в @tiktok_video_save_robot — бот вернёт MP4 без логотипа. Бесплатно, 20 видео в сутки. Закрытые профили и фото-посты не скачивает. Если ролик уже перезалит с водяным знаком, знак останется.", "url": "https://sunomp3.net/bot-tiktok.html", "lang": "ru"}
 {"q": "Как убрать водяной знак из видео TikTok?", "a": "В приложении TikTok при сохранении знак остаётся. Через @tiktok_video_save_robot приходит MP4 без логотипа; если ролик уже перезалит со знаком, знак останется.", "url": "https://sunomp3.net/kak-ubrat-vodyanoi-znak-iz-tik-toka.html", "lang": "ru"}
