@@ -9,13 +9,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://sunomp3.net/extension.html</loc>
-    <image:image>
-      <image:loc>https://sunomp3.net/promo-small-440x280.jpg</image:loc>
-      <image:title>Расширение Suno для Chrome</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://sunomp3.net/videos.html</loc>
     <image:image>
       <image:loc>https://sunomp3.net/videos/armageddon.jpg</image:loc>
