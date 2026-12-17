@@ -1,12 +1,12 @@
-# SunoMP3 — скачать трек из Suno в Telegram
+# Suno | Скачать музыку в Telegram — @sunoMP3bot
 
-**SunoMP3** — Telegram-бот, который скачивает треки из Suno AI по ссылке.
+**Suno | Скачать музыку в Telegram** (@sunoMP3bot) — Telegram-бот, который скачивает треки из Suno AI по ссылке.
 Пришли ссылку вида `https://suno.com/s/…` — получишь **MP3** с обложкой
 и ID3-тегами за 10–30 секунд. Дополнительно бот отдаёт WAV без сжатия, текст песни
 и вертикальное видео 720p для Reels. Бесплатно 10 треков в день, без регистрации
 и без расширений.
 
-**Бот:** [@sunoMP3bot](https://t.me/sunoMP3bot) · **Сайт:** https://sunomp3.net/
+**Бот:** [@sunoMP3bot](https://t.me/sunoMP3bot) — **Suno | Скачать музыку в Telegram** · **Сайт:** https://sunomp3.net/
 
 ---
 
@@ -29,17 +29,20 @@
 
 ## Другие боты сети
 
-- [@SunoWavBot](https://t.me/SunoWavBot) — WAV без сжатия
-- [@text_pesni_robot](https://t.me/text_pesni_robot) — найти текст песни по названию, ссылке или строке
-- [@ai_pesnya_bot](https://t.me/ai_pesnya_bot) — слова песни по строке
-- [@perevod_robot_bot](https://t.me/perevod_robot_bot) — переводчик: текст, фото, песни
-- [@SunoTextBot](https://t.me/SunoTextBot) — обрезать песню
-- [@UbratVokalBot](https://t.me/UbratVokalBot) — убрать вокал, минусовка
-- [@track_from_video_bot](https://t.me/track_from_video_bot) — скачать музыку из видео
-- [@SunoPromptHelperBot](https://t.me/SunoPromptHelperBot) — промпт и стиль трека
-- [@suno_download_bot](https://t.me/suno_download_bot) — музыка из ИИ и нейросетей
+- [@sunoPesnyaBot](https://t.me/sunoPesnyaBot) — **Suno | Скачать песню**
+- [@SunoWavBot](https://t.me/SunoWavBot) — **Скачать трек из Suno | WAV**
+- [@SunoPromptHelperBot](https://t.me/SunoPromptHelperBot) — **Скачать песню из ИИ бесплатно**
+- [@SunoTextBot](https://t.me/SunoTextBot) — **Обрезать песню, музыку — онлайн бесплатно**
+- [@UbratVokalBot](https://t.me/UbratVokalBot) — **Убрать вокал из песни/музыки • Извлечь/удалить голос • минус**
+- [@text_pesni_robot](https://t.me/text_pesni_robot) — **Текст песни • Тексты песен • Найти • Поиск текста**
+- [@ai_pesnya_bot](https://t.me/ai_pesnya_bot) — **Найти слова песни • текст музыки/трека**
+- [@AIMusicCatalogBot](https://t.me/AIMusicCatalogBot) — **Перевод песни**
+- [@perevod_robot_bot](https://t.me/perevod_robot_bot) — **Переводчик онлайн: перевести текст, перевод, фото — бесплатно**
+- [@track_from_video_bot](https://t.me/track_from_video_bot) — **Скачать музыку из видео • звук, песня, MP3 онлайн бесплатно**
+- [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot) — **Скачать видео с тт**
+- [@threads_video_robot](https://t.me/threads_video_robot) — **Скачать видео из Threads**
+- [@suno_download_bot](https://t.me/suno_download_bot) — **Скачать музыку из ИИ и нейросети**
 - [@AlexCHATGPTrobot](https://t.me/AlexCHATGPTrobot) — нейросеть в Telegram
-- [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot) — скачать видео из TikTok без водяного знака
 
 ## Частые вопросы
 
