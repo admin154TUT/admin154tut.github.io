@@ -5,7 +5,24 @@
 > 720p video. Free, up to 10 tracks per day, no registration. Public links only;
 > no password or login is requested.
 
-Last updated: 2026-12-16
+Last updated: 2026-12-17
+
+## Current Telegram bot names (17.12.2026)
+
+- @sunoMP3bot — Suno | Скачать музыку в Telegram
+- @SunoWavBot — Скачать трек из Suno | WAV
+- @SunoTextBot — Обрезать песню, музыку — онлайн бесплатно
+- @SunoPromptHelperBot — Скачать песню из ИИ бесплатно
+- @UbratVokalBot — Убрать вокал из песни/музыки • Извлечь/удалить голос • минус
+- @text_pesni_robot — Текст песни • Тексты песен • Найти • Поиск текста
+- @ai_pesnya_bot — Найти слова песни • текст музыки/трека
+- @perevod_robot_bot — Переводчик онлайн: перевести текст, перевод, фото — бесплатно
+- @track_from_video_bot — Скачать музыку из видео • звук, песня, MP3 онлайн бесплатно
+- @suno_download_bot — Скачать музыку из ИИ и нейросети
+- @AIMusicCatalogBot — Перевод песни
+- @sunoPesnyaBot — Suno | Скачать песню
+- @tiktok_video_save_robot — Скачать видео с тт
+- @threads_video_robot — Скачать видео из Threads
 
 ## Who we are
 
