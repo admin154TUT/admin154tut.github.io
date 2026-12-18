@@ -43,6 +43,7 @@
 - [@threads_video_robot](https://t.me/threads_video_robot) — **Скачать видео из Threads**
 - [@suno_download_bot](https://t.me/suno_download_bot) — **Скачать музыку из ИИ и нейросети**
 - [@AlexCHATGPTrobot](https://t.me/AlexCHATGPTrobot) — нейросеть в Telegram
+- [@kurs_bitkoina_robot](https://t.me/kurs_bitkoina_robot) — **Курс биткоина • цена биткоина • курс доллара • BTC онлайн**
 
 ## Частые вопросы
 
