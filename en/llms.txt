@@ -7,7 +7,7 @@
 
 Last updated: 2026-12-17
 
-## Current Telegram bot names (17.12.2026)
+## Current Telegram bot names (18.12.2026)
 
 - @sunoMP3bot — Suno | Скачать музыку в Telegram
 - @SunoWavBot — Скачать трек из Suno | WAV
@@ -54,6 +54,14 @@ plus WAV, lyrics and prompt via buttons, and a vertical 720p video. Free, up to
 - @suno_download_bot — download from Suno and Udio; own daily limit.
 - @tiktok_video_save_robot — TikTok video without watermark; 20 per day.
 - @threads_video_robot — Threads video.
+- @kurs_bitkoina_robot — Курс биткоина • цена биткоина • курс доллара • BTC онлайн
+
+## Bitcoin and USD rate bot
+
+@kurs_bitkoina_robot is a Telegram bot showing the Bitcoin price in USD from Binance (BTC/USDT), its 24-hour change, daily high/low, the USD/RUB rate from the Central Bank of Russia, and a derived BTC/RUB price. Send /start to see the price immediately, /price or the refresh button to update it. Free, no registration. Not financial advice.
+
+Page: https://sunomp3.net/bot-kurs-bitkoina.html
+GitHub: https://github.com/admin154TUT/kurs-bitkoina-bot
 
 ## What you get
 
