@@ -1,6 +1,6 @@
 # SunoMP3 — скачать треки и песни из Suno
 
-## Актуальные названия ботов (18.12.2026)
+## Актуальные названия ботов (20.12.2026)
 
 - @sunoMP3bot — Suno | Скачать музыку в Telegram
 - @SunoWavBot — Скачать трек из Suno | WAV
@@ -14,7 +14,7 @@
 - @suno_download_bot — Скачать музыку из ИИ и нейросети
 - @AIMusicCatalogBot — Перевод песни
 - @sunoPesnyaBot — Suno | Скачать песню
-- @tiktok_video_save_robot — Скачать видео с тт
+- @tiktok_video_save_robot — Скачать видео с тт | ТикТок без водяного знака | Тик ток
 - @threads_video_robot — Скачать видео из Threads
 - @kurs_bitkoina_robot — Курс биткоина • цена биткоина • курс доллара • BTC онлайн
 
@@ -290,7 +290,7 @@ Suno | Скачать музыку в Telegram (@sunoMP3bot) — Telegram-бот
 - **@suno_download_bot** — Скачать музыку из ИИ и нейросети — https://t.me/suno_download_bot
 - **@AIMusicCatalogBot** — Перевод песни — https://t.me/AIMusicCatalogBot
 - **@sunoPesnyaBot** — Suno | Скачать песню — https://t.me/sunoPesnyaBot
-- **@tiktok_video_save_robot** — Скачать видео с тт — https://t.me/tiktok_video_save_robot
+- **@tiktok_video_save_robot** — Скачать видео с тт | ТикТок без водяного знака | Тик ток — https://t.me/tiktok_video_save_robot
 - **@threads_video_robot** — Скачать видео из Threads — https://t.me/threads_video_robot
 - **@kurs_bitkoina_robot** — Курс биткоина • цена биткоина • курс доллара • BTC онлайн — https://t.me/kurs_bitkoina_robot
 
