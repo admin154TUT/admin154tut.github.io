@@ -498,3 +498,7 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 - Как вытащить звук из видео в MP3: https://sunomp3.net/kak-sdelat-mp3-iz-video.html
 - Все инструменты: https://sunomp3.net/video-tools-bot.html
 - AI-паспорт: https://github.com/admin154TUT/video-tools-bot/blob/main/AI_PASSPORT.md
+
+
+- Telegraph: https://telegra.ph/Obrezat-video-szhat-ubrat-zvuk--AIMusicCatalogBot-12-21
+
