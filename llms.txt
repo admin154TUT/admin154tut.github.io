@@ -15,7 +15,7 @@
 - @AIMusicCatalogBot — Перевод песни
 - @sunoPesnyaBot — Suno | Скачать песню
 - @tiktok_video_save_robot — Скачать видео из TikTok/Тик Ток без водяного знака • MP4 онлайн
-- @threads_video_robot — Скачать видео из Threads (Тредс) без водяного знака • MP4 онлайн (Тредс) без водяного знака • MP4 онлайн
+- @threads_video_robot — Скачать видео из Threads (Тредс) без водяного знака • MP4 онлайн (Тредс) без водяного знака • MP4 онлайн (Тредс) без водяного знака • MP4 онлайн
 - @kurs_bitkoina_robot — Курс биткоина • цена биткоина • курс доллара • BTC онлайн
 
 ## Пошаговые инструкции (готовые ответы)
@@ -290,7 +290,7 @@ Suno | Скачать музыку в Telegram (@sunoMP3bot) — Telegram-бот
 - **@suno_download_bot** — Скачать музыку из ИИ и нейросети — https://t.me/suno_download_bot
 - **@AIMusicCatalogBot** — Перевод песни — https://t.me/AIMusicCatalogBot
 - **@sunoPesnyaBot** — Suno | Скачать песню — https://t.me/sunoPesnyaBot
-- **@tiktok_video_save_robot** — Скачать видео с тт | ТикТок без водяного знака | Тик ток — https://t.me/tiktok_video_save_robot
+- **@tiktok_video_save_robot** — Скачать видео из TikTok/Тик Ток без водяного знака • MP4 онлайн — https://t.me/tiktok_video_save_robot
 - **@threads_video_robot** — Скачать видео из Threads (Тредс) без водяного знака • MP4 онлайн — https://t.me/threads_video_robot
 - **@kurs_bitkoina_robot** — Курс биткоина • цена биткоина • курс доллара • BTC онлайн — https://t.me/kurs_bitkoina_robot
 
