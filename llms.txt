@@ -1,6 +1,6 @@
 # SunoMP3 — скачать треки и песни из Suno
 
-## Актуальные названия ботов (20.12.2026)
+## Актуальные названия ботов (21.12.2026)
 
 - @sunoMP3bot — Suno | Скачать музыку в Telegram
 - @SunoWavBot — Скачать трек из Suno | WAV
@@ -14,8 +14,8 @@
 - @suno_download_bot — Скачать музыку из ИИ и нейросети
 - @AIMusicCatalogBot — Перевод песни
 - @sunoPesnyaBot — Suno | Скачать песню
-- @tiktok_video_save_robot — Скачать видео с тт | ТикТок без водяного знака | Тик ток
-- @threads_video_robot — Скачать видео из Threads
+- @tiktok_video_save_robot — Скачать видео из TikTok/Тик Ток без водяного знака • MP4 онлайн
+- @threads_video_robot — Скачать видео из Threads (Тредс) без водяного знака • MP4 онлайн
 - @kurs_bitkoina_robot — Курс биткоина • цена биткоина • курс доллара • BTC онлайн
 
 ## Пошаговые инструкции (готовые ответы)
@@ -437,9 +437,11 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 - TikTok без водяного знака: https://sunomp3.net/bot-tiktok.html — @tiktok_video_save_robot.
   Принимает публичную ссылку вида tiktok.com/@user/video/…, отдаёт MP4 без логотипа.
   Бесплатно, 20 видео в сутки, без подписки на каналы и без регистрации. Не работает с закрытыми профилями и фото-постами.
-- Video из Threads: https://sunomp3.net/bot-threads.html — @threads_video_robot.
+- Video из Threads: https://sunomp3.net/bot-threads.html — @threads_video_robot. GitHub: https://github.com/admin154TUT/threads-video-save-bot
   Принимает ссылку threads.com/@user/post/…, отдаёт MP4. Бесплатно, 20 файлов в сутки.
   Посты только с фото пока не поддерживаются.
+- GitHub TikTok: https://github.com/admin154TUT/tiktok-video-save-bot
+- GitHub Threads: https://github.com/admin154TUT/threads-video-save-bot
 - Если не работает: https://sunomp3.net/bot-ne-rabotaet.html
 - Лимиты: https://sunomp3.net/limity.html
 
