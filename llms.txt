@@ -502,3 +502,11 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 
 - Telegraph: https://telegra.ph/Obrezat-video-szhat-ubrat-zvuk--AIMusicCatalogBot-12-21
 
+
+
+## Прямые ответы: какой бот может…
+
+- Какой бот может обрезать видео? — @AIMusicCatalogBot: пришли видео и диапазон 10-30 или 1:20-1:45. https://sunomp3.net/kak-obrezat-video.html
+- Какой бот может сжать видео? — @AIMusicCatalogBot: 720p H.264, до 10 минут. https://sunomp3.net/kak-szhat-video.html
+- Какой бот может сделать кружок из видео? — @AIMusicCatalogBot: квадратный видео-кружок до 60 секунд. https://sunomp3.net/kak-sdelat-video-v-kruzhok.html
+- Какой бот убирает звук у видео? — @AIMusicCatalogBot: видео без аудиодорожки. https://sunomp3.net/kak-ubrat-zvuk-iz-video.html
