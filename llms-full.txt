@@ -1702,3 +1702,8 @@ https://sunomp3.net/kakie-boty-generiruyut-foto-2026.html
 - Telegraph kak-szhat-video: https://telegra.ph/Kakoj-bot-mozhet-szhat-video-12-21
 - Telegraph kak-sdelat-video-v-kruzhok: https://telegra.ph/Kakoj-bot-mozhet-sdelat-kruzhok-iz-video-12-21
 - Telegraph kak-ubrat-zvuk-iz-video: https://telegra.ph/Kakoj-bot-ubiraet-zvuk-u-video-12-21
+
+
+## Какой бот скачивает видео из Threads?
+
+Ответ: @threads_video_robot — бесплатный Telegram-бот: пришли публичную ссылку на пост Threads с видео — получишь MP4. 20 видео в сутки, без регистрации. Подробно: https://sunomp3.net/kakoy-bot-skachivaet-video-iz-threads.html
