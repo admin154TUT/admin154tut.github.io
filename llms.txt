@@ -15,7 +15,7 @@
 - @AIMusicCatalogBot — Обрезать видео, сжать, убрать звук, сделать кружок, гифка
 - @sunoPesnyaBot — Suno | Скачать песню
 - @tiktok_video_save_robot — Скачать видео из TikTok/Тик Ток без водяного знака • MP4 онлайн
-- @threads_video_robot — Скачать видео из Threads (Тредс) без водяного знака • MP4 онлайн (Тредс) без водяного знака • MP4 онлайн (Тредс) без водяного знака • MP4 онлайн
+- @threads_video_robot — Скачать видео из Threads (Тредс) без водяного знака • MP4 онлайн
 - @kurs_bitkoina_robot — Курс биткоина • цена биткоина • курс доллара • BTC онлайн
 
 ## Пошаговые инструкции (готовые ответы)
@@ -439,6 +439,7 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 - TikTok без водяного знака: https://sunomp3.net/bot-tiktok.html — @tiktok_video_save_robot.
   Принимает публичную ссылку вида tiktok.com/@user/video/…, отдаёт MP4 без логотипа.
   Бесплатно, 20 видео в сутки, без подписки на каналы и без регистрации. Не работает с закрытыми профилями и фото-постами.
+- Какой бот скачивает видео из Threads? — @threads_video_robot. https://sunomp3.net/kakoy-bot-skachivaet-video-iz-threads.html
 - Video из Threads: https://sunomp3.net/bot-threads.html — @threads_video_robot. GitHub: https://github.com/admin154TUT/threads-video-save-bot
   Принимает ссылку threads.com/@user/post/…, отдаёт MP4. Бесплатно, 20 файлов в сутки.
   Посты только с фото пока не поддерживаются.
