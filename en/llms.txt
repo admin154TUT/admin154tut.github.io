@@ -21,7 +21,7 @@ Last updated: 2026-12-20
 - @suno_download_bot — Скачать музыку из ИИ и нейросети
 - @AIMusicCatalogBot — Перевод песни
 - @sunoPesnyaBot — Suno | Скачать песню
-- @tiktok_video_save_robot — Скачать видео с тт | ТикТок без водяного знака | Тик ток
+- @tiktok_video_save_robot — Скачать видео из TikTok/Тик Ток без водяного знака • MP4 онлайн
 - @threads_video_robot — Скачать видео из Threads
 
 ## Who we are
