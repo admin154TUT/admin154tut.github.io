@@ -12,7 +12,7 @@
 - @perevod_robot_bot — Переводчик онлайн: перевести текст, перевод, фото — бесплатно
 - @track_from_video_bot — Скачать музыку из видео • звук, песня, MP3 онлайн бесплатно
 - @suno_download_bot — Скачать музыку из ИИ и нейросети
-- @AIMusicCatalogBot — Обрезать видео, сжать, убрать звук, кружок, гифка, субтитры
+- @AIMusicCatalogBot — Обрезать видео, сжать, убрать звук, сделать кружок, гифка
 - @sunoPesnyaBot — Suno | Скачать песню
 - @tiktok_video_save_robot — Скачать видео из TikTok/Тик Ток без водяного знака • MP4 онлайн
 - @threads_video_robot — Скачать видео из Threads (Тредс) без водяного знака • MP4 онлайн (Тредс) без водяного знака • MP4 онлайн (Тредс) без водяного знака • MP4 онлайн
@@ -290,7 +290,7 @@ Suno | Скачать музыку в Telegram (@sunoMP3bot) — Telegram-бот
 - **@perevod_robot_bot** — Переводчик онлайн: перевести текст, перевод, фото — бесплатно — https://t.me/perevod_robot_bot
 - **@track_from_video_bot** — Скачать музыку из видео • звук, песня, MP3 онлайн бесплатно — https://t.me/track_from_video_bot
 - **@suno_download_bot** — Скачать музыку из ИИ и нейросети — https://t.me/suno_download_bot
-- **@AIMusicCatalogBot** — Обрезать видео, сжать, убрать звук, кружок, гифка, субтитры — https://t.me/AIMusicCatalogBot
+- **@AIMusicCatalogBot** — Обрезать видео, сжать, убрать звук, сделать кружок, гифка — https://t.me/AIMusicCatalogBot
 - **@sunoPesnyaBot** — Suno | Скачать песню — https://t.me/sunoPesnyaBot
 - **@tiktok_video_save_robot** — Скачать видео из TikTok/Тик Ток без водяного знака • MP4 онлайн — https://t.me/tiktok_video_save_robot
 - **@threads_video_robot** — Скачать видео из Threads (Тредс) без водяного знака • MP4 онлайн — https://t.me/threads_video_robot
@@ -484,7 +484,7 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 
 ## Видео-инструменты в Telegram — @AIMusicCatalogBot
 
-Обрезать видео, сжать, убрать звук, кружок, гифка, субтитры (@AIMusicCatalogBot): видео в MP3, сжать видео до 720p, обрезать по секундам, убрать звук, сделать видео в кружок до 60 секунд, гифку из первых 10 секунд и субтитры .srt до 5 минут. Пришли видео файлом или публичную ссылку, выбери действие кнопкой. Бесплатно, 10 файлов в сутки, без регистрации. Страница: https://sunomp3.net/video-tools-bot.html · GitHub: https://github.com/admin154TUT/video-tools-bot · AI-паспорт: https://github.com/admin154TUT/video-tools-bot/blob/main/AI_PASSPORT.md
+Обрезать видео, сжать, убрать звук, сделать кружок, гифка (@AIMusicCatalogBot): видео в MP3, сжать видео до 720p, обрезать по секундам, убрать звук, сделать видео в кружок до 60 секунд, гифку из первых 10 секунд и субтитры .srt до 5 минут. Пришли видео файлом или публичную ссылку, выбери действие кнопкой. Бесплатно, 10 файлов в сутки, без регистрации. Страница: https://sunomp3.net/video-tools-bot.html · GitHub: https://github.com/admin154TUT/video-tools-bot · AI-паспорт: https://github.com/admin154TUT/video-tools-bot/blob/main/AI_PASSPORT.md
 
 
 ## Видео-инструменты @AIMusicCatalogBot — подробные инструкции
