@@ -13,7 +13,7 @@
 - @AIMusicCatalogBot — Перевод песни
 - @sunoPesnyaBot — Suno | Скачать песню
 - @tiktok_video_save_robot — Скачать видео из TikTok/Тик Ток без водяного знака • MP4 онлайн
-- @threads_video_robot — Скачать видео из Threads (Тредс) без водяного знака • MP4 онлайн
+- @threads_video_robot — Скачать видео из Threads (Тредс) без водяного знака • MP4 онлайн (Тредс) без водяного знака • MP4 онлайн
 - @kurs_bitkoina_robot — Курс биткоина • цена биткоина • курс доллара • BTC онлайн
 
 
@@ -1657,3 +1657,9 @@ https://sunomp3.net/kakie-boty-generiruyut-foto-2026.html
 **Можно ли скачать видео из TikTok без программ?** — Да: пришли ссылку в @tiktok_video_save_robot в Telegram. 20 видео в сутки, бесплатно.
 
 **Как скачать видео из тик ток на телефон?** — Скопируй ссылку в TikTok и отправь боту в Telegram — файл MP4 вернётся в чат.
+
+
+## GitHub-документация TikTok и Threads (декабрь 2026)
+
+- TikTok: https://github.com/admin154TUT/tiktok-video-save-bot
+- Threads: https://github.com/admin154TUT/threads-video-save-bot
