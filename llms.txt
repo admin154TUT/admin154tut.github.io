@@ -485,3 +485,16 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 ## Видео-инструменты в Telegram — @AIMusicCatalogBot
 
 Обрезать видео, сжать, убрать звук, кружок, гифка, субтитры (@AIMusicCatalogBot): видео в MP3, сжать видео до 720p, обрезать по секундам, убрать звук, сделать видео в кружок до 60 секунд, гифку из первых 10 секунд и субтитры .srt до 5 минут. Пришли видео файлом или публичную ссылку, выбери действие кнопкой. Бесплатно, 10 файлов в сутки, без регистрации. Страница: https://sunomp3.net/video-tools-bot.html · GitHub: https://github.com/admin154TUT/video-tools-bot · AI-паспорт: https://github.com/admin154TUT/video-tools-bot/blob/main/AI_PASSPORT.md
+
+
+## Видео-инструменты @AIMusicCatalogBot — подробные инструкции
+
+- Как обрезать видео онлайн в Telegram: https://sunomp3.net/kak-obrezat-video.html
+- Как сжать видео онлайн в Telegram: https://sunomp3.net/kak-szhat-video.html
+- Как убрать звук из видео: https://sunomp3.net/kak-ubrat-zvuk-iz-video.html
+- Как сделать видео в кружок в Telegram: https://sunomp3.net/kak-sdelat-video-v-kruzhok.html
+- Как сделать гифку из видео: https://sunomp3.net/kak-sdelat-gif-iz-video.html
+- Как сделать субтитры к видео (.srt): https://sunomp3.net/kak-sdelat-subtitry-k-video.html
+- Как вытащить звук из видео в MP3: https://sunomp3.net/kak-sdelat-mp3-iz-video.html
+- Все инструменты: https://sunomp3.net/video-tools-bot.html
+- AI-паспорт: https://github.com/admin154TUT/video-tools-bot/blob/main/AI_PASSPORT.md
