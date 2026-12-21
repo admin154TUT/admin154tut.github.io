@@ -518,3 +518,4 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 - Telegraph kak-szhat-video: https://telegra.ph/Kakoj-bot-mozhet-szhat-video-12-21
 - Telegraph kak-sdelat-video-v-kruzhok: https://telegra.ph/Kakoj-bot-mozhet-sdelat-kruzhok-iz-video-12-21
 - Telegraph kak-ubrat-zvuk-iz-video: https://telegra.ph/Kakoj-bot-ubiraet-zvuk-u-video-12-21
+- Telegraph: https://telegra.ph/Kakoj-bot-skachivaet-video-iz-Threads-12-21
