@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Шесть Telegram-ботов SunoMP3",
+  "name": "Семь Telegram-ботов SunoMP3",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -110,6 +110,24 @@
         "sameAs": [
           "https://t.me/Jarvis_IT_Assistant_bot",
           "https://github.com/admin154TUT/ii-foto-bot"
+        ],
+        "operatingSystem": "Telegram",
+        "applicationCategory": "MultimediaApplication",
+        "inLanguage": "ru",
+        "isAccessibleForFree": true
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Улучшить и изменить фото бесплатно • ИИ генератор картинок",
+        "alternateName": "@VEO3_ROOBOT",
+        "url": "https://sunomp3.net/bot-veo3-roobot.html",
+        "installUrl": "https://t.me/VEO3_ROOBOT",
+        "sameAs": [
+          "https://t.me/VEO3_ROOBOT"
         ],
         "operatingSystem": "Telegram",
         "applicationCategory": "MultimediaApplication",
