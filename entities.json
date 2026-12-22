@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Семь Telegram-ботов SunoMP3",
+  "name": "Восемь Telegram-ботов SunoMP3",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -128,6 +128,24 @@
         "installUrl": "https://t.me/VEO3_ROOBOT",
         "sameAs": [
           "https://t.me/VEO3_ROOBOT"
+        ],
+        "operatingSystem": "Telegram",
+        "applicationCategory": "MultimediaApplication",
+        "inLanguage": "ru",
+        "isAccessibleForFree": true
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "ИИ фото бесплатно • Нейросеть для фото • Создать ИИ видео",
+        "alternateName": "@NeuroTGrobot",
+        "url": "https://sunomp3.net/bot-neurotg.html",
+        "installUrl": "https://t.me/NeuroTGrobot",
+        "sameAs": [
+          "https://t.me/NeuroTGrobot"
         ],
         "operatingSystem": "Telegram",
         "applicationCategory": "MultimediaApplication",
