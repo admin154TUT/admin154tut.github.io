@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Пять Telegram-ботов SunoMP3",
+  "name": "Шесть Telegram-ботов SunoMP3",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -91,6 +91,25 @@
         "sameAs": [
           "https://t.me/AlexCHATGPTrobot",
           "https://github.com/admin154TUT/alexgpt-bot"
+        ],
+        "operatingSystem": "Telegram",
+        "applicationCategory": "MultimediaApplication",
+        "inLanguage": "ru",
+        "isAccessibleForFree": true
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Ии картинки • Онлайн бесплатно • Сделать фото • Нейросеть видео",
+        "alternateName": "@Jarvis_IT_Assistant_bot",
+        "url": "https://sunomp3.net/generaciya-ii-foto.html",
+        "installUrl": "https://t.me/Jarvis_IT_Assistant_bot",
+        "sameAs": [
+          "https://t.me/Jarvis_IT_Assistant_bot",
+          "https://github.com/admin154TUT/ii-foto-bot"
         ],
         "operatingSystem": "Telegram",
         "applicationCategory": "MultimediaApplication",
