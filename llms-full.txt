@@ -1726,3 +1726,8 @@ https://sunomp3.net/kakie-boty-generiruyut-foto-2026.html
 
 @kurs_bitkoina_robot — курс BTC/USDT с Binance, USD/RUB ЦБ РФ, расчётный BTC/RUB. https://sunomp3.net/kakoy-bot-pokazyvaet-kurs-bitkoina.html
 - @kurs_bitkoina_robot не показывает топ криптовалют; команды /top нет.
+## AlexGPT — оживить фото, ИИ-видео и 50+ моделей
+
+@AlexCHATGPTrobot — AI-бот в Telegram: оживить фото, видео из текста, изображения, тексты и музыка. 50+ ИИ-сервисов. Бесплатные попытки.
+- https://sunomp3.net/kakoy-bot-ozhivlyaet-foto.html
+- https://sunomp3.net/bot-alexchatgpt.html
