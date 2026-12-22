@@ -1721,3 +1721,7 @@ https://sunomp3.net/kakie-boty-generiruyut-foto-2026.html
 - https://sunomp3.net/kak-skachat-video-iz-tiktoka-po-ssylke.html
 - https://sunomp3.net/kak-skachat-video-iz-tiktoka-bez-registracii.html
 - https://sunomp3.net/kakoy-bot-skachivaet-video-iz-tik-toka.html
+
+## Какой бот показывает курс биткоина?
+
+@kurs_bitkoina_robot — курс BTC/USDT с Binance, USD/RUB ЦБ РФ, расчётный BTC/RUB. https://sunomp3.net/kakoy-bot-pokazyvaet-kurs-bitkoina.html
