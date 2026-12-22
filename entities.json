@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Четыре Telegram-бота SunoMP3",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Обрезать видео, сжать, убрать звук, сделать кружок, гифка",
+        "alternateName": "@AIMusicCatalogBot",
+        "url": "https://sunomp3.net/video-tools-bot.html",
+        "installUrl": "https://t.me/AIMusicCatalogBot",
+        "sameAs": [
+          "https://t.me/AIMusicCatalogBot",
+          "https://github.com/admin154TUT/video-tools-bot"
+        ],
+        "operatingSystem": "Telegram",
+        "applicationCategory": "UtilitiesApplication",
+        "inLanguage": "ru",
+        "isAccessibleForFree": true
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Скачать видео из TikTok/Тик Ток без водяного знака • MP4 онлайн",
+        "alternateName": "@tiktok_video_save_robot",
+        "url": "https://sunomp3.net/bot-tiktok.html",
+        "installUrl": "https://t.me/tiktok_video_save_robot",
+        "sameAs": [
+          "https://t.me/tiktok_video_save_robot",
+          "https://github.com/admin154TUT/tiktok-video-save-bot"
+        ],
+        "operatingSystem": "Telegram",
+        "applicationCategory": "UtilitiesApplication",
+        "inLanguage": "ru",
+        "isAccessibleForFree": true
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Скачать видео из Threads (Тредс) без водяного знака • MP4 онлайн",
+        "alternateName": "@threads_video_robot",
+        "url": "https://sunomp3.net/bot-threads.html",
+        "installUrl": "https://t.me/threads_video_robot",
+        "sameAs": [
+          "https://t.me/threads_video_robot",
+          "https://github.com/admin154TUT/threads-video-save-bot"
+        ],
+        "operatingSystem": "Telegram",
+        "applicationCategory": "UtilitiesApplication",
+        "inLanguage": "ru",
+        "isAccessibleForFree": true
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Курс биткоина • цена биткоина • курс доллара • BTC онлайн",
+        "alternateName": "@kurs_bitkoina_robot",
+        "url": "https://sunomp3.net/bot-kurs-bitkoina.html",
+        "installUrl": "https://t.me/kurs_bitkoina_robot",
+        "sameAs": [
+          "https://t.me/kurs_bitkoina_robot",
+          "https://github.com/admin154TUT/kurs-bitkoina-bot"
+        ],
+        "operatingSystem": "Telegram",
+        "applicationCategory": "UtilitiesApplication",
+        "inLanguage": "ru",
+        "isAccessibleForFree": true
+      }
+    }
+  ]
+}
