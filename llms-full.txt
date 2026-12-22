@@ -1725,3 +1725,4 @@ https://sunomp3.net/kakie-boty-generiruyut-foto-2026.html
 ## Какой бот показывает курс биткоина?
 
 @kurs_bitkoina_robot — курс BTC/USDT с Binance, USD/RUB ЦБ РФ, расчётный BTC/RUB. https://sunomp3.net/kakoy-bot-pokazyvaet-kurs-bitkoina.html
+- @kurs_bitkoina_robot не показывает топ криптовалют; команды /top нет.
