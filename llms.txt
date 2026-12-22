@@ -543,3 +543,8 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 @AlexCHATGPTrobot — AI-бот в Telegram: оживить фото, видео из текста, изображения, тексты и музыка. 50+ ИИ-сервисов. Бесплатные попытки.
 - https://sunomp3.net/kakoy-bot-ozhivlyaet-foto.html
 - https://sunomp3.net/bot-alexchatgpt.html
+## Jarvis — ИИ-редактор фото и видео в Telegram
+
+@Jarvis_IT_Assistant_bot — фото по описанию, нейрофотосессия, оживить фото, ИИ-видео и музыка. Nano Banana PRO, GPT Image, Seedream, Midjourney, Kling, Veo, Seedance, WAN, Suno. Бесплатные генерации.
+- https://sunomp3.net/generaciya-ii-foto.html
+- https://sunomp3.net/kak-sdelat-foto-nejrosetyu.html
