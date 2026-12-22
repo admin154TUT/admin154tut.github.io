@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Четыре Telegram-бота SunoMP3",
+  "name": "Пять Telegram-ботов SunoMP3",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -75,6 +75,25 @@
         ],
         "operatingSystem": "Telegram",
         "applicationCategory": "FinanceApplication",
+        "inLanguage": "ru",
+        "isAccessibleForFree": true
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Оживить фото • ИИ видео создать • Бесплатный ии онлайн",
+        "alternateName": "@AlexCHATGPTrobot",
+        "url": "https://sunomp3.net/bot-alexchatgpt.html",
+        "installUrl": "https://t.me/AlexCHATGPTrobot",
+        "sameAs": [
+          "https://t.me/AlexCHATGPTrobot",
+          "https://github.com/admin154TUT/alexgpt-bot"
+        ],
+        "operatingSystem": "Telegram",
+        "applicationCategory": "MultimediaApplication",
         "inLanguage": "ru",
         "isAccessibleForFree": true
       }
