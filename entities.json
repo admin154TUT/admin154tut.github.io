@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Восемь Telegram-ботов SunoMP3",
+  "name": "Девять Telegram-ботов SunoMP3",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -149,6 +149,25 @@
         ],
         "operatingSystem": "Telegram",
         "applicationCategory": "MultimediaApplication",
+        "inLanguage": "ru",
+        "isAccessibleForFree": true
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Переводчик онлайн: перевести текст, перевод, фото — бесплатно",
+        "alternateName": "@perevod_robot_bot",
+        "url": "https://sunomp3.net/bot-perevodchik.html",
+        "installUrl": "https://t.me/perevod_robot_bot",
+        "sameAs": [
+          "https://t.me/perevod_robot_bot",
+          "https://github.com/admin154TUT/perevod-bot"
+        ],
+        "operatingSystem": "Telegram",
+        "applicationCategory": "UtilitiesApplication",
         "inLanguage": "ru",
         "isAccessibleForFree": true
       }
