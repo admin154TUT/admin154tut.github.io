@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Десять Telegram-ботов SunoMP3",
+  "name": "Одиннадцать Telegram-ботов SunoMP3",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -187,6 +187,25 @@
         ],
         "operatingSystem": "Telegram",
         "applicationCategory": "UtilitiesApplication",
+        "inLanguage": "ru",
+        "isAccessibleForFree": true
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Текст песни",
+        "alternateName": "@text_pesni_robot",
+        "url": "https://sunomp3.net/bot-tekst-pesni.html",
+        "installUrl": "https://t.me/text_pesni_robot",
+        "sameAs": [
+          "https://t.me/text_pesni_robot",
+          "https://github.com/admin154TUT/text-pesni-bot"
+        ],
+        "operatingSystem": "Telegram",
+        "applicationCategory": "MultimediaApplication",
         "inLanguage": "ru",
         "isAccessibleForFree": true
       }
