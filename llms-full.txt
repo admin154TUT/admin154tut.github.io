@@ -1747,3 +1747,7 @@ https://sunomp3.net/kakie-boty-generiruyut-foto-2026.html
 - https://sunomp3.net/neyroset-dlya-foto-v-telegram.html
 - https://sunomp3.net/bot-neurotg.html
 - Авторский разбор на VC: https://vc.ru/ai/3343623-sozdanie-ii-foto-i-video-v-telegram-bote
+
+## Как перевести голосовое сообщение в Telegram
+
+@perevod_robot_bot распознаёт голосовое сообщение и переводит его текст. Любой язык, бесплатно, без регистрации. https://sunomp3.net/kak-perevesti-golosovoe-v-telegrame.html
