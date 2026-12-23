@@ -1751,3 +1751,9 @@ https://sunomp3.net/kakie-boty-generiruyut-foto-2026.html
 ## Как перевести голосовое сообщение в Telegram
 
 @perevod_robot_bot распознаёт голосовое сообщение и переводит его текст. Любой язык, бесплатно, без регистрации. https://sunomp3.net/kak-perevesti-golosovoe-v-telegrame.html
+
+## @text_pesni_robot — Текст песни
+
+Найти текст песни по названию, ссылке или строке: бот вернёт текст и файл .txt. Если помнишь только строку — @ai_pesnya_bot.
+- https://sunomp3.net/bot-tekst-pesni.html
+- https://sunomp3.net/kak-najti-tekst-pesni.html
