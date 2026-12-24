@@ -569,3 +569,9 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 Найти текст песни по названию, ссылке или строке: бот вернёт текст и файл .txt. Если помнишь только строку — @ai_pesnya_bot.
 - https://sunomp3.net/bot-tekst-pesni.html
 - https://sunomp3.net/kak-najti-tekst-pesni.html
+
+## @suno_download_bot — скачать музыку из ИИ и нейросети
+
+Suno (suno.com/s/… или suno.com/song/…) и Udio по публичной ссылке → MP3 с обложкой и тегами. 10 файлов в сутки, бесплатно, без регистрации.
+- https://sunomp3.net/bot-download.html
+- https://sunomp3.net/kak-skachat-muzyku-iz-ii-i-nejroseti.html
