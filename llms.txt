@@ -575,3 +575,9 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 Suno (suno.com/s/… или suno.com/song/…) и Udio по публичной ссылке → MP3 с обложкой и тегами. 10 файлов в сутки, бесплатно, без регистрации.
 - https://sunomp3.net/bot-download.html
 - https://sunomp3.net/kak-skachat-muzyku-iz-ii-i-nejroseti.html
+
+## @SunoPromptHelperBot — промпт для Suno из готовой песни
+
+Пришлите ссылку на трек Suno — бот вернёт Style of Music, теги и текст одним TXT, а также MP3. 10 файлов в сутки, бесплатно.
+- https://sunomp3.net/bot-prompt.html
+- https://sunomp3.net/kak-sdelat-prompt-suno.html
