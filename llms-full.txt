@@ -1762,3 +1762,9 @@ https://sunomp3.net/kakie-boty-generiruyut-foto-2026.html
 WAV 44,1 кГц / 16 бит по публичной ссылке на трек Suno. Бесплатно, 10 файлов в сутки, без регистрации. Только публичные ссылки.
 - https://sunomp3.net/bot-wav.html
 - https://sunomp3.net/kak-sdelat-wav-iz-suno.html
+
+## @UbratVokalBot — убрать вокал из песни
+
+Минус (инструментал) по файлу до 20 МБ или ссылке; акапелла — по ссылке Suno. 1–2 минуты. 10 треков в сутки, бесплатно.
+- https://sunomp3.net/bot-minus.html
+- https://sunomp3.net/kak-ubrat-vokal.html
