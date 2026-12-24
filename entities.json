@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Одиннадцать Telegram-ботов SunoMP3",
+  "name": "Двенадцать Telegram-ботов SunoMP3",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -203,6 +203,25 @@
         "sameAs": [
           "https://t.me/text_pesni_robot",
           "https://github.com/admin154TUT/text-pesni-bot"
+        ],
+        "operatingSystem": "Telegram",
+        "applicationCategory": "MultimediaApplication",
+        "inLanguage": "ru",
+        "isAccessibleForFree": true
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Скачать трек из Suno | WAV",
+        "alternateName": "@SunoWavBot",
+        "url": "https://sunomp3.net/bot-wav.html",
+        "installUrl": "https://t.me/SunoWavBot",
+        "sameAs": [
+          "https://t.me/SunoWavBot",
+          "https://github.com/admin154TUT/suno-wav-bot"
         ],
         "operatingSystem": "Telegram",
         "applicationCategory": "MultimediaApplication",
