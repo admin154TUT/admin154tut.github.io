@@ -581,3 +581,9 @@ Suno (suno.com/s/… или suno.com/song/…) и Udio по публичной �
 Пришлите ссылку на трек Suno — бот вернёт Style of Music, теги и текст одним TXT, а также MP3. 10 файлов в сутки, бесплатно.
 - https://sunomp3.net/bot-prompt.html
 - https://sunomp3.net/kak-sdelat-prompt-suno.html
+
+## @track_from_video_bot — скачать музыку из видео
+
+Пришлите публичную ссылку YouTube, TikTok, Reels, Shorts, VK или Instagram — бот вернёт MP3 с обложкой и тегами. 10 файлов в сутки, бесплатно; видео целиком не скачивает.
+- https://sunomp3.net/bot-iz-video.html
+- https://sunomp3.net/kak-vytashchit-muzyku-iz-video.html
