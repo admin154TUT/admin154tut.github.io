@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Двенадцать Telegram-ботов SunoMP3",
+  "name": "Тринадцать Telegram-ботов SunoMP3",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -222,6 +222,25 @@
         "sameAs": [
           "https://t.me/SunoWavBot",
           "https://github.com/admin154TUT/suno-wav-bot"
+        ],
+        "operatingSystem": "Telegram",
+        "applicationCategory": "MultimediaApplication",
+        "inLanguage": "ru",
+        "isAccessibleForFree": true
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Убрать вокал из песни/музыки • Извлечь/удалить голос • минус",
+        "alternateName": "@UbratVokalBot",
+        "url": "https://sunomp3.net/bot-minus.html",
+        "installUrl": "https://t.me/UbratVokalBot",
+        "sameAs": [
+          "https://t.me/UbratVokalBot",
+          "https://github.com/admin154TUT/remove-vocals-bot"
         ],
         "operatingSystem": "Telegram",
         "applicationCategory": "MultimediaApplication",
