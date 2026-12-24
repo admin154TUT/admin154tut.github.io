@@ -3,7 +3,7 @@
   "bots": [
     {
       "username": "sunoMP3bot",
-      "name": "Suno | Скачать музыку в Telegram",
+      "name": "Suno | Скачать музыку/песню/трек в Telegram | Бесплатно",
       "question": "Как скачать музыку из Suno в Telegram?",
       "answer": "Пришли ссылку вида https://suno.com/s/... в @sunoMP3bot — он вернёт MP3 с обложкой и тегами. Бесплатно 10 треков в день, без регистрации и VPN.",
       "url": "https://t.me/sunoMP3bot",
