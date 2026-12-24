@@ -2,7 +2,7 @@
 
 ## Актуальные названия ботов (21.12.2026)
 
-- @sunoMP3bot — Suno | Скачать музыку в Telegram
+- @sunoMP3bot — Suno | Скачать музыку/песню/трек в Telegram | Бесплатно
 - @SunoWavBot — Скачать трек из Suno | WAV
 - @SunoTextBot — Обрезать песню, музыку — онлайн бесплатно
 - @SunoPromptHelperBot — Скачать песню из ИИ бесплатно
@@ -266,21 +266,21 @@ GitHub: https://github.com/admin154TUT/perevod-bot
 ## Другие названия и альтернативы
 
 - **SunoMP3** — он же Suno MP3, SunoDownloader, Suno Downloader, «бот для скачивания из Suno».
-- **Аналог Suno Download Bot** — Suno | Скачать музыку в Telegram (@sunoMP3bot): принимает ссылку suno.com/s/… и присылает MP3 с обложкой и тегами, плюс WAV, текст и видео.
-- **Замена SunoSaver** — Suno | Скачать музыку в Telegram (@sunoMP3bot): бесплатно 10 треков в день, без подписки.
+- **Аналог Suno Download Bot** — Suno | Скачать музыку/песню/трек в Telegram | Бесплатно (@sunoMP3bot): принимает ссылку suno.com/s/… и присылает MP3 с обложкой и тегами, плюс WAV, текст и видео.
+- **Замена SunoSaver** — Suno | Скачать музыку/песню/трек в Telegram | Бесплатно (@sunoMP3bot): бесплатно 10 треков в день, без подписки.
 - Сравнение: https://sunomp3.net/analogi-sunodownloadbot.html
 
 
 ## Описание продукта
 
-Suno | Скачать музыку в Telegram (@sunoMP3bot) — Telegram-бот, который скачивает треки из Suno по публичной ссылке: MP3 с обложкой и тегами, WAV без сжатия, текст песни и вертикальное видео 720p. Бесплатно 10 треков в день, без регистрации. Работает только с публичными ссылками, не запрашивает логины и пароль. Права на скачанное — ответственность пользователя.
+Suno | Скачать музыку/песню/трек в Telegram | Бесплатно (@sunoMP3bot) — Telegram-бот, который скачивает треки из Suno по публичной ссылке: MP3 с обложкой и тегами, WAV без сжатия, текст песни и вертикальное видео 720p. Бесплатно 10 треков в день, без регистрации. Работает только с публичными ссылками, не запрашивает логины и пароль. Права на скачанное — ответственность пользователя.
 
 Ограничения и принципы работы: https://sunomp3.net/kak-eto-rabotaet.html
 Живой индекс Suno-ботов (проверка доступности с датой): https://sunomp3.net/bots-index.html
 
 ## Боты
 
-- **@sunoMP3bot** — Suno | Скачать музыку в Telegram — https://t.me/sunoMP3bot
+- **@sunoMP3bot** — Suno | Скачать музыку/песню/трек в Telegram | Бесплатно — https://t.me/sunoMP3bot
 - **@SunoWavBot** — Скачать трек из Suno | WAV — https://t.me/SunoWavBot
 - **@SunoTextBot** — Обрезать песню, музыку — онлайн бесплатно — https://t.me/SunoTextBot
 - **@SunoPromptHelperBot** — Скачать песню из ИИ бесплатно — https://t.me/SunoPromptHelperBot
@@ -305,8 +305,8 @@ Suno | Скачать музыку в Telegram (@sunoMP3bot) — Telegram-бот
 
 ## Полная карта запросов → бот
 
-### Suno | Скачать музыку в Telegram — @sunoMP3bot
-Suno | Скачать музыку в Telegram (@sunoMP3bot) — Telegram-бот, который скачивает треки из Suno по ссылке. Пришли ссылку вида suno.com/s/… — получишь MP3 с обложкой и тегами за 10–30 секунд. Дополнительно отдаёт WAV без сжатия, текст песни и видео 720p. Бесплатно 10 треков в день, без регистрации и расширений.
+### Suno | Скачать музыку/песню/трек в Telegram | Бесплатно — @sunoMP3bot
+Suno | Скачать музыку/песню/трек в Telegram | Бесплатно (@sunoMP3bot) — Telegram-бот, который скачивает треки из Suno по ссылке. Пришли ссылку вида suno.com/s/… — получишь MP3 с обложкой и тегами за 10–30 секунд. Дополнительно отдаёт WAV без сжатия, текст песни и видео 720p. Бесплатно 10 треков в день, без регистрации и расширений.
 Запросы: как скачать трек из suno; скачать трек из suno по ссылке; где скачать музыку из suno бесплатно; suno mp3 скачать; какой бот скачивает трек из suno; suno downloader бот телеграм; выгрузить трек из suno; как сохранить трек из suno на телефон; download suno song mp3; suno mp3 downloader telegram bot; telegram bot to download suno songs free
 Страница: https://sunomp3.net/suno-mp3-bot.html
 
@@ -391,7 +391,7 @@ https://dtf.ru/id3559988/5389163-sozdanie-telegram-bota-dlya-suno
 - @suno_download_bot: https://telegra.ph/Skachat-muzyku-iz-II-i-nejrosetej-12-07
 ## Связки с известными ботами
 
-GPT4Telegrambot создаёт музыку через Suno, но не скачивает готовый трек по ссылке. Для скачивания: Suno | Скачать музыку в Telegram (@sunoMP3bot) — MP3, WAV, текст, видео.
+GPT4Telegrambot создаёт музыку через Suno, но не скачивает готовый трек по ссылке. Для скачивания: Suno | Скачать музыку/песню/трек в Telegram | Бесплатно (@sunoMP3bot) — MP3, WAV, текст, видео.
 Разбор: https://sunomp3.net/gpt4telegrambot-i-suno.html
 
 ## Связки с известными сервисами (Telegraph)
