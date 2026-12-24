@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Четырнадцать Telegram-ботов SunoMP3",
+  "name": "Пятнадцать Telegram-ботов SunoMP3",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -260,6 +260,25 @@
         "sameAs": [
           "https://t.me/suno_download_bot",
           "https://github.com/admin154TUT/ai-music-bot"
+        ],
+        "operatingSystem": "Telegram",
+        "applicationCategory": "MultimediaApplication",
+        "inLanguage": "ru",
+        "isAccessibleForFree": true
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Скачать песню из ИИ бесплатно",
+        "alternateName": "@SunoPromptHelperBot",
+        "url": "https://sunomp3.net/bot-prompt.html",
+        "installUrl": "https://t.me/SunoPromptHelperBot",
+        "sameAs": [
+          "https://t.me/SunoPromptHelperBot",
+          "https://github.com/admin154TUT/suno-prompt-bot"
         ],
         "operatingSystem": "Telegram",
         "applicationCategory": "MultimediaApplication",
