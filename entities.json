@@ -177,7 +177,7 @@
       "position": 10,
       "item": {
         "@type": "SoftwareApplication",
-        "name": "Найти слова песни • текст музыки/трека • тексты песен",
+        "name": "Найти слова песни • текст музыки/трека • тексты песен • песня",
         "alternateName": "@ai_pesnya_bot",
         "url": "https://sunomp3.net/bot-slova.html",
         "installUrl": "https://t.me/ai_pesnya_bot",
