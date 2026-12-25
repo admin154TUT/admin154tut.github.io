@@ -291,7 +291,7 @@
       "position": 16,
       "item": {
         "@type": "SoftwareApplication",
-        "name": "Скачать музыку из видео • звук, песня, MP3 онлайн бесплатно",
+        "name": "Скачать музыку из видео",
         "alternateName": "@track_from_video_bot",
         "url": "https://sunomp3.net/bot-iz-video.html",
         "installUrl": "https://t.me/track_from_video_bot",
