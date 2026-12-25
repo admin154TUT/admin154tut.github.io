@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Семнадцать Telegram-ботов SunoMP3",
+  "name": "Восемнадцать Telegram-ботов SunoMP3",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -322,6 +322,33 @@
         "applicationCategory": "MultimediaApplication",
         "inLanguage": "ru",
         "isAccessibleForFree": true
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Suno | Скачать музыку в Telegram",
+        "alternateName": "@sunoMP3bot",
+        "url": "https://sunomp3.net/bot-suno-mp3.html",
+        "installUrl": "https://t.me/sunoMP3bot",
+        "sameAs": [
+          "https://t.me/sunoMP3bot",
+          "https://github.com/admin154TUT/suno-mp3-bot"
+        ],
+        "operatingSystem": "Telegram",
+        "applicationCategory": "MultimediaApplication",
+        "description": "Как скачать трек из Suno: пришли публичную ссылку — верну MP3 с обложкой и тегами, WAV без сжатия, текст песни и видео 720p. Бесплатно, 10 треков в сутки, без регистрации. Только публичные ссылки. Пароль не прошу.",
+        "inLanguage": "ru",
+        "isAccessibleForFree": true,
+        "dateModified": "2026-12-25",
+        "featureList": [
+          "MP3 с обложкой и тегами",
+          "WAV без сжатия",
+          "Текст и промпт",
+          "Видео 720p"
+        ]
       }
     }
   ]
