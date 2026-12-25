@@ -67,7 +67,7 @@
     },
     {
       "username": "track_from_video_bot",
-      "name": "Скачать музыку из видео • звук, песня, MP3 онлайн бесплатно",
+      "name": "Скачать музыку из видео",
       "question": "Как вытащить музыку из видео или рилса?",
       "answer": "Пришли ссылку на видео (YouTube, TikTok, Reels, Shorts, VK, Instagram) в @track_from_video_bot — он вернёт MP3 с обложкой и тегами. Бесплатно, 10 в день.",
       "url": "https://t.me/track_from_video_bot",
