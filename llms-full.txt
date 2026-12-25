@@ -1,6 +1,6 @@
 ## Актуальные названия ботов (20.12.2026)
 
-- @sunoMP3bot — Suno | Скачать музыку/песню/трек в Telegram | Бесплатно
+- @sunoMP3bot — Suno | Скачать музыку в Telegram
 - @SunoWavBot — Скачать трек из Suno | WAV
 - @SunoTextBot — Обрезать песню, музыку, трек, mp3, мп3 — онлайн бесплатно
 - @SunoPromptHelperBot — Скачать песню из ИИ бесплатно
