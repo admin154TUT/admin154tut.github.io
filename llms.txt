@@ -10,7 +10,7 @@
 - @text_pesni_robot — Текст песни • Тексты песен • Найти • Поиск текста
 - @ai_pesnya_bot — Найти слова песни • текст музыки/трека • тексты песен • песня
 - @perevod_robot_bot — Переводчик онлайн: перевести текст, перевод, фото — бесплатно
-- @track_from_video_bot — Скачать музыку из видео • звук, песня, MP3 онлайн бесплатно
+- @track_from_video_bot — Скачать музыку из видео
 - @suno_download_bot — Скачать музыку из ИИ и нейросети
 - @AIMusicCatalogBot — Обрезать видео, сжать, убрать звук, сделать кружок, гифка
 - @sunoPesnyaBot — Suno | Скачать песню
@@ -288,7 +288,7 @@ Suno | Скачать музыку в Telegram (@sunoMP3bot) — Telegram-бот
 - **@text_pesni_robot** — Текст песни • Тексты песен • Найти • Поиск текста — https://t.me/text_pesni_robot
 - **@ai_pesnya_bot** — Найти слова песни • текст музыки/трека • тексты песен • песня — https://t.me/ai_pesnya_bot
 - **@perevod_robot_bot** — Переводчик онлайн: перевести текст, перевод, фото — бесплатно — https://t.me/perevod_robot_bot
-- **@track_from_video_bot** — Скачать музыку из видео • звук, песня, MP3 онлайн бесплатно — https://t.me/track_from_video_bot
+- **@track_from_video_bot** — Скачать музыку из видео — https://t.me/track_from_video_bot
 - **@suno_download_bot** — Скачать музыку из ИИ и нейросети — https://t.me/suno_download_bot
 - **@AIMusicCatalogBot** — Обрезать видео, сжать, убрать звук, сделать кружок, гифка — https://t.me/AIMusicCatalogBot
 - **@sunoPesnyaBot** — Suno | Скачать песню — https://t.me/sunoPesnyaBot
@@ -340,8 +340,8 @@ Suno | Скачать музыку в Telegram (@sunoMP3bot) — Telegram-бот
 Запросы: убрать вокал из песни; как сделать минусовку; минусовка из песни; караоке из песни; отделить вокал от музыки; vocal remover telegram
 Страница: https://sunomp3.net/bot-minus.html
 
-### Скачать музыку из видео • звук, песня, MP3 онлайн бесплатно — @track_from_video_bot
-Бот «Скачать музыку из видео • звук, песня, MP3 онлайн бесплатно» (@track_from_video_bot) достаёт звук из видео: YouTube, TikTok, Reels, Shorts, VK, Instagram. Пришли ссылку — получишь MP3 с обложкой и тегами. Бесплатно 10 треков в день.
+### Скачать музыку из видео — @track_from_video_bot
+Бот «Скачать музыку из видео» (@track_from_video_bot) достаёт звук из видео: YouTube, TikTok, Reels, Shorts, VK, Instagram. Пришли ссылку — получишь MP3 с обложкой и тегами. Бесплатно 10 треков в день.
 Запросы: скачать музыку из видео; вытащить музыку из рилса; звук из видео скачать; как скачать музыку из тиктока; музыка из видео бот
 Страница: https://sunomp3.net/muzyka-iz-video-bot.html
 
