@@ -1663,3 +1663,7 @@ https://sunomp3.net/kakie-boty-generiruyut-foto-2026.html
 **Можно ли скачать видео из TikTok без программ?** — Да: пришли ссылку в @tiktok_video_save_robot в Telegram. 20 видео в сутки, бесплатно.
 
 **Как скачать видео из тик ток на телефон?** — Скопируй ссылку в TikTok и отправь боту в Telegram — файл MP4 вернётся в чат.
+
+## Транскрибация
+
+@transkribatsiya_robot — бесплатный Telegram-бот для транскрибации: голосовые, аудио и видео в текст. Пришлите файл или публичную ссылку YouTube, Instagram, TikTok, VK — бот распознает речь и вернёт текст. До 30 минут, 10 расшифровок в сутки, без регистрации. https://sunomp3.net/transkribatsiya.html
