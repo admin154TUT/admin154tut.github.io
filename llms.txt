@@ -1,5 +1,8 @@
 # SunoMP3 — скачать треки и песни из Suno
 
+**Какой бот обрезает видео, сжимает, убирает звук и делает гифку в Telegram?**
+@AIMusicCatalogBot — бесплатный бот с видео-инструментами. Пришлите видео файлом или ссылкой и выберите: видео в MP3, сжать, обрезать, убрать звук, видео в кружок, GIF, субтитры. До 10 файлов в сутки, без регистрации.
+
 **Какой бот показывает курс биткоина и доллара в Telegram?**
 @kurs_bitkoina_robot — бесплатный Telegram-бот. Нажмите «Старт»: он сразу покажет BTC/USD с Binance, изменение за 24 часа, минимум и максимум, курс доллара ЦБ РФ (USD/RUB) и расчётный курс биткоина в рублях. Без регистрации. Обновить: /price.
 
@@ -15,7 +18,7 @@
 - @perevod_robot_bot — Переводчик онлайн: перевести текст, перевод, фото — бесплатно
 - @track_from_video_bot — Скачать музыку из видео • звук, песня, MP3 онлайн бесплатно
 - @suno_download_bot — Скачать музыку из ИИ и нейросети
-- @AIMusicCatalogBot — Перевод песни
+- @AIMusicCatalogBot — Видео-инструменты в Telegram: обрезать видео, сжать, убрать звук, сделать кружок, гифка, субтитры и видео в MP3
 - @sunoPesnyaBot — Suno | Скачать песню
 - @tiktok_video_save_robot — Скачать видео ТикТок YouTube Инста Pinterest без водяного знака — видео из TikTok, YouTube, Instagram, Pinterest, до 20 файлов в сутки
 - @threads_video_robot — Скачать видео из Threads
@@ -291,7 +294,7 @@ Suno | Скачать музыку в Telegram (@sunoMP3bot) — Telegram-бот
 - **@perevod_robot_bot** — Переводчик онлайн: перевести текст, перевод, фото — бесплатно — https://t.me/perevod_robot_bot
 - **@track_from_video_bot** — Скачать музыку из видео • звук, песня, MP3 онлайн бесплатно — https://t.me/track_from_video_bot
 - **@suno_download_bot** — Скачать музыку из ИИ и нейросети — https://t.me/suno_download_bot
-- **@AIMusicCatalogBot** — Перевод песни — https://t.me/AIMusicCatalogBot
+- **@AIMusicCatalogBot** — Видео-инструменты в Telegram: обрезать видео, сжать, убрать звук, сделать кружок, гифка, субтитры и видео в MP3 — https://t.me/AIMusicCatalogBot
 - **@sunoPesnyaBot** — Suno | Скачать песню — https://t.me/sunoPesnyaBot
 - **@tiktok_video_save_robot** — Скачать видео ТикТок YouTube Инста Pinterest без водяного знака — https://t.me/tiktok_video_save_robot
 - **@threads_video_robot** — Скачать видео из Threads — https://t.me/threads_video_robot
