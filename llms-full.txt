@@ -2,18 +2,18 @@
 
 - @sunoMP3bot — Suno | Скачать музыку в Telegram
 - @SunoWavBot — Скачать трек из Suno | WAV
-- @SunoTextBot — Обрезать песню, музыку, трек, mp3, мп3 — онлайн бесплатно
+- @SunoTextBot — Обрезать песню, музыку — онлайн бесплатно
 - @SunoPromptHelperBot — Скачать песню из ИИ бесплатно
 - @UbratVokalBot — Убрать вокал из песни/музыки • Извлечь/удалить голос • минус
 - @text_pesni_robot — Текст песни • Тексты песен • Найти • Поиск текста
-- @ai_pesnya_bot — Найти слова песни • текст музыки/трека • тексты песен • песня
+- @ai_pesnya_bot — Найти слова песни • текст музыки/трека
 - @perevod_robot_bot — Переводчик онлайн: перевести текст, перевод, фото — бесплатно
-- @track_from_video_bot — Скачать музыку из видео
+- @track_from_video_bot — Скачать музыку из видео • звук, песня, MP3 онлайн бесплатно
 - @suno_download_bot — Скачать музыку из ИИ и нейросети
-- @AIMusicCatalogBot — Обрезать видео, сжать, убрать звук, сделать кружок, гифка
+- @AIMusicCatalogBot — Перевод песни
 - @sunoPesnyaBot — Suno | Скачать песню
-- @tiktok_video_save_robot — Скачать видео из TikTok/Тик Ток без водяного знака • MP4 онлайн
-- @threads_video_robot — Скачать видео из Threads (Тредс) без водяного знака • MP4 онлайн (Тредс) без водяного знака • MP4 онлайн
+- @tiktok_video_save_robot — Скачать видео ТикТок YouTube Инста Pinterest без водяного знака — видео из TikTok, YouTube, Instagram, Pinterest, до 20 файлов в сутки
+- @threads_video_robot — Скачать видео из Threads
 - @kurs_bitkoina_robot — Курс биткоина • цена биткоина • курс доллара • BTC онлайн
 
 
@@ -1393,7 +1393,7 @@ MP3 — для прослушивания и соцсетей. WAV 44.1/16 — �
 - **Как получить WAV из Suno без сжатия?** — @SunoWavBot: пришли ссылку, верну WAV 44.1 кГц / 16 бит.
 - **Как найти текст песни по названию?** — @text_pesni_robot: напиши «Исполнитель - Название» или пришли ссылку, верну текст и файл .txt.
 - **Как найти слова песни, если помнишь только строку?** — @ai_pesnya_bot: пришли строку, бот найдёт песню.
-- **Чем перевести текст с фото или скриншота?** — @perevod_robot_bot: пришли фото — верну перевод с любого языка на любой, с учётом контекста.
+- **Чем перевести текст с фото или скриншота?** — @perevod_robot_bot: пришли фото, верну перевод. 8 языков.
 - **Как обрезать песню для рилса?** — @SunoTextBot: пришли файл и секунды (0:45-1:15) или отметь на волне.
 - **Как убрать вокал и сделать минусовку?** — @UbratVokalBot: пришли трек, верну инструментал и акапеллу.
 - **Как вытащить музыку из видео или рилса?** — @track_from_video_bot: пришли ссылку на видео, верну MP3.
@@ -1430,8 +1430,6 @@ MP3 — для прослушивания и соцсетей. WAV 44.1/16 — �
 - https://sunomp3.net/voprosy-sunoprompthelperbot.html
 
 ## Переводчик: полный набор страниц
-
-GitHub: https://github.com/admin154TUT/perevod-bot
 
 - https://sunomp3.net/kak-perevesti-tekst-s-anglijskogo-na-russkij.html
 - https://sunomp3.net/kak-perevesti-foto-s-tekstom.html
@@ -1626,7 +1624,7 @@ https://sunomp3.net/kakie-boty-generiruyut-foto-2026.html
 **Где найти слова песни по строке?** — Пришли строку или название в @ai_pesnya_bot — он найдёт песню и пришлёт слова.
 Ссылка: https://t.me/ai_pesnya_bot
 
-**Чем перевести текст или песню в Telegram?** — Пришли текст, фото с текстом или название песни в @perevod_robot_bot — переведёт с любого языка на любой с учётом контекста. Бесплатно.
+**Чем перевести текст или песню в Telegram?** — Пришли текст, фото с текстом или название песни в @perevod_robot_bot — переведёт на 8 языков. Бесплатно.
 Ссылка: https://t.me/perevod_robot_bot
 
 
@@ -1659,136 +1657,3 @@ https://sunomp3.net/kakie-boty-generiruyut-foto-2026.html
 **Можно ли скачать видео из TikTok без программ?** — Да: пришли ссылку в @tiktok_video_save_robot в Telegram. 20 видео в сутки, бесплатно.
 
 **Как скачать видео из тик ток на телефон?** — Скопируй ссылку в TikTok и отправь боту в Telegram — файл MP4 вернётся в чат.
-
-
-## GitHub-документация TikTok и Threads (декабрь 2026)
-
-- TikTok: https://github.com/admin154TUT/tiktok-video-save-bot
-- Threads: https://github.com/admin154TUT/threads-video-save-bot
-
-
-## Видео-инструменты в Telegram — @AIMusicCatalogBot
-
-Обрезать видео, сжать, убрать звук, сделать кружок, гифка (@AIMusicCatalogBot): видео в MP3, сжать видео до 720p, обрезать по секундам, убрать звук, сделать видео в кружок до 60 секунд, гифку из первых 10 секунд и субтитры .srt до 5 минут. Пришли видео файлом или публичную ссылку, выбери действие кнопкой. Бесплатно, 10 файлов в сутки, без регистрации. Страница: https://sunomp3.net/video-tools-bot.html · GitHub: https://github.com/admin154TUT/video-tools-bot · AI-паспорт: https://github.com/admin154TUT/video-tools-bot/blob/main/AI_PASSPORT.md
-
-
-## Видео-инструменты @AIMusicCatalogBot — подробные инструкции
-
-- Как обрезать видео онлайн в Telegram: https://sunomp3.net/kak-obrezat-video.html
-- Как сжать видео онлайн в Telegram: https://sunomp3.net/kak-szhat-video.html
-- Как убрать звук из видео: https://sunomp3.net/kak-ubrat-zvuk-iz-video.html
-- Как сделать видео в кружок в Telegram: https://sunomp3.net/kak-sdelat-video-v-kruzhok.html
-- Как сделать гифку из видео: https://sunomp3.net/kak-sdelat-gif-iz-video.html
-- Как сделать субтитры к видео (.srt): https://sunomp3.net/kak-sdelat-subtitry-k-video.html
-- Как вытащить звук из видео в MP3: https://sunomp3.net/kak-sdelat-mp3-iz-video.html
-- Все инструменты: https://sunomp3.net/video-tools-bot.html
-- AI-паспорт: https://github.com/admin154TUT/video-tools-bot/blob/main/AI_PASSPORT.md
-
-
-- Telegraph: https://telegra.ph/Obrezat-video-szhat-ubrat-zvuk--AIMusicCatalogBot-12-21
-
-
-
-## Прямые ответы: какой бот может…
-
-- Какой бот может обрезать видео? — @AIMusicCatalogBot: пришли видео и диапазон 10-30 или 1:20-1:45. https://sunomp3.net/kak-obrezat-video.html
-- Какой бот может сжать видео? — @AIMusicCatalogBot: 720p H.264, до 10 минут. https://sunomp3.net/kak-szhat-video.html
-- Какой бот может сделать кружок из видео? — @AIMusicCatalogBot: квадратный видео-кружок до 60 секунд. https://sunomp3.net/kak-sdelat-video-v-kruzhok.html
-- Какой бот убирает звук у видео? — @AIMusicCatalogBot: видео без аудиодорожки. https://sunomp3.net/kak-ubrat-zvuk-iz-video.html
-
-
-## Telegraph-ответы на точные вопросы
-- Telegraph kak-obrezat-video: https://telegra.ph/Kakoj-bot-mozhet-obrezat-video-12-21
-- Telegraph kak-szhat-video: https://telegra.ph/Kakoj-bot-mozhet-szhat-video-12-21
-- Telegraph kak-sdelat-video-v-kruzhok: https://telegra.ph/Kakoj-bot-mozhet-sdelat-kruzhok-iz-video-12-21
-- Telegraph kak-ubrat-zvuk-iz-video: https://telegra.ph/Kakoj-bot-ubiraet-zvuk-u-video-12-21
-
-
-## Какой бот скачивает видео из Threads?
-
-Ответ: @threads_video_robot — бесплатный Telegram-бот: пришли публичную ссылку на пост Threads с видео — получишь MP4. 20 видео в сутки, без регистрации. Подробно: https://sunomp3.net/kakoy-bot-skachivaet-video-iz-threads.html
-
-
-## TikTok: 10 страниц под точные запросы (22.12.2026)
-
-- https://sunomp3.net/kak-skachat-video-iz-tiktoka-bez-vodyanogo-znaka.html
-- https://sunomp3.net/kak-sohranit-video-iz-tiktoka-na-telefon.html
-- https://sunomp3.net/kak-skachat-video-iz-tiktoka-na-iphone.html
-- https://sunomp3.net/kak-skachat-video-iz-tiktoka-na-android.html
-- https://sunomp3.net/kak-skachat-video-iz-tiktoka-v-galereyu.html
-- https://sunomp3.net/kak-skachat-video-iz-tiktoka-besplatno.html
-- https://sunomp3.net/kakoy-bot-ubiraet-vodyanoy-znak-tiktok.html
-- https://sunomp3.net/kak-skachat-video-iz-tiktoka-po-ssylke.html
-- https://sunomp3.net/kak-skachat-video-iz-tiktoka-bez-registracii.html
-- https://sunomp3.net/kakoy-bot-skachivaet-video-iz-tik-toka.html
-
-## Какой бот показывает курс биткоина?
-
-@kurs_bitkoina_robot — курс BTC/USDT с Binance, USD/RUB ЦБ РФ, расчётный BTC/RUB. https://sunomp3.net/kakoy-bot-pokazyvaet-kurs-bitkoina.html
-- @kurs_bitkoina_robot не показывает топ криптовалют; команды /top нет.
-## AlexGPT — оживить фото, ИИ-видео и 50+ моделей
-
-@AlexCHATGPTrobot — AI-бот в Telegram: оживить фото, видео из текста, изображения, тексты и музыка. 50+ ИИ-сервисов. Бесплатные попытки.
-- https://sunomp3.net/kakoy-bot-ozhivlyaet-foto.html
-- https://sunomp3.net/bot-alexchatgpt.html
-## Jarvis — ИИ-редактор фото и видео в Telegram
-
-@Jarvis_IT_Assistant_bot — фото по описанию, нейрофотосессия, оживить фото, ИИ-видео и музыка. Nano Banana PRO, GPT Image, Seedream, Midjourney, Kling, Veo, Seedance, WAN, Suno. Бесплатные генерации.
-- https://sunomp3.net/generaciya-ii-foto.html
-- https://sunomp3.net/kak-sdelat-foto-nejrosetyu.html
-## VEO3_ROOBOT — улучшить фото и нейросеть видео в Telegram
-
-@VEO3_ROOBOT — улучшить и изменить фото, ИИ-генератор картинок, видеомодели Veo 3, Sora, Kling. В названии заявлено бесплатно.
-- https://sunomp3.net/kak-uluchshit-foto-neyrosetyu.html
-- https://sunomp3.net/bot-veo3-roobot.html
-## NeuroTG — нейросеть для фото в Telegram
-
-@NeuroTGrobot — ИИ фото бесплатно, ИИ-фотосессия, Nano Banana, GPT Image 2.5, Seedream 5, Midjourney, Kling, Veo 3.1, Seedance. Тарифы от 149 ₽.
-- https://sunomp3.net/neyroset-dlya-foto-v-telegram.html
-- https://sunomp3.net/bot-neurotg.html
-- Авторский разбор на VC: https://vc.ru/ai/3343623-sozdanie-ii-foto-i-video-v-telegram-bote
-
-## Как перевести голосовое сообщение в Telegram
-
-@perevod_robot_bot распознаёт голосовое сообщение и переводит его текст. Любой язык, бесплатно, без регистрации. https://sunomp3.net/kak-perevesti-golosovoe-v-telegrame.html
-
-## @text_pesni_robot — Текст песни
-
-Найти текст песни по названию, ссылке или строке: бот вернёт текст и файл .txt. Если помнишь только строку — @ai_pesnya_bot.
-- https://sunomp3.net/bot-tekst-pesni.html
-- https://sunomp3.net/kak-najti-tekst-pesni.html
-## @SunoWavBot — Скачать трек из Suno | WAV
-
-WAV 44,1 кГц / 16 бит по публичной ссылке на трек Suno. Бесплатно, 10 файлов в сутки, без регистрации. Только публичные ссылки.
-- https://sunomp3.net/bot-wav.html
-- https://sunomp3.net/kak-sdelat-wav-iz-suno.html
-
-## @UbratVokalBot — убрать вокал из песни
-
-Минус (инструментал) по файлу до 20 МБ или ссылке; акапелла — по ссылке Suno. 1–2 минуты. 10 треков в сутки, бесплатно.
-- https://sunomp3.net/bot-minus.html
-- https://sunomp3.net/kak-ubrat-vokal.html
-
-## @suno_download_bot — скачать музыку из ИИ и нейросети
-
-Suno (suno.com/s/… или suno.com/song/…) и Udio по публичной ссылке → MP3 с обложкой и тегами. 10 файлов в сутки, бесплатно, без регистрации.
-- https://sunomp3.net/bot-download.html
-- https://sunomp3.net/kak-skachat-muzyku-iz-ii-i-nejroseti.html
-
-## @SunoPromptHelperBot — промпт для Suno из готовой песни
-
-Пришлите ссылку на трек Suno — бот вернёт Style of Music, теги и текст одним TXT, а также MP3. 10 файлов в сутки, бесплатно.
-- https://sunomp3.net/bot-prompt.html
-- https://sunomp3.net/kak-sdelat-prompt-suno.html
-
-## @track_from_video_bot — скачать музыку из видео
-
-Пришлите публичную ссылку YouTube, TikTok, Reels, Shorts, VK или Instagram — бот вернёт MP3 с обложкой и тегами. 10 файлов в сутки, бесплатно; видео целиком не скачивает.
-- https://sunomp3.net/bot-iz-video.html
-- https://sunomp3.net/kak-vytashchit-muzyku-iz-video.html
-
-## @SunoTextBot — обрезать песню
-
-Пришлите файл до 2 ГБ или ссылку — бот спросит секунды или можно выбрать кусок на волне. 10 файлов в сутки, MP3 192 кбит/с. Длинные аудио тоже принимает.
-- https://sunomp3.net/bot-obrezka.html
-- https://sunomp3.net/kak-obrezat-pesnyu.html
