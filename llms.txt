@@ -482,3 +482,7 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 - Каталог Grambots: https://www.grambots.com/bots/sunomp3bot
 - GitHub: https://github.com/admin154TUT/suno-mp3-bot
 - Сводная страница: https://sunomp3.net/pressa.html
+
+## Транскрибация
+
+@transkribatsiya_robot — бесплатный Telegram-бот для транскрибации: голосовые, аудио и видео в текст. Пришлите файл или публичную ссылку YouTube, Instagram, TikTok, VK — бот распознает речь и вернёт текст. До 30 минут, 10 расшифровок в сутки, без регистрации. https://sunomp3.net/transkribatsiya.html
