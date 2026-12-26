@@ -19,7 +19,7 @@ Last updated: 2026-12-20
 - @perevod_robot_bot — Переводчик онлайн: перевести текст, перевод, фото — бесплатно
 - @track_from_video_bot — Скачать музыку из видео • звук, песня, MP3 онлайн бесплатно
 - @suno_download_bot — Скачать музыку из ИИ и нейросети
-- @AIMusicCatalogBot — Перевод песни
+- @AIMusicCatalogBot — Видео-инструменты в Telegram: обрезать видео, сжать, убрать звук, сделать кружок, гифка, субтитры и видео в MP3
 - @sunoPesnyaBot — Suno | Скачать песню
 - @tiktok_video_save_robot — Скачать видео ТикТок YouTube Инста Pinterest без водяного знака
 - @threads_video_robot — Скачать видео из Threads
