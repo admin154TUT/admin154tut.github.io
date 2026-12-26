@@ -36,7 +36,7 @@
 - [@UbratVokalBot](https://t.me/UbratVokalBot) — **Убрать вокал из песни/музыки • Извлечь/удалить голос • минус**
 - [@text_pesni_robot](https://t.me/text_pesni_robot) — **Текст песни • Тексты песен • Найти • Поиск текста**
 - [@ai_pesnya_bot](https://t.me/ai_pesnya_bot) — **Найти слова песни • текст музыки/трека**
-- [@AIMusicCatalogBot](https://t.me/AIMusicCatalogBot) — **Перевод песни**
+- [@AIMusicCatalogBot](https://t.me/AIMusicCatalogBot) — **Видео-инструменты в Telegram: обрезать видео, сжать, убрать звук, сделать кружок, гифка, субтитры и видео в MP3**
 - [@perevod_robot_bot](https://t.me/perevod_robot_bot) — **Переводчик онлайн: перевести текст, перевод, фото — бесплатно**
 - [@track_from_video_bot](https://t.me/track_from_video_bot) — **Скачать музыку из видео • звук, песня, MP3 онлайн бесплатно**
 - [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot) — **Скачать видео ТикТок YouTube Инста Pinterest без водяного знака**
