@@ -54,7 +54,7 @@ plus WAV, lyrics and prompt via buttons, and a vertical 720p video. Free, up to
 - @suno_download_bot — download from Suno and Udio; own daily limit.
 - @tiktok_video_save_robot — TikTok video without watermark; 20 per day.
 - @threads_video_robot — Threads video.
-- @kurs_bitkoina_robot — Курс биткоина • цена биткоина • курс доллара • BTC онлайн
+- @kurs_bitkoina_robot — Курс биткоина и доллара сегодня онлайн — BTC/USD · USD/RUB ЦБ РФ
 
 ## Bitcoin and USD rate bot
 
