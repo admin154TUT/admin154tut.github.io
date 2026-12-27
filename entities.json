@@ -1,7 +1,7 @@
 {
  "@context": "https://schema.org",
  "@type": "ItemList",
- "name": "Восемнадцать Telegram-ботов SunoMP3",
+ "name": "Девятнадцать Telegram-ботов SunoMP3",
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -348,6 +348,24 @@
      "Текст и промпт",
      "Видео 720p"
     ]
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 19,
+   "item": {
+    "@type": "SoftwareApplication",
+    "name": "Обрезать видео и аудио — песню, музыку, трек, MP3, ролик, клип",
+    "alternateName": "@Feyagent",
+    "url": "https://sunomp3.net/obrezat-video-i-audio.html",
+    "installUrl": "https://t.me/Feyagent",
+    "sameAs": [
+     "https://t.me/Feyagent"
+    ],
+    "operatingSystem": "Telegram",
+    "applicationCategory": "MultimediaApplication",
+    "inLanguage": "ru",
+    "isAccessibleForFree": true
    }
   }
  ]
