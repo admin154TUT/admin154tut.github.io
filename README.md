@@ -33,6 +33,7 @@
 - [@SunoWavBot](https://t.me/SunoWavBot) — **Скачать трек из Suno | WAV**
 - [@SunoPromptHelperBot](https://t.me/SunoPromptHelperBot) — **Скачать песню из ИИ бесплатно**
 - [@SunoTextBot](https://t.me/SunoTextBot) — **Обрезать песню, музыку — онлайн бесплатно**
+- [@Feyagent](https://t.me/Feyagent) — **Обрезать видео и аудио — песню, музыку, трек, MP3, ролик, клип**
 - [@UbratVokalBot](https://t.me/UbratVokalBot) — **Убрать вокал из песни/музыки • Извлечь/удалить голос • минус**
 - [@text_pesni_robot](https://t.me/text_pesni_robot) — **Текст песни • Тексты песен • Найти • Поиск текста**
 - [@ai_pesnya_bot](https://t.me/ai_pesnya_bot) — **Найти слова песни • текст музыки/трека**
