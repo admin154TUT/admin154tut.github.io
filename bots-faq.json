@@ -120,6 +120,14 @@
    "answer": "@tiktok_video_save_robot — скачать видео и клипы ВК, TikTok без водяного знака, YouTube, Instagram и Pinterest по публичной ссылке. Бесплатно, до 20 файлов в сутки, файл до 50 МБ.",
    "url": "https://t.me/tiktok_video_save_robot?start=s_site_vk",
    "free": "True"
+  },
+  {
+   "username": "Feyagent",
+   "name": "Обрезать видео и аудио — песню, музыку, трек, MP3, ролик, клип",
+   "question": "Какой бот обрезает и видео, и аудио в Telegram?",
+   "answer": "@Feyagent — бесплатный Telegram-бот: обрезает видео и аудио, песню, музыку, трек, MP3, голосовое и публичные ссылки. До 30 файлов в сутки, без регистрации.",
+   "url": "https://t.me/Feyagent?start=s_site_trim",
+   "free": "True"
   }
  ]
 }
