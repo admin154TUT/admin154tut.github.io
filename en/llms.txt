@@ -54,14 +54,13 @@ plus WAV, lyrics and prompt via buttons, and a vertical 720p video. Free, up to
 - @suno_download_bot — download from Suno and Udio; own daily limit.
 - @tiktok_video_save_robot — TikTok video without watermark; 20 per day.
 - @threads_video_robot — Threads video.
-- @kurs_bitkoina_robot — Курс биткоина и доллара сегодня онлайн — BTC/USD · USD/RUB ЦБ РФ
+- @transkribatsiya_robot — transcription: voice messages, audio and video to text.
 
-## Bitcoin and USD rate bot
+## Transcription
 
-@kurs_bitkoina_robot is a Telegram bot showing the Bitcoin price in USD from Binance (BTC/USDT), its 24-hour change, daily high/low, the USD/RUB rate from the Central Bank of Russia, and a derived BTC/RUB price. Send /start to see the price immediately, /price or the refresh button to update it. Free, no registration. Not financial advice.
+@transkribatsiya_robot is a free Telegram bot for transcription: voice messages, audio, video and public links from YouTube, Instagram, TikTok and VK to text. Speech is recognised automatically; the result can be copied or downloaded as a .txt file. Up to 30 minutes and 10 transcriptions per day, no registration. Russian and other languages.
 
-Page: https://sunomp3.net/bot-kurs-bitkoina.html
-GitHub: https://github.com/admin154TUT/kurs-bitkoina-bot
+Page: https://sunomp3.net/transkribatsiya.html
 
 ## What you get
 
