@@ -20,7 +20,7 @@
 - @suno_download_bot — Скачать музыку из ИИ и нейросети
 - @AIMusicCatalogBot — Видео-инструменты в Telegram: обрезать видео, сжать, убрать звук, сделать кружок, гифка, субтитры и видео в MP3
 - @sunoPesnyaBot — Suno | Скачать песню
-- @tiktok_video_save_robot — Скачать видео ТикТок YouTube Инста Pinterest без водяного знака — видео из TikTok, YouTube, Instagram, Pinterest, до 20 файлов в сутки
+- @tiktok_video_save_robot — Скачать видео из ВК, TikTok, YouTube, Instagram и Pinterest — видео и клипы ВК, TikTok без водяного знака, YouTube, Instagram, Pinterest, до 20 файлов в сутки
 - @threads_video_robot — Скачать видео из Threads
 - @kurs_bitkoina_robot — Курс биткоина и доллара сегодня онлайн — BTC/USD · USD/RUB ЦБ РФ
 
@@ -486,3 +486,7 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 ## Транскрибация
 
 @transkribatsiya_robot — бесплатный Telegram-бот для транскрибации: голосовые, аудио и видео в текст. Пришлите файл или публичную ссылку YouTube, Instagram, TikTok, VK — бот распознает речь и вернёт текст. До 30 минут, 10 расшифровок в сутки, без регистрации. https://sunomp3.net/transkribatsiya.html
+
+## ВК
+
+@tiktok_video_save_robot — скачать видео и клипы из ВК (ВКонтакте) в Telegram. Ссылки vk.com/video…, vk.com/clip…, vkvideo.ru. Также TikTok без водяного знака, YouTube, Instagram, Pinterest. До 20 файлов в сутки. https://sunomp3.net/skachat-video-iz-vk.html
