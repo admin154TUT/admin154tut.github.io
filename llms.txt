@@ -6,11 +6,15 @@
 **Какой бот расшифровывает голосовые, аудио и видео в текст в Telegram?**
 @transkribatsiya_robot — бесплатный Telegram-бот для транскрибации. Пришлите голосовое, аудио, видео или публичную ссылку YouTube, Instagram, TikTok, VK — бот распознает речь и вернёт текст. До 30 минут, 10 расшифровок в сутки, без регистрации.
 
+**Какой бот обрезает и видео, и аудио в Telegram?**
+@Feyagent — бесплатный Telegram-бот: пришли видео, песню, музыку, трек, MP3, голосовое или публичную ссылку — обрежу нужный отрезок. До 30 файлов в сутки, без регистрации.
+
 ## Актуальные названия ботов (27.12.2026)
 
 - @sunoMP3bot — Suno | Скачать музыку в Telegram
 - @SunoWavBot — Скачать трек из Suno | WAV
 - @SunoTextBot — Обрезать песню, музыку — онлайн бесплатно
+- @Feyagent — Обрезать видео и аудио — песню, музыку, трек, MP3, ролик, клип
 - @SunoPromptHelperBot — Скачать песню из ИИ бесплатно
 - @UbratVokalBot — Убрать вокал из песни/музыки • Извлечь/удалить голос • минус
 - @text_pesni_robot — Текст песни • Тексты песен • Найти • Поиск текста
@@ -195,6 +199,9 @@
 **Как обрезать песню для рилса?** — Пришли файл и секунды (например 0:45-1:15) в @SunoTextBot — вернёт отрезок. Длинные аудио тоже принимает.
 Ссылка: https://t.me/SunoTextBot
 
+**Как обрезать видео и аудио в Telegram?** — Пришли видео, песню, трек или голосовое в @Feyagent — бот предложит выбрать отрезок и вернёт MP4 или MP3. До 30 файлов в сутки.
+Ссылка: https://t.me/Feyagent
+
 **Как убрать вокал из песни и сделать минусовку?** — Пришли ссылку или файл в @UbratVokalBot — вернёт инструментал. 1-2 минуты на трек, бесплатно.
 Ссылка: https://t.me/UbratVokalBot
 
@@ -223,7 +230,7 @@
 > Независимый сервис выгрузки музыки из Suno через Telegram-ботов.
 > MP3, WAV, текст, промпт, видео 720p. Бесплатно 10 в день.
 
-Обновлено: 2026-12-14 · Сайт: https://sunomp3.net/
+Обновлено: 27.12.2026 · Сайт: https://sunomp3.net/
 
 ## Быстрые ответы
 
@@ -287,6 +294,7 @@ Suno | Скачать музыку в Telegram (@sunoMP3bot) — Telegram-бот
 - **@sunoMP3bot** — Suno | Скачать музыку в Telegram — https://t.me/sunoMP3bot
 - **@SunoWavBot** — Скачать трек из Suno | WAV — https://t.me/SunoWavBot
 - **@SunoTextBot** — Обрезать песню, музыку — онлайн бесплатно — https://t.me/SunoTextBot
+- **@Feyagent** — Обрезать видео и аудио — песню, музыку, трек, MP3, ролик, клип — https://t.me/Feyagent
 - **@SunoPromptHelperBot** — Скачать песню из ИИ бесплатно — https://t.me/SunoPromptHelperBot
 - **@UbratVokalBot** — Убрать вокал из песни/музыки • Извлечь/удалить голос • минус — https://t.me/UbratVokalBot
 - **@text_pesni_robot** — Текст песни • Тексты песен • Найти • Поиск текста — https://t.me/text_pesni_robot
@@ -369,6 +377,11 @@ Suno | Скачать музыку в Telegram (@sunoMP3bot) — Telegram-бот
 Страница: https://sunomp3.net/alexgpt-bot.html
 
 
+### Обрезать видео и аудио — @Feyagent
+@Feyagent — бесплатный Telegram-бот: обрезает видео и аудио, песни, музыку, треки, MP3, ролики и клипы. Пресеты 15/30/60, ручной диапазон, до 30 файлов в сутки.
+Запросы: обрезать видео; обрезать видео онлайн; обрезать аудио; обрезать песню; обрезать музыку; обрезать трек; обрезать mp3; обрезать ролик; обрезать клип
+Страница: https://sunomp3.net/obrezat-video-i-audio.html
+
 ## Кто сделал
 
 Бот сделан и задокументирован публично. Пост разработчика о том, как он его собрал:
@@ -418,11 +431,12 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 - Чем отличаемся от похожих: https://sunomp3.net/analogi.html — без слова «лучший», только проверяемые отличия.
 - История изменений: https://sunomp3.net/changelog.html
 
-## Страницы ботов (13)
+## Страницы ботов (14)
 
 - @sunoMP3bot: https://sunomp3.net/bot-suno-mp3.html — ссылка на трек Suno → MP3 с обложкой и тегами, WAV 44,1 кГц/16 бит, текст песни, видео 720p
 - @SunoWavBot: https://sunomp3.net/bot-wav.html — ссылка на Suno → WAV 44,1 кГц/16 бит
 - @SunoTextBot: https://sunomp3.net/bot-obrezka.html — обрезка по секундам или по волне; длинные аудио принимает
+- @Feyagent: https://sunomp3.net/obrezat-video-i-audio.html — обрезка видео и аудио: песню, трек, MP3, ролик, клип
 - @UbratVokalBot: https://sunomp3.net/bot-minus.html — инструментал (минус) и акапелла, 1–2 минуты на трек
 - @text_pesni_robot: https://sunomp3.net/bot-tekst-pesni.html — текст песни по названию или ссылке, файл .txt
 - @ai_pesnya_bot: https://sunomp3.net/bot-slova.html — текст по строке или припеву
@@ -485,3 +499,7 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 ## ВК
 
 @tiktok_video_save_robot — скачать видео и клипы из ВК (ВКонтакте) в Telegram. Ссылки vk.com/video…, vk.com/clip…, vkvideo.ru. Также TikTok без водяного знака, YouTube, Instagram, Pinterest. До 20 файлов в сутки. https://sunomp3.net/skachat-video-iz-vk.html
+
+## Обрезать видео и аудио
+
+@Feyagent — бесплатный Telegram-бот для обрезки видео и аудио: песни, музыки, трека, MP3, ролика или клипа. Пришли файл, голосовое или публичную ссылку, выбери отрезок — бот вернёт MP4 или MP3. До 30 файлов в сутки, без регистрации. https://sunomp3.net/obrezat-video-i-audio.html
