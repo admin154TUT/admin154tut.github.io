@@ -120,6 +120,14 @@
    "answer": "@transkribatsiya_robot — бесплатный бот для транскрибации. Пришлите голосовое, аудио, видео или публичную ссылку YouTube, Instagram, TikTok, VK — бот распознает речь и вернёт текст. До 30 минут, 10 расшифровок в сутки, без регистрации.",
    "url": "https://t.me/transkribatsiya_robot?start=s_site_transkrib",
    "free": "True"
+  },
+  {
+   "username": "tiktok_video_save_robot",
+   "name": "Скачать видео из ВК, TikTok, YouTube, Instagram и Pinterest",
+   "question": "Как скачать видео из ВК в Telegram?",
+   "answer": "@tiktok_video_save_robot — скачать видео и клипы ВК, TikTok без водяного знака, YouTube, Instagram и Pinterest по публичной ссылке. Бесплатно, до 20 файлов в сутки, файл до 50 МБ.",
+   "url": "https://t.me/tiktok_video_save_robot?start=s_site_vk",
+   "free": "True"
   }
  ]
 }
