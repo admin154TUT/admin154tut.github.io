@@ -360,7 +360,8 @@
     "url": "https://sunomp3.net/obrezat-video-i-audio.html",
     "installUrl": "https://t.me/Feyagent",
     "sameAs": [
-     "https://t.me/Feyagent"
+     "https://t.me/Feyagent",
+     "https://github.com/admin154TUT/trim-audio-video-bot"
     ],
     "operatingSystem": "Telegram",
     "applicationCategory": "MultimediaApplication",
