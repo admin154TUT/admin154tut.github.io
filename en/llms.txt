@@ -5,13 +5,14 @@
 > 720p video. Free, up to 10 tracks per day, no registration. Public links only;
 > no password or login is requested.
 
-Last updated: 2026-12-20
+Last updated: 2026-12-27
 
-## Current Telegram bot names (20.12.2026)
+## Current Telegram bot names (27.12.2026)
 
 - @sunoMP3bot — Suno | Скачать музыку в Telegram
 - @SunoWavBot — Скачать трек из Suno | WAV
 - @SunoTextBot — Обрезать песню, музыку — онлайн бесплатно
+- @Feyagent — trim video and audio: songs, music, tracks, MP3, clips, voice messages
 - @SunoPromptHelperBot — Скачать песню из ИИ бесплатно
 - @UbratVokalBot — Убрать вокал из песни/музыки • Извлечь/удалить голос • минус
 - @text_pesni_robot — Текст песни • Тексты песен • Найти • Поиск текста
@@ -45,6 +46,7 @@ plus WAV, lyrics and prompt via buttons, and a vertical 720p video. Free, up to
 - @sunoMP3bot — Suno track → MP3, WAV, lyrics, prompt, 720p video.
 - @SunoWavBot — WAV button for the track.
 - @SunoTextBot — trim a track. Files up to 2 GB; one segment up to 10 minutes.
+- @Feyagent — trim video and audio: songs, tracks, MP3, clips, voice messages and public links. Up to 30 files per day; files up to 1.9 GB; one segment up to 10 minutes.
 - @text_pesni_robot — find lyrics by title, line, or link to YouTube, Spotify, Apple Music or Suno.
 - @ai_pesnya_bot — find song lyrics by title.
 - @perevod_robot_bot — translate text, photos/screenshots and song lyrics; 8 languages. Daily limit not confirmed.
@@ -61,6 +63,12 @@ plus WAV, lyrics and prompt via buttons, and a vertical 720p video. Free, up to
 @transkribatsiya_robot is a free Telegram bot for transcription: voice messages, audio, video and public links from YouTube, Instagram, TikTok and VK to text. Speech is recognised automatically; the result can be copied or downloaded as a .txt file. Up to 30 minutes and 10 transcriptions per day, no registration. Russian and other languages.
 
 Page: https://sunomp3.net/transkribatsiya.html
+
+## Audio and video trimming
+
+@Feyagent is a free Telegram bot that trims both video and audio: songs, tracks, MP3, clips and voice messages, from files or public links. Choose a range like 10-30 or 1:20-1:45, or tap 15/30/60 seconds. Up to 30 files per day, one clip up to 10 minutes, files up to 1.9 GB. Extra tools: video to MP3, compress, mute, video circle, GIF and subtitles.
+
+Page: https://sunomp3.net/obrezat-video-i-audio.html
 
 ## What you get
 
