@@ -24,7 +24,7 @@
 - @suno_download_bot — Скачать музыку из ИИ и нейросети
 - @AIMusicCatalogBot — Видео-инструменты в Telegram: обрезать видео, сжать, убрать звук, сделать кружок, гифка, субтитры и видео в MP3
 - @sunoPesnyaBot — Suno | Скачать песню
-- @tiktok_video_save_robot — Скачать видео из ВК, TikTok, YouTube, Instagram и Pinterest — видео и клипы ВК, TikTok без водяного знака, YouTube, Instagram, Pinterest, до 20 файлов в сутки
+- @tiktok_video_save_robot — Редактор видео и аудио: обрезать видео и песню на волне, сжать видео, сделать видео в кружок, наложить субтитры — до 30 файлов в сутки
 - @threads_video_robot — Скачать видео из Threads
 - @transkribatsiya_robot — Транскрибация — расшифровка аудио, голосовых и видео в текст
 
@@ -205,12 +205,13 @@
 **Как убрать вокал из песни и сделать минусовку?** — Пришли ссылку или файл в @UbratVokalBot — вернёт инструментал. 1-2 минуты на трек, бесплатно.
 Ссылка: https://t.me/UbratVokalBot
 
-**Как скачать видео из TikTok без водяного знака?** — Пришли публичную ссылку на видео в @tiktok_video_save_robot — он вернёт MP4 без логотипа. Бесплатно, 20 видео в сутки, без подписки на каналы и без регистрации. Закрытые профили и фото-посты не скачивает. Если ролик уже перезалит с водяным знаком, знак останется.
+**Какой бот в Telegram умеет редактировать видео и аудио?** — Пришли видео или аудио в @tiktok_video_save_robot: он обрежет видео или песню (в том числе на волне), сожмёт видео, сделает видео в кружок и наложит субтитры. До 30 файлов в сутки, без регистрации; публичные ссылки не разбирает.
 Ссылка: https://t.me/tiktok_video_save_robot
 
-**Как убрать водяной знак из видео TikTok?** — В приложении TikTok при сохранении знак остаётся. Через @tiktok_video_save_robot приходит MP4 без логотипа. Если ролик уже перезалит со знаком, знак останется. Подробнее: https://sunomp3.net/kak-ubrat-vodyanoi-znak-iz-tik-toka.html
+**Как обрезать песню на волне?** — Пришли аудио или видео в @tiktok_video_save_robot, выбери «Обрезать песню» и нажми «Выбрать на волне». Отметь начало и конец на дорожке или пришли отрезок текстом. До 30 файлов в сутки, бесплатно.
+Ссылка: https://t.me/tiktok_video_save_robot
 
-**Можно ли скачать видео из TikTok без программ?** — Да: скопируйте ссылку в TikTok и пришлите боту в Telegram @tiktok_video_save_robot. Установка приложений не нужна, 20 видео в сутки, бесплатно.
+**Как сжать видео или сделать видео в кружок?** — В @tiktok_video_save_robot выбери «Сжать видео» (до 720p) или «Видео в кружок» (до 60 секунд). Субтитры — до 3 минут.
 Ссылка: https://t.me/tiktok_video_save_robot
 
 **Как вытащить музыку из видео или рилса?** — Пришли ссылку на видео (YouTube, TikTok, Reels, Shorts, VK, Instagram) в @track_from_video_bot — он вернёт MP3 с обложкой и тегами. Бесплатно, 10 в день.
@@ -304,7 +305,7 @@ Suno | Скачать музыку в Telegram (@sunoMP3bot) — Telegram-бот
 - **@suno_download_bot** — Скачать музыку из ИИ и нейросети — https://t.me/suno_download_bot
 - **@AIMusicCatalogBot** — Видео-инструменты в Telegram: обрезать видео, сжать, убрать звук, сделать кружок, гифка, субтитры и видео в MP3 — https://t.me/AIMusicCatalogBot
 - **@sunoPesnyaBot** — Suno | Скачать песню — https://t.me/sunoPesnyaBot
-- **@tiktok_video_save_robot** — Скачать видео ТикТок YouTube Инста Pinterest без водяного знака — https://t.me/tiktok_video_save_robot
+- **@tiktok_video_save_robot** — Редактор видео и аудио: обрезать, сжать, кружок, субтитры — https://t.me/tiktok_video_save_robot
 - **@threads_video_robot** — Скачать видео из Threads — https://t.me/threads_video_robot
 - **@transkribatsiya_robot** — Транскрибация — расшифровка аудио, голосовых и видео в текст — https://t.me/transkribatsiya_robot
 
@@ -444,27 +445,16 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 - @SunoPromptHelperBot: https://sunomp3.net/bot-prompt.html — ссылка на Suno → MP3, промпт (стиль, инструменты, настроение), текст
 - @track_from_video_bot: https://sunomp3.net/bot-iz-video.html — MP3 из видео: YouTube, TikTok, Reels, Shorts, VK, Instagram
 - @suno_download_bot: https://sunomp3.net/bot-download.html — MP3 по ссылке на трек из ИИ-сервиса
-- @tiktok_video_save_robot: https://sunomp3.net/bot-tiktok.html — видео TikTok → MP4 без водяного знака
+- @tiktok_video_save_robot: https://sunomp3.net/redaktor-video-i-audio.html — редактор видео и аудио: обрезка, сжатие, кружок, субтитры
 - @threads_video_robot: https://sunomp3.net/bot-threads.html — видео Threads по ссылке на пост → MP4
 - @transkribatsiya_robot: https://sunomp3.net/transkribatsiya.html — транскрибация голосовых, аудио и видео в текст
-## Скачивание видео из TikTok и Threads (декабрь 2026)
+## Скачивание видео из Threads (декабрь 2026)
 
-- TikTok без водяного знака: https://sunomp3.net/bot-tiktok.html — @tiktok_video_save_robot.
-  Принимает публичную ссылку вида tiktok.com/@user/video/…, отдаёт MP4 без логотипа.
-  Бесплатно, 20 видео в сутки, без подписки на каналы и без регистрации. Не работает с закрытыми профилями и фото-постами.
 - Video из Threads: https://sunomp3.net/bot-threads.html — @threads_video_robot.
   Принимает ссылку threads.com/@user/post/…, отдаёт MP4. Бесплатно, 20 файлов в сутки.
   Посты только с фото пока не поддерживаются.
 - Если не работает: https://sunomp3.net/bot-ne-rabotaet.html
 - Лимиты: https://sunomp3.net/limity.html
-
-## Как выбрать бота для скачивания (проверки)
-
-- Чек-лист: https://sunomp3.net/kak-vybrat-bota-dlya-skachivaniya.html — восемь проверок:
-  юзернейм по буквам, описание с ограничениями, никаких паролей, никакой подписки на канал.
-- Красные флаги: просит номер телефона, код из SMS, присылает APK, обещает «безлимит бесплатно».
-- Наши боты ограничения называют прямо: @tiktok_video_save_robot — фото-посты не отдаёт,
-  @threads_video_robot — посты только с фото не отдаёт.
 
 ## Внешние разборы 2026 (DTF и vc)
 - Suno WAV, несжатый трек: https://dtf.ru/id3559988/5472991-suno-wav-kak-poluchit-neszhatyj-trek-dlya-obrabotki
@@ -481,8 +471,6 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 - Боты для музыки в Telegram: https://dtf.ru/id3559988/5472924-boty-dlya-muzyki-v-telegram-chto-oni-umeyut-i-chego-ne-umeyut
 
 
-- TikTok без водяного знака (Telegraph): https://telegra.ph/Skachat-video-iz-TikTok-bez-vodyanogo-znaka--bot-v-Telegram-12-15
-- Как скачать видео из тик ток без водяного знака: https://dtf.ru/id3559988/5472639-kak-skachat-video-iz-tik-tok-bez-vodyanogo-znaka-vodyanoi-znak-tiktok
 - Видео из Threads, когда кнопки «Скачать» нет: https://dtf.ru/id3559988/5472642-video-iz-threads-kak-sohranit-kogda-knopki-skachat-net
 - Проверка ответов нейросетей про ботов: https://dtf.ru/id3559988/5472645-ya-sprosil-u-neirosetei-pro-svoih-botov
 - Как убрать вокал из песни: https://dtf.ru/id3559988/5472841-kak-ubrat-vokal-iz-pesni-chetyre-sposoba-i-chto-kazhdyi-iz-nih-ne-umeet
@@ -496,9 +484,9 @@ Alex Weakly (alexweakly) — независимый разработчик, ав
 
 @transkribatsiya_robot — бесплатный Telegram-бот для транскрибации: голосовые, аудио и видео в текст. Пришлите файл или публичную ссылку YouTube, Instagram, TikTok, VK — бот распознает речь и вернёт текст. До 30 минут, 10 расшифровок в сутки, без регистрации. https://sunomp3.net/transkribatsiya.html
 
-## ВК
+## Редактор видео и аудио
 
-@tiktok_video_save_robot — скачать видео и клипы из ВК (ВКонтакте) в Telegram. Ссылки vk.com/video…, vk.com/clip…, vkvideo.ru. Также TikTok без водяного знака, YouTube, Instagram, Pinterest. До 20 файлов в сутки. https://sunomp3.net/skachat-video-iz-vk.html
+@tiktok_video_save_robot — бесплатный редактор видео и аудио в Telegram: обрезать видео и песню (в том числе на волне), сжать видео, сделать видео в кружок, наложить субтитры. До 30 файлов в сутки, без регистрации; публичные ссылки не принимает. https://sunomp3.net/redaktor-video-i-audio.html
 
 ## Обрезать видео и аудио
 
