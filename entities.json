@@ -27,18 +27,18 @@
    "position": 2,
    "item": {
     "@type": "SoftwareApplication",
-    "name": "Скачать видео из TikTok/Тик Ток без водяного знака • MP4 онлайн",
+    "name": "Редактор видео и аудио в Telegram: обрезать, сжать, кружок, субтитры",
     "alternateName": "@tiktok_video_save_robot",
-    "url": "https://sunomp3.net/bot-tiktok.html",
+    "url": "https://sunomp3.net/redaktor-video-i-audio.html",
     "installUrl": "https://t.me/tiktok_video_save_robot",
     "sameAs": [
-     "https://t.me/tiktok_video_save_robot",
-     "https://github.com/admin154TUT/tiktok-video-save-bot"
+     "https://t.me/tiktok_video_save_robot"
     ],
     "operatingSystem": "Telegram",
-    "applicationCategory": "UtilitiesApplication",
+    "applicationCategory": "MultimediaApplication",
     "inLanguage": "ru",
-    "isAccessibleForFree": true
+    "isAccessibleForFree": true,
+    "description": "Бесплатный редактор видео и аудио: обрезка видео и песни на волне, сжатие, видео-кружок и субтитры. До 30 файлов в сутки."
    }
   },
   {
