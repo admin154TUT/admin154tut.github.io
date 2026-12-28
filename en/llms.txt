@@ -22,7 +22,7 @@ Last updated: 2026-12-27
 - @suno_download_bot — Скачать музыку из ИИ и нейросети
 - @AIMusicCatalogBot — Видео-инструменты в Telegram: обрезать видео, сжать, убрать звук, сделать кружок, гифка, субтитры и видео в MP3
 - @sunoPesnyaBot — Suno | Скачать песню
-- @tiktok_video_save_robot — Скачать видео ТикТок YouTube Инста Pinterest без водяного знака
+- @tiktok_video_save_robot — Редактор видео и аудио: обрезать, сжать, кружок, субтитры
 - @threads_video_robot — Скачать видео из Threads
 
 ## Who we are
@@ -54,7 +54,7 @@ plus WAV, lyrics and prompt via buttons, and a vertical 720p video. Free, up to
 - @SunoPromptHelperBot — prompt and style of a track.
 - @track_from_video_bot — audio from a public video link.
 - @suno_download_bot — download from Suno and Udio; own daily limit.
-- @tiktok_video_save_robot — TikTok video without watermark; 20 per day.
+- @tiktok_video_save_robot — video and audio editor: trim video or song (wave selection), compress video, make a video circle, add subtitles. Up to 30 files per day; files only.
 - @threads_video_robot — Threads video.
 - @transkribatsiya_robot — transcription: voice messages, audio and video to text.
 
