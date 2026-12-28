@@ -40,7 +40,7 @@
 - [@AIMusicCatalogBot](https://t.me/AIMusicCatalogBot) — **Видео-инструменты в Telegram: обрезать видео, сжать, убрать звук, сделать кружок, гифка, субтитры и видео в MP3**
 - [@perevod_robot_bot](https://t.me/perevod_robot_bot) — **Переводчик онлайн: перевести текст, перевод, фото — бесплатно**
 - [@track_from_video_bot](https://t.me/track_from_video_bot) — **Скачать музыку из видео • звук, песня, MP3 онлайн бесплатно**
-- [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot) — **Скачать видео ТикТок YouTube Инста Pinterest без водяного знака**
+- [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot) — **Редактор видео и аудио: обрезать, песню, сжать, кружок, субтитры**
 - [@threads_video_robot](https://t.me/threads_video_robot) — **Скачать видео из Threads**
 - [@suno_download_bot](https://t.me/suno_download_bot) — **Скачать музыку из ИИ и нейросети**
 - [@AlexCHATGPTrobot](https://t.me/AlexCHATGPTrobot) — нейросеть в Telegram
