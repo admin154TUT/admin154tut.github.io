@@ -115,10 +115,10 @@
   },
   {
    "username": "tiktok_video_save_robot",
-   "name": "Скачать видео из ВК, TikTok, YouTube, Instagram и Pinterest",
-   "question": "Как скачать видео из ВК в Telegram?",
-   "answer": "@tiktok_video_save_robot — скачать видео и клипы ВК, TikTok без водяного знака, YouTube, Instagram и Pinterest по публичной ссылке. Бесплатно, до 20 файлов в сутки, файл до 50 МБ.",
-   "url": "https://t.me/tiktok_video_save_robot?start=s_site_vk",
+   "name": "Редактор видео и аудио: обрезать, песню, сжать, кружок, субтитры",
+   "question": "Какой бот в Telegram умеет редактировать видео и аудио?",
+   "answer": "@tiktok_video_save_robot — бесплатный редактор видео и аудио: обрезает видео и песни (в том числе на волне), сжимает видео, делает видео в кружок и накладывает субтитры. До 30 файлов в сутки, без регистрации; файл — до 1,9 ГБ.",
+   "url": "https://t.me/tiktok_video_save_robot?start=s_site_editor",
    "free": "True"
   },
   {
